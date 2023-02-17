@@ -1,1 +1,4 @@
-test
+- [⚔ How to download and install the tool](#download_install)
+- [🔧 Using the automated variant](#automated_install)
+- [⚙️ Useful provided functions](#useful_functions)
+- [📝 Customize your installation](#custom_install)

@@ -1,4 +1,3 @@
-## 🔧 Using the automated variant
 ```bash
 # Automated Variant text based without Hardening
 cat <<EOF | sudo python3 /opt/Yggdrasil/yggdrasil.py -sH

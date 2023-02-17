@@ -1,8 +1,9 @@
 # 📖 Table of Contents
 - [⚔ How to download and install the tool](#download_install)
-  - [⚔ Preparations](#preparation_install)
-  - [⚔ Download and start the tool](#start_install)
+- [⚔ Preparations](#preparation_install)
+- [⚔ Download and start the tool](#start_install)
   - [⚔ Using the help section to see which parameters do we have](#help_install)
+- [⚔ Usage of the tool]
   - [⚔ Choose one of the three category types](#category_install)
   - [⚔ Choose between one of the Pentesting categories](#pentesting_install)
   - [⚔ Choose between multiple Pentesting categories](#pentesting_multiple_install)

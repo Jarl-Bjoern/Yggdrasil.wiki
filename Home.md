@@ -1,6 +1,6 @@
 Welcome to the Yggdrasil wiki!
 
-Table of Contents
+# 📖 Table of Contents
 - [⚔ How to download and install the tool](#download_install)
   - [⚔ Preparations](#preparation_install)
   - [⚔ Download and start the tool](#start_install)

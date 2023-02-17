@@ -128,5 +128,3 @@ With the alias `yggdrasil-info` the output can be given up as often as you like.
 
 ---------------------------------------------------------------------------------
 ```
-
-<br />

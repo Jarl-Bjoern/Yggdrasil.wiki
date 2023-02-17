@@ -21,5 +21,5 @@
   - [⚙️ Manual Yggdrasil Info show](#manual_info_show)
 - [📝 Customize your installation](#custom_install)
   - [📝 Method Example](#method_install)
-  - [📝 Build from scratch](#custom_install_II)
-  - [📝 Include Customized Scripts](#directory_install)
+- [📝 Build from scratch](#custom_install_II)
+- [📝 Include Customized Scripts](#directory_install)

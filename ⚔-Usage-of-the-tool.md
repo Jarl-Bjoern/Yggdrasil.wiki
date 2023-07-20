@@ -33,7 +33,12 @@ Your Choice: pentest
 ```
 
 <a name="pentesting_install"></a>
-## ⚔ Choose between one of the Pentesting categories
+## ⚔ Choose between the Pentesting categories
+
+In this chapter you have the possibility to choose between `one` or `multiple` pentesting areas.
+
+Furthermore, you can take either the `full name` of the category or the `number`.
+
 ```bash
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
@@ -59,8 +64,10 @@ Your Choice: pentest
 Your Choice: infrastructure
 ```
 
-<a name="pentesting_multiple_install"></a>
-## ⚔ Choose between multiple Pentesting categories
+You can take multiple categories in `number notation` as in the example below, use a `,` to separate them.
+
+<strong>Notice:</strong> The same applies if you write out the name in full (e.g. `infrastructure,web`.
+
 ```bash
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
@@ -88,6 +95,9 @@ Your Choice: 1,5
 
 <a name="type_install"></a>
 ## ⚔ Choose one of the two installation types
+
+<strong>Notice:</strong> This selection area appears only if you have selected the `Infrastructure` category or `Forensic` before.
+
 ```bash
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
@@ -110,7 +120,12 @@ Your Choice: full
 ```
 
 <a name="hardening_install"></a>
-## ⚔ Choose between multiple hardening options
+## ⚔ Choose between the hardening options
+
+In this chapter you can use the provided hardening measures, also here you have the possibility to choose either one or more settings.
+
+<strong>Notice:</strong> If you want to skip this part in the future, use the parameter `-sH` when starting Yggdrasil.
+
 ```bash
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
@@ -136,6 +151,9 @@ Your Choice: 1
 
 <a name="ssh_install"></a>
 ## ⚔ Configurate your SSH IP-Address
+
+If you selected `SSH hardening` in the previous step, then you will be prompted to select one of the available local IP addresses.
+
 ```bash
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
@@ -161,6 +179,11 @@ Your Choice: 192.168.56.2
 
 <a name="best_practice_settings"></a>
 ## ⚔ Choose between the provided best practice settings
+
+Here you can use the best practice settings, also here it is possible that several can be selected.
+
+<strong>Notice:</strong> If you want to skip this part in the future, use the parameter `-sC` when starting Yggdrasil.
+
 ```bash
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
@@ -189,8 +212,39 @@ Your Choice: 192.168.56.2
 Your Choice: 1
 ```
 
+<a name="vim_settings"></a>
+## ⚔ Choose between one of the two vim configs
+
+If you selected the `vim` configuration in the previous step, you will now have the choice between two custom configurations.
+
+Thanks here again to the people `@HomeSen` and `@nayaningaloo`.
+
+```bash
+💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
+💀                                                            💀
+💀                         Yggdrasil                          💀
+💀                        Version 0.9                         💀
+💀              Rainer Christian Bjoern Herold                💀
+💀                                                            💀
+💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
+
+
+-----------------------------------------------------------------
+|                                                               |
+|  [1] homesen       :   custom vim config (@HomeSen)           |
+|  [2] nayaningaloo  :   custom vim config (@nayaningaloo)      |
+|                                                               |
+-----------------------------------------------------------------
+
+Your Choice: 1
+
+```
+
 <a name="task_settings"></a>
 ## ⚔ Choose between one of the two task settings
+
+If you have selected either the `Updater` or the `Shredder` function, you will be redirected to the page below where you have the choice of creating the automated tasks as either a `Cronjob` or `Systemd Unit`.
+
 ```bash
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
@@ -209,58 +263,5 @@ Your Choice: 1
 -----------------------------------------------------------
 
 Your Choice: 1
-
-```
-
-<a name="example_install_process"></a>
-## ⚔ Installation Process
-
-In the next step, the script will go through all the configured steps and install the tools like in the example below.
-
-```r
-💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
-💀                                                       💀
-💀                      Yggdrasil                        💀
-💀                     Version 0.9                       💀
-💀           Rainer Christian Bjoern Herold              💀
-💀                                                       💀
-💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
-
-
-Hit:1 http://packages.microsoft.com/repos/code stable InRelease
-Hit:2 https://dl.google.com/linux/chrome/deb stable InRelease                                   
-Hit:3 https://ftp.halifax.rwth-aachen.de/kali kali-last-snapshot InRelease                      
-Reading package lists... Done
-Building dependency tree... Done
-Reading state information... Done
-All packages are up to date.
-Reading package lists... Done
-Building dependency tree... Done
-Reading state information... Done
-Calculating upgrade... Done
-0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
-Reading package lists... Done
-Building dependency tree... Done
-Reading state information... Done
-0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
--------------------------------------------------------------------------------
-
-Download ansible
-Reading package lists... Done
-Building dependency tree... Done
-Reading state information... Done
-ansible is already the newest version (6.4.0+dfsg-1).
-0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
--------------------------------------------------------------------------------
-
-Download bat
-Reading package lists... Done
-Building dependency tree... Done
-Reading state information... Done
-bat is already the newest version (0.22.1-1).
-0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
--------------------------------------------------------------------------------
-
-...
 
 ```

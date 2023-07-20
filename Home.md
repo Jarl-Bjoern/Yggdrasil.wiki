@@ -11,33 +11,38 @@ UNDER CONSTRUCTION
   - APT
   - Cargo
   - Custom Websites (via wget)
-  - Docker
+  - Docker (normal | specific branch | submodules)
   - Gem
+  - Github
   - Go
   - pip
 - Best Practice settings
+  - Automated cleaning tasks
+    - cleaning task to remove old container images
+    - shredding task to delete your penetration test results for privacy reasons after 90 days (default) or after a custom number of days
   - Automated Updater via Crontab
     - Cargo Tools
     - Docker Images
     - GIT Tools
     - Important pip packages
     - OS
-  - Autmated cleaning tasks
-    - shredding task to delete your penetration test results for privacy reasons after 90 days (default) or after a custom number of days
-    - cleaning task to remove old container images
+    - Rust
   - Changing the default hostname
   - Custom configuration
-    - Alias
-      - base64 function
-      - yggdrasil colorized file reader function
-      - callable yggdrasil best practice information after the installation
-      - url opener divided by categories (education | forensic | infrastructure | osint)
-      - colorized grep
-      - human readable df & du commands
-      - manual microcode update
-      - manual git tools update
-      - nmap exclude for local ip addresses
     - BASHRC and ZSHRC
+      - Alias
+        - callable yggdrasil best practice information after the installation
+        - colorized grep
+        - human readable df & du commands
+        - manual microcode update
+        - manual git tools update
+        - manual rust updater
+        - nmap exclude for local ip addresses
+        - url opener divided by categories (education | forensic | infrastructure | osint | pentesting)
+      - Functions
+        - base64 function
+        - colorized file reader function
+        - vnc start function
     - Screenrc
     - VIM
   - Repository change from rolling-release (bleeding-edge) to last-snapshot
@@ -51,4 +56,6 @@ UNDER CONSTRUCTION
   - Kernel
   - nginx
   - SSH
+
+<br />
 

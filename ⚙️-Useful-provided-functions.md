@@ -1,5 +1,16 @@
 <a name="useful_functions"></a>
+# ⚙️ Useful provided functions
 If you have chosen the provided `alias configuration`, you can use the aliases listed in the next chapter.
+
+<a name="encrypted_vnc"></a>
+## ⚙️ Encrypted VNC Server
+In some cases, you may end up on a Windows jumphost through a Citrix host and have no way to post-install tools unless you attempt unauthorized actions. The problem here is that either X11 forwarding is disabled for an SSH session or you have no way to install an X11 client on the jump host, however in some cases you may be able to reach your Kali instance from the jump host on any ports, you can use this to set up a VNC server to use applications like BURP Suite.
+
+In advance, security aspects were also taken into account, since VNC natively acts unencrypted, here, for example, encrypted transmission via a proxy server was ensured and at the same time a password constraint was added to the alias, so that you should not use the same one every time. Furthermore, it is also possible that you accidentally set up the alias and forget to turn off the server again, which would be a vulnerability per se, to counteract this, an idle timeout was set to `900 seconds`.
+
+So you can use the alias `yggdrasil-vnc` to set up the instance, then open the browser on the jumphost and enter the URL `https://your-kali-machine:8081`.
+
+<strong>Notice:</strong> In some cases it can happen that the machine is not simply accessible, try here a SSH tunneling and bind the port in your browser, should this also not work, then the variant is omitted.
 
 <a name="nmap_exclude"></a>
 ## ⚙️ Exclude local IP-Addresses within nmap scans
@@ -23,83 +34,37 @@ In many cases it can happen that sometimes tools were downloaded via Github, whi
 
 To speed up the process and manually pull updates from the repos, the alias `git-tools-update` was created.
 
-```r
-┌──(kali💀pentest-kali)-[/home/kali]
-└─# git-tools-update                                  
-
-Update: /opt/pentest_tools/EyeWitness
-Already up to date.
-------------------------------------------------
-Update: /opt/pentest_tools/evil-winrm
-Already up to date.
-------------------------------------------------
-Update: /opt/pentest_tools/enum4linux-ng
-Already up to date.
-------------------------------------------------
-Update: /opt/pentest_tools/PowerSploit
-Already up to date.
-------------------------------------------------
-Update: /opt/pentest_tools/PEASS-ng
-Already up to date.
-------------------------------------------------
-Update: /opt/pentest_tools/impacket
-Already up to date.
-------------------------------------------------
-```
+<p align='center'>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/git_tools_update.gif" width=700 height=500>
+</p>
 
 Furthermore, a manual updater for the package manager `Cargo` has also been created, which can be called using `cargo-tools-update`.
 
-```r
-┌──(kali💀pentest-kali)-[/opt]
-└─# cargo-tools-update
-------------------------------------------------
-Update: evtx
-    Updating crates.io index
-  Installing evtx v0.8.0
-  Downloaded fastrand v1.9.0
-  Downloaded 1 crate (11.9 KB) in 0.52s
-   Compiling autocfg v1.1.0
-   Compiling libc v0.2.139
-   Compiling cfg-if v1.0.0
-   Compiling proc-macro2 v1.0.51
-   Compiling unicode-ident v1.0.6
-   Compiling quote v1.0.23
-   Compiling syn v1.0.107
-   Compiling memchr v2.5.0
-   Compiling crossbeam-utils v0.8.14
-   Compiling serde_derive v1.0.152
-   Compiling encoding_index_tests v0.1.4
-   Compiling serde v1.0.152
-   Compiling log v0.4.17
-   Compiling termcolor v1.1.3
-   Compiling scopeguard v1.1.0
-   Compiling itoa v1.0.5
-   Compiling rayon-core v1.10.2
-   Compiling regex-syntax v0.6.28
-   Compiling serde_json v1.0.93
-   Compiling quick-error v1.2.3
-   Compiling thiserror v1.0.38
-   Compiling anyhow v1.0.69
-   Compiling bitflags v1.3.2
-   Compiling time-macros v0.2.4
-....
-```
+<p align='center'>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/cargo_update_tools.gif" width=700 height=500>
+</p>
 
 <strong>Important:</strong> Be careful not to remove the two files `update.info` and `update_cargo.info` from your installation directory, they contain the packages that will be updated.
 
-Last but not least, in some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`.
-
 <strong>Notice:</strong> Only the tools installed by Yggdrasil are affected by an update.
+
+Last but not least, in some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`.
 
 <a name="manual_url_opener"></a>
 ## ⚙️ Manual URL Opener
 In some cases, you may need certain URLs and lack the time to always set them up as home pages in the browser.
 
-The following aliases were created:
-  - yggdrasil-education
-  - yggdrasil-forensic
-  - yggdrasil-hardening
-  - yggdrasil-osint
+<br />
+
+| Alias                 | Description |
+| --------------------- | ----------- |
+| yggdrasil-education   | This alias is used to load pages into your default browser, which can be used for training purposes. |
+| yggdrasil-forensic    | This alias is used to load web pages into your browser that are relevant for forensic purposes. |
+| yggdrasil-hardening   | This alias is used to load web pages that are relevant for hardening purposes. |
+| yggdrasil-osint       | This alias opens URLs that are relevant for OSINT. |
+| yggdrasil-pentesting  | This alias is used to load web pages into your browser that are relevant for pentest purposes. **(Available at Version 0.9b)** |
+
+<br />
 
 In addition, I have developed another tool <a href="https://github.com/Jarl-Bjoern/Tyr">TYR</a>, which also loads URLs automatically into the default browser. This is integrated by default in Yggdrasil if you have selected the `Penetration Testing` category `Web` during the installation.
 
@@ -109,22 +74,16 @@ After installing Yggdrasil you will get a colored output of minor information, s
 
 With the alias `yggdrasil-info` the output can be given up as often as you like.
 
-```r
-┌──(kali💀pentest-kali)-[/home/kali]
-└─# yggdrasil-info     
+<p align='center'>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_info.gif" width=700 height=500>
+</p>
 
----------------------------------------------------------------------------------
-...
+<a name="manual_rust_update"></a>
+## ⚙️ Manual rust updater
+In some cases, you may not be able to install various cargo packages due to an outdated version of Rust.
 
-##################### Confirm Shell Configuration ############################
-# source ~/.zshrc
-##############################################################################
+With the alias `yggdrasil-rust-update` you can try to update the current Rust version.
 
-...
+**Notice: Only available at version 0.9b**
 
-######################## Change Default Browser ##############################
-# sudo update-alternatives --config x-www-browser
-##############################################################################
-
----------------------------------------------------------------------------------
-```
+<br />

@@ -1,6 +1,6 @@
 <h1>Welcome to the Yggdrasil wiki!</h1>
 
-Here you will find the official instruction manual of Yggdrasil.
+<h2>Here you will find the official instruction manual of Yggdrasil.</h2>
 
 ---
 

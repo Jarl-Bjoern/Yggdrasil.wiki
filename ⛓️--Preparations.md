@@ -1,5 +1,4 @@
 <a name="preparation_install"></a>
-# ⛓️ Preparations
 If you want to use the provided GUI automation, make sure that the `scrot` tool is installed.
 ```
 sudo apt install -y scrot

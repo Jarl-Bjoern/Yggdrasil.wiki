@@ -1,6 +1,6 @@
 # 📖 Table of Contents
 - [⛓️ Preparations](#preparation_install)
-- [⚔ Download and start the tool]: https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Download-and-start-the-tool
+- [⚔ Download and start the tool][[https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Download-and-start-the-tool]]
   - [⚔ Using the help section to see which parameters do we have](#help_install)
 - [⚔ Usage of the tool](#usage_tool)
   - [⚔ Choose one of the six category types](#category_install)

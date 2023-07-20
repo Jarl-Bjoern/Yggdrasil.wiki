@@ -1,6 +1,6 @@
 # 📖 Table of Contents
 - [⚔ How to download and install the tool](#download_install)
-- [⚔ Preparations](#preparation_install)
+- [⛓️  Preparations](#preparation_install)
 - [⚔ Download and start the tool](#start_install)
   - [⚔ Using the help section to see which parameters do we have](#help_install)
 - [⚔ Usage of the tool]

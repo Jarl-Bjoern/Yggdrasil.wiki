@@ -1,4 +1,5 @@
 <a name="start_install"></a>
+## ⚔ Download and start the tool
 ```bash
 sudo git clone https://github.com/Jarl-Bjoern/Yggdrasil/
 cd Yggdrasil
@@ -8,14 +9,19 @@ sudo python3 yggdrasil.py
 <a name="help_install"></a>
 ## ⚔ Using the help section to see which parameters do we have
 ```python
-usage: yggdrasil.py [-aL [ACCEPT_LICENSES]] [-aW ADD_WORKSPACE] [-cP CUSTOM_PATH]
-                    [-hN HOST_NAME] [-sC [SKIP_CONFIG]] [-sD SKIP_DAYS]
-                    [-sH [SKIP_HARDENING]] [-tP TOOL_PATH] [-v [VERBOSE]] [-h]
+-------------------------------------------------------------------------------------
+|  Created by Rainer Christian Bjoern Herold                                        |
+|  Copyright 2022-2023. All rights reserved.                                        |
+|                                                                                   |
+|  Please do not use the program for illegal activities.                            |
+|                                                                                   |
+|  If you got any problems don't hesitate to contact me so I can try to fix them.   |
+-------------------------------------------------------------------------------------
 
 optional arguments:
   -aL [ACCEPT_LICENSES], --accept-licenses [ACCEPT_LICENSES]
-                        This parameter is required to accept licenses and the popups from firefox
-                        during the installation of extensions.
+                        This parameter is required to accept licenses and the popups
+                        from firefox during the installation of extensions.
 
                         Extensions:
                           - Firefox
@@ -28,6 +34,13 @@ optional arguments:
                         This parameter specifies your default workspace location.
 
                         Default: /opt/workspace
+
+                        ---------------------------------------------------------------
+  -cD CUSTOM_DAYS, --custom-days CUSTOM_DAYS
+                        This parameter specifies the max days for the shredding script.
+
+                        Default:
+                          - 90 Days
 
                         ---------------------------------------------------------------
   -cP CUSTOM_PATH, --custom-path CUSTOM_PATH
@@ -48,20 +61,14 @@ optional arguments:
                         ---------------------------------------------------------------
   -sC [SKIP_CONFIG], --skip-config [SKIP_CONFIG]
                         This parameter skips the configs part.
-
+                        
                         Best practice settings:
-                          - Automated Updates (APT|Cargo|Docker|Git Packages|Pip)
+                          - Automated Updates (APT|Cargo|Docker|Git Packages|Pip|Rust)
                           - Custom Configs (alias|bashrc|zshrc)
                           - screenrc
                           - vim
                           - repo-change (rolling-release to last-snapshot)
-
-                        ---------------------------------------------------------------
-  -sD SKIP_DAYS, --skip-days SKIP_DAYS
-                        This parameter specifies the max days for the shredding script.
-
-                        Default:
-                          - 90 Days
+                          - automated shredding task
 
                         ---------------------------------------------------------------
   -sH [SKIP_HARDENING], --skip-hardening [SKIP_HARDENING]

@@ -23,5 +23,5 @@
   - [⚙️ Manual rust updater](#manual_rust_update)
 - [📝 Customize your installation](#custom_install)
   - [📝 Method Example](#method_install)
-- [📝 Build from scratch](#custom_install_II)
-- [📝 Include Customized Scripts](#directory_install)
+  - [📝 Build from scratch](#custom_install_II)
+  - [📝 Include Customized Scripts](#customized_scripts)

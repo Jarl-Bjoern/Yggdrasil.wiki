@@ -1,8 +1,8 @@
 # 📖 Table of Contents
 - [⛓️ Preparations](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9B%93%EF%B8%8F--Preparations)
-- [⚔ Download and start the tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Download-and-start-the-tool)
-  - [⚔ Using the help section to see which parameters do we have](#help_install)
 - [⚔ Usage of the tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Usage-of-the-tool)
+  - [⚔ Download and start the tool](#start_install)
+  - [⚔ Using the help section to see which parameters are available](#help_install)
   - [⚔ Choose one of the six category types](#category_install)
   - [⚔ Choose between one of the Pentesting categories](#pentesting_install)
   - [⚔ Choose between multiple Pentesting categories](#pentesting_multiple_install)

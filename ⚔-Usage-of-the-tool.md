@@ -1,4 +1,5 @@
 <a name="start_install"></a>
+## ⚔ Download and start the tool
 ```bash
 sudo git clone https://github.com/Jarl-Bjoern/Yggdrasil/
 cd Yggdrasil

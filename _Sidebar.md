@@ -1,6 +1,6 @@
 # 📖 Table of Contents
 - [🏠 Home](https://github.com/Jarl-Bjoern/Yggdrasil/wiki)
-- [📃 Settings Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Settings-overview)
+- [📃 Features Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview)
 - [⛓️ Preparations](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9B%93%EF%B8%8F--Preparations)
 - [⚔ Usage of the tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Usage-of-the-tool)
   - [⚔ Download and start the tool](#start_install)

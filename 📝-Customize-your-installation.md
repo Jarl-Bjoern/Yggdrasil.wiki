@@ -100,6 +100,7 @@ You can also build the file from scratch. To do this, navigate to the directory 
 
 # Wordlists
 ```
+---
 
 From `version 0.9b` it is now also possible to perform certain `branches` in Git and also installations with `submodules`.
 
@@ -118,6 +119,8 @@ https://github.com/cobbr/Covenant
 
 ...
 ```
+
+---
 
 After that, start the tool and select the `Custom` category to use your self-created list.
 ```bash

@@ -5,7 +5,6 @@
 You can choose the topics from the provided `Table of Contents` on the right side from the respective categories. Please note that only the top categories such as `Preparations` link directly to a single page.
 
 # 📖 Table of Contents
-- [🏠 Home](https://github.com/Jarl-Bjoern/Yggdrasil/wiki)
 - [📃 Features Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview)
 - [⛓️ Preparations](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9B%93%EF%B8%8F--Preparations)
 - [⚔ Usage of the tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Usage-of-the-tool)

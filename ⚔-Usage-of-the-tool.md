@@ -50,6 +50,11 @@ optional arguments:
                         Example:
                           - python3 yggdrasil.py -cP /opt/yggdrasil/Custom
 
+                        It's also possible to select a single file.
+                                                                                                                                                                                                                                            
+                        Example:                                                                                                                                                                                                            
+                          - python3 yggdrasil.py -cP /opt/yggdrasil/Custom/old-kali-wallpapers.sh
+
                         ---------------------------------------------------------------
   -hN HOST_NAME, --host-name HOST_NAME
                         This parameter specifies the hostname of the kali machine.

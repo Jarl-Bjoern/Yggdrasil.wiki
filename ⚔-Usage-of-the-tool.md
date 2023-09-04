@@ -323,6 +323,34 @@ Here you can use the best practice settings, also here it is possible that sever
 Your Choice: 1
 ```
 
+<a name="screenrc_settings"></a>
+## ⚔ Choose between one of the two screenrc configs
+
+If you selected the `screenrc` configuration in the previous step, you will now have the choice between two custom configurations.
+
+Thanks here again to `@HomeSen`.
+
+```bash
+💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
+💀                                                            💀
+💀                         Yggdrasil                          💀
+💀                        Version 0.9b                        💀
+💀              Rainer Christian Bjoern Herold                💀
+💀                                                            💀
+💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
+
+
+-----------------------------------------------------------------
+|                                                               |
+|  [1] homesen       :   custom screenrc config (@HomeSen)      |
+|  [2] jarl-bjoern   :   custom screenrc config (@jarl-bjoern)  |
+|                                                               |
+-----------------------------------------------------------------
+
+Your Choice: 1
+
+```
+
 <a name="vim_settings"></a>
 ## ⚔ Choose between one of the two vim configs
 

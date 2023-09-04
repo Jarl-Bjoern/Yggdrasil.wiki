@@ -298,7 +298,7 @@ Here you can use the best practice settings, also here it is possible that sever
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
-💀                     Version 0.9                       💀
+💀                     Version 0.9b                      💀
 💀           Rainer Christian Bjoern Herold              💀
 💀                                                       💀
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
@@ -316,6 +316,7 @@ Here you can use the best practice settings, also here it is possible that sever
 |  [6] repo          :   kali repository change           |
 |  [7] shredder      :   workspace file shredding script  |
 |                        (after 90 days [default])        |
+|  [8] tmux          :   custom tmux config               |
 |                                                         |
 -----------------------------------------------------------
 

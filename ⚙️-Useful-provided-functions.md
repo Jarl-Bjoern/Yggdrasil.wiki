@@ -94,7 +94,7 @@ It has been noticed that a colored display of texts makes more sense to find one
 With the command `ls` exa is used.
 
 <p align='center'>
-    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/exa_demonstration.jpg" width=700 height=500>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/exa_demonstration.jpg" width=600 height=500>
 </p>
 
 <br />

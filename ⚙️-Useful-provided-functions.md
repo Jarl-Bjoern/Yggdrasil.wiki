@@ -85,4 +85,16 @@ With the alias `yggdrasil-rust-update` you can try to update the current Rust ve
 
 **Notice: Only available at version 0.9b**
 
+<a name="ls_replace"></a>
+## ⚙️ Exa as replace for ls
+It has been noticed that a colored display of texts makes more sense to find one's way around more quickly, especially with large amounts of data. In the course of this, the tool `ls` was replaced with the tool `Exa`.
+
+**Notice: Note that the replacement is done only if you had selected the configuration of `aliases`, because for this the alias `ls` is overwritten.
+
+With the command `ls` exa is used.
+
+<p align='center'>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/exa_demonstration.jpg" width=700 height=500>
+</p>
+
 <br />

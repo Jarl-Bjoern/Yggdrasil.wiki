@@ -97,4 +97,22 @@ With the command `ls` exa is used.
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/exa_demonstration.jpg" width=474 height=198>
 </p>
 
+<a name="external_scripts"></a>
+## ⚙️ Provided external scripts
+In the `Custom` directory, some external scripts have already been provided by the developer.
+
+The scripts can be installed either manually or by means of the parameter `-cP` during the installation process of Yggdrasil.
+
+<br />
+
+| Bash Script           | Description |
+| --------------------- | ----------- |
+| display-driver   | The script is used to install a special display driver which allows to use more than one external monitor e.g. via a docking station. |
+| edge-install    | This will post-install the Edge web browser. |
+| old-kali-wallpapers   | With this script you can install all wallpapers from older Kali releases. |
+| wlan-driver       | This script is used to install missing WLAN drivers (Currently limited to `rtl88xxau` and `rtl8188eus`). |
+
+
+<br />
+
 <br />

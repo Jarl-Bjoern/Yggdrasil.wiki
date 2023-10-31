@@ -6,9 +6,9 @@
   - APT
   - Cargo
   - Custom Websites (via wget)
-  - Docker (normal | specific branch | submodules)
+  - Docker
   - Gem
-  - Github
+  - Github (normal | specific branch | submodules)
   - Go
   - pip
 - Best Practice settings
@@ -29,6 +29,7 @@
         - callable yggdrasil best practice information after the installation
         - colorized grep
         - human readable df & du commands
+        - manual kali repository switch
         - manual microcode update
         - manual git tools update
         - manual rust updater
@@ -39,6 +40,7 @@
         - colorized file reader function
         - vnc start function
     - Screenrc
+    - Tmux
     - VIM
   - Repository change from rolling-release (bleeding-edge) to last-snapshot
   - Overview about some useful information after the install

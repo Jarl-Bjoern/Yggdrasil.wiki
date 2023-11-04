@@ -156,7 +156,7 @@ In addition, it is also possible that you can place your own scripts or packages
   - Bash/Shell
   - DPKG
 
-The following scripts are already included.
+<strong>The following scripts are already included.</strong>
 
 | Bash Script           | Description |
 | --------------------- | ----------- |

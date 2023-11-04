@@ -75,6 +75,8 @@ In some cases, you may need certain URLs and lack the time to always set them up
 | yggdrasil-osint       | This alias opens URLs that are relevant for OSINT. |
 | yggdrasil-pentesting  | This alias is used to load web pages into your browser that are relevant for pentest purposes. **(Available at Version 0.9b)** |
 
+In this example, the alias `yggdrasil-education` was used.
+
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_url_opener.gif" width=700 height=500>
 </p>

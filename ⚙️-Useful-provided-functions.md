@@ -9,6 +9,10 @@ In advance, security aspects were also taken into account, since VNC natively ac
 
 So you can use the alias `yggdrasil-vnc` to set up the instance, then open the browser on the jumphost and enter the URL `https://your-kali-machine:8081`.
 
+<p align='center'>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_server.gif" width=700 height=500>
+</p>
+
 <strong>Notice:</strong> In some cases it can happen that the machine is not simply accessible, try here a SSH tunneling and bind the port in your browser, should this also not work, then the variant is omitted.
 
 <a name="nmap_exclude"></a>

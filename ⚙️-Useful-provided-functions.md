@@ -7,11 +7,15 @@ In some cases, you may end up on a Windows jumphost through a Citrix host and ha
 
 In advance, security aspects were also taken into account, since VNC natively acts unencrypted, here, for example, encrypted transmission via a proxy server was ensured and at the same time a password constraint was added to the alias, so that you should not use the same one every time. Furthermore, it is also possible that you accidentally set up the alias and forget to turn off the server again, which would be a vulnerability per se, to counteract this, an idle timeout was set to `900 seconds`.
 
-So you can use the alias `yggdrasil-vnc` to set up the instance, then open the browser on the jumphost and enter the URL `https://your-kali-machine:8081`.
+Use the alias `yggdrasil-vnc` to set up the instance.
 
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_server.gif" width=700 height=500>
 </p>
+
+<strong>In some cases you must reconfigure your firewall settings to open up the proxy port `8081`</strong>
+
+Navigate to the browser on the jumphost and enter the URL `https://<your-kali-machine-ip-address>:8081`
 
 <strong>Notice:</strong> In some cases it can happen that the machine is not simply accessible, try here a SSH tunneling and bind the port in your browser, should this also not work, then the variant is omitted.
 

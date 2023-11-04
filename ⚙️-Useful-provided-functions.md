@@ -75,6 +75,10 @@ In some cases, you may need certain URLs and lack the time to always set them up
 | yggdrasil-osint       | This alias opens URLs that are relevant for OSINT. |
 | yggdrasil-pentesting  | This alias is used to load web pages into your browser that are relevant for pentest purposes. **(Available at Version 0.9b)** |
 
+<p align='center'>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_url_opener.gif" width=700 height=500>
+</p>
+
 <br />
 
 In addition, I have developed another tool <a href="https://github.com/Jarl-Bjoern/Tyr">TYR</a>, which also loads URLs automatically into the default browser. This is integrated by default in Yggdrasil if you have selected the `Penetration Testing` category `Web` during the installation.

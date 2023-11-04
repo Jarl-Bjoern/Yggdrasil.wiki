@@ -97,4 +97,6 @@ With the command `ls` exa is used.
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/exa_demonstration.jpg" width=474 height=198>
 </p>
 
+<a name="#external_scripts"></a>
+## ⚙️ Provided external scripts
 <br />

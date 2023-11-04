@@ -7,7 +7,7 @@ In some cases, you may end up on a Windows jumphost through a Citrix host and ha
 
 In advance, security aspects were also taken into account, since VNC natively acts unencrypted, here, for example, encrypted transmission via a proxy server was ensured and at the same time a password constraint was added to the alias, so that you should not use the same one every time. Furthermore, it is also possible that you accidentally set up the alias and forget to turn off the server again, which would be a vulnerability per se, to counteract this, an idle timeout was set to `900 seconds`.
 
-Use the alias `yggdrasil-vnc` to set up the instance.
+Use the alias `yggdrasil-vnc` to set up the instance. In the next step, a password is requested to ensure greater security. A randomly generated password is suitable for this purpose using a password manager.
 
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_server.gif" width=700 height=500>

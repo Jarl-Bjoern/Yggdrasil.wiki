@@ -152,16 +152,30 @@ Your Choice: custom
 ## 📝 Include Customized Scripts
 In addition, it is also possible that you can place your own scripts or packages in the provided `Custom` directory or your own directory and use them in the installation script.
 
-For this, you must use the parameter `-cP` in combination with the absolute path, as in the example below
-
 <strong>Currently the following formats are available to install external scripts or packages:</strong>
   - Bash/Shell
   - DPKG
 
+The following scripts are already included.
+
+| Bash Script           | Description |
+| --------------------- | ----------- |
+| display-driver   | The script is used to install a special display driver which allows to use more than one external monitor e.g. via a docking station. |
+| edge-install    | This will post-install the Edge web browser. |
+| old-kali-wallpapers   | With this script you can install all wallpapers from older Kali releases. |
+| wlan-driver       | This script is used to install missing WLAN drivers (Currently limited to `rtl88xxau` and `rtl8188eus`). |
+
+You must use the parameter `-cP` in combination with the absolute path, as in the example below
+
 <a name="directory_install"></a>
-## Example
+## Example for all scripts
 ```bash
 python3 /opt/Yggdrasil/yggdrasil.py -cP /mnt/MY_DIRECTORY
+```
+
+## Example for one script
+```bash
+python3 /opt/Yggdrasil/yggdrasil.py -cP /opt/Yggdrasil/Custom/old-kali-wallpapers.sh
 ```
 
 <br />

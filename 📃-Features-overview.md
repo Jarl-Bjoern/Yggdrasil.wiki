@@ -15,6 +15,7 @@
   - Automated cleaning tasks
     - cleaning task to remove old container images
     - shredding task to delete your penetration test results for privacy reasons after 90 days (default) or after a custom number of days
+  - Automated monitoring task to check for newly added programs (via Github) within the tool path in order to take them into account for updates
   - Automated Updater via Crontab
     - Cargo Tools
     - Docker Images
@@ -38,7 +39,7 @@
       - Functions
         - base64 function
         - colorized file reader function
-        - vnc start function
+        - vnc server start function (including encrypted proxy server)
     - Screenrc
     - Tmux
     - VIM

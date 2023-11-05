@@ -46,7 +46,7 @@
   - Repository change from rolling-release (bleeding-edge) to last-snapshot
   - Overview about some useful information after the install
 - GUI automation
-  - accept licenses
+  - accept software licenses
   - install firefox extensions
 - Hardening
   - Apache

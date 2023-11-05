@@ -16,7 +16,7 @@
     - cleaning task to remove old container images
     - shredding task to delete your penetration test results for privacy reasons after 90 days (default) or after a custom number of days
   - Automated monitoring task to check for newly added programs (via Github) within the tool path in order to take them into account for updates
-  - Automated Updater via Crontab
+  - Automated Updater (Crontab | Systemd Timer) 
     - Cargo Tools
     - Docker Images
     - GIT Tools

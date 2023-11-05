@@ -23,6 +23,7 @@
   - [⚙️ Manual Yggdrasil Info show](#manual_info_show)
   - [⚙️ Manual rust updater](#manual_rust_update)
   - [⚙️ Exa as replace for ls](#ls_replace)
+  - [⚙️ Provided external scripts](#external_scripts)
 - [📝 Customize your installation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation)
   - [📝 Method Example](#method_install)
   - [📝 Build from scratch](#custom_install_II)

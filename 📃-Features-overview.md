@@ -5,7 +5,7 @@
 - Automation download of tools from the following categories
   - APT
   - Cargo
-  - Custom Websites (via wget)
+  - Custom websites (via wget)
   - Docker
   - Gem
   - Github (normal | specific branch | submodules)
@@ -15,11 +15,11 @@
   - Automated cleaning tasks
     - cleaning task to remove old container images
     - shredding task to delete your penetration test results for privacy reasons after 90 days (default) or after a custom number of days
-  - Automated monitoring task to check for newly added programs (via Github) within the tool path in order to take them into account for updates
-  - Automated Updater (Crontab | Systemd Timer) 
-    - Cargo Tools
-    - Docker Images
-    - GIT Tools
+  - Automated monitoring task to check for newly added programs (via GitHub) within the tool path in order to take them into account for updates
+  - Automated updater (crontab | systemd timer) 
+    - Cargo tools
+    - Docker images
+    - GIT tools
     - Important pip packages
     - OS
     - Rust

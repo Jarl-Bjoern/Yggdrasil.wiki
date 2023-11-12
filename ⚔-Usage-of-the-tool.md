@@ -130,7 +130,7 @@ You can either use the `full name` of the category or the `number`.
            Please choose between one category
 ----------------------------------------------------------
 |                                                        |
-| [1] complete    :  installation of both      toolkits  |
+| [1] complete    :  installation of all       toolkits  |
 | [2] custom      :  installation of custom    tools     |
 | [3] forensic    :  installation of forensic  tools     |
 | [4] pentest     :  installation of pentest   tools     |

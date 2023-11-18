@@ -87,6 +87,10 @@ optional arguments:
                           - nginx
 
                         ---------------------------------------------------------------
+  -sI [SKIP_INSTALLATION], --skip-installation [SKIP_INSTALLATION]
+                        This parameter skips the installation part.
+
+                        ---------------------------------------------------------------
   -sU [SKIP_URLS], --skip-urls [SKIP_URLS]
                         This parameter skips the url opening part after the
                         installation process.

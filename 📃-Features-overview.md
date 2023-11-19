@@ -40,8 +40,9 @@
         - base64 function
         - colorized file reader function
         - vnc server start function (including encrypted proxy server)
-    - Screenrc
-    - Tmux
+    - Terminal multiplexer:
+        - Screenrc
+        - Tmux
     - VIM
   - Repository change from rolling-release (bleeding-edge) to last-snapshot
   - Overview about some useful information after the install

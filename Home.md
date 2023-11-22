@@ -2,7 +2,7 @@
 
 <h2>Official instruction manual of Yggdrasil</h2>
 
-For the basic structure of the tool, first a general list of standardized tools is processed and then the respective selected category will be added.
+For the basic structure of the tool, first a general list of standardized tools is processed and then the respective selected category will be added. However, this does not apply to a pure custom installation.
 
 You can choose the topics from the provided `Table of Contents` on the right side from the respective categories. Please note that only the top categories such as `Preparations` link directly to a single page.
 

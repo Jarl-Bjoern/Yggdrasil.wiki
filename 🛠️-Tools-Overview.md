@@ -24,6 +24,7 @@ veracrypt chrome visual studio code
 ## 🛠️ Cloud
 
 ## 🛠️ Infrastructure
+```r
 bloodhound crackmapexec dhcpig dnscat2 fcrackzip feroxbuster freeipmi gobuster
 metasploit-framework redis-tools sipvicious snmp sslscan testssl.sh nessus
 fileutils logger stringio winrm winrm-fs EyeWitness evil-winrm enum4linux-ng
@@ -37,10 +38,11 @@ icmpsh impacket joomlavs joomscan ligolo-ng logrotten mRemoteNG-Decrypt mimipeng
 mitm_relay moodlescan mooscan nishang nmap-bootstrap-xsl nmap-erpscan noPac plown
 proxychains-ng ptunnel-ng pysap pywerview remote-method-guesser sipvicious smod-1
 ssh_scan sslyze subbrute username-anarchy viproy-voipkit wfuzz wphunter wpscan
-bloodhound ciphey scapy kerbrute JuicyPotato LaZagne Snaffler RoguePotato SharpHound
+ciphey scapy kerbrute JuicyPotato LaZagne Snaffler RoguePotato SharpHound
 
 Default-Credentials fuzzdb PayloadsAllTheThings SecLists wordlists bruteforce-lists
 fuzzing OneListForAll Auto_Wordlists
+```
 
 ## 🛠️ IOT
 

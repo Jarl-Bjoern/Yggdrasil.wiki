@@ -5,8 +5,13 @@ The first step is to download the tool, but this is practically the `BETA` for t
 The easiest way to recognize it is by looking at the `banner` when you start the tool, as the highest version is noted there.
 
 ```bash
+# Download
 sudo git clone https://github.com/Jarl-Bjoern/Yggdrasil/
+
+# Switch_To_Folder
 cd Yggdrasil
+
+# Start_Yggdrasil
 sudo python3 yggdrasil.py
 ```
 

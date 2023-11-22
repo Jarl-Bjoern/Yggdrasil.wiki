@@ -58,7 +58,6 @@ mitm_relay moodlescan mooscan nishang nmap-bootstrap-xsl nmap-erpscan noPac plow
 proxychains-ng ptunnel-ng pysap pywerview remote-method-guesser sipvicious smod-1
 ssh_scan sslyze subbrute username-anarchy viproy-voipkit wfuzz wphunter wpscan
 ciphey scapy kerbrute JuicyPotato LaZagne Snaffler RoguePotato SharpHound
-
 Default-Credentials fuzzdb PayloadsAllTheThings SecLists wordlists bruteforce-lists
 fuzzing OneListForAll Auto_Wordlists
 ```

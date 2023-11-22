@@ -65,6 +65,11 @@ fuzzing OneListForAll Auto_Wordlists
 ## 🛠️ IOT
 
 ## 🛠️ Mobile
+```r
+adb jadx Mobile-Security-Framework-MobSF objection
+nmap-bootstrap-xsl swagger-ui cewler frida-tools
+Postman
+```
 
 ## 🛠️ Red Teaming
 
@@ -79,3 +84,15 @@ fuzzing OneListForAll Auto_Wordlists
 ## Training
 
 ## 🛠️ Web
+```r
+feroxbuster gobuster jython mitmproxy phpggc sqlmap sslscan testssl.sh wapiti whatweb zaproxy
+nessus EyeWitness OWASP-Web-Checklist sslyze proxychains-ng swagger-ui nmap-bootstrap-xsl
+nmap-erpscan wfuzz ffuf chisel pysap PyRFC SAP_GW_RCE_exploit SAP_RECON mitm_relay
+drupwn droopescan CMSmap ac-drupal Typo3Scan T3Scan wpscan Wordpresscan wphunter
+WPSeku joomscan joomlavs moodlescan badmoodle mooscan plown LiferayScan Tyr
+jwt_tool ysoserial.net ApacheTomcatScanner cewler XSStrike XXEinjector joomla-bruteforce
+reverse_shell_splunk tplmap SSTImap beautifulsoup4 Postman ysoserial cookie_quick_manager
+wappalyzer hacktools foxyproxy hackontext penetration_testing_kit multi_account_containers
+jwt_debugger switchyomega user_agent_string_switcher Default-Credentials fuzzdb PayloadsAllTheThings
+SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
+```

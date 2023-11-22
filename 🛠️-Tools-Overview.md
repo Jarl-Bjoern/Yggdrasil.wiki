@@ -25,6 +25,25 @@ veracrypt chrome visual studio code
 
 ## 🛠️ Infrastructure
 ```r
+# Full
+bloodhound crackmapexec dhcpig dnscat2 evolution evil-winrm fcrackzip feroxbuster
+freeipmi gobuster jython metasploit-framework redis-tools sipvicious snmp
+sslscan testssl.sh nessus fileutils logger stringio winrm winrm-fs
+EyeWitness enum4linux-ng PEASS-ng impacket sslyze bettercap viproy-voipkit
+SIPTools sipvicious Responder pywerview ssh_scan Windows-Exploit-Suggester
+proxychains-ng nmap-bootstrap-xsl nmap-erpscan wfuzz SharpHound chisel
+ffuf SAP_GW_RCE_exploit SAP_RECON mitm_relay smod-1 pysap PyRFC drupwn
+droopescan CMSmap ac-drupal Typo3Scan T3Scan wpscan Wordpresscan wphunter
+WPSeku joomscan joomlavs moodlescan badmoodle mooscan plown LiferayScan
+ApacheTomcatScanner Tyr ptunnel-ng cewler SafetyKatz Rubeus MailSniper
+eviltree LaZagne ligolo-ng Web-Shells nishang username-anarchy mimipenguin
+Invoke-TheHash KeyTabExtract subbrute cupp rsync-brute ciphey requests-ntlm
+requests-credssp scapy RemoteMethodGuesser Default-Credentials fuzzdb
+PayloadsAllTheThings SecLists wordlists bruteforce-lists fuzzing OneListForAll
+Auto_Wordlists
+
+
+# Minimal
 bloodhound crackmapexec dhcpig dnscat2 fcrackzip feroxbuster freeipmi gobuster
 metasploit-framework redis-tools sipvicious snmp sslscan testssl.sh nessus
 fileutils logger stringio winrm winrm-fs EyeWitness evil-winrm enum4linux-ng

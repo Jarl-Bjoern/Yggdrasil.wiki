@@ -16,9 +16,15 @@ maven mc mono-complete neovim netfilter-persistent nginx nmap openconnect
 
 opensc podman podman-compose python3-dev python3-pip python3-venv ripgrep ruby-full
 
-screen smbclient squid tmux tor torbrowser-launcher novnc x11vnc
+screen smbclient squid tmux tor torbrowser-launcher novnc x11vnc filezilla
 
-defaultcreds-cheat-sheet docker-compose rust
+flameshot gnome-disk-utility keepassxc kitty i3 meld nitrogen putty python-tk
+
+python3-tk ranger remmina rofi scrot synaptic texstudio thunderbird
+
+opencv-python psutil pyautogui defaultcreds-cheat-sheet docker-compose rust
+
+veracrypt chrome visual studio code
 ```
 
 # 🛠️ Hardening

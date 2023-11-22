@@ -74,6 +74,21 @@ Postman
 ## 🛠️ Red Teaming
 
 ### 🛠️ Active Directory
+bloodhound crackmapexec dnscat2 evil-winrm gpp-decrypt metasploit-framework mitmproxy
+sslscan starkiller testssl.sh nessus PacketWhisper sslyze proxychains-ng chisel
+Sublist3r ptunnel-ng inceptor cewler impacket Responder pywerview cewler SafetyKatz
+Rubeus MailSniper eviltree LaZagne ligolo-ng Web-Shells nishang username-anarchy
+mimipenguin Invoke-TheHash KeyTabExtract subbrute SocksOverRDP PrintSpoofer PowerUpSQL
+Ghostpack-CompiledBinaries PKINITtools cupp noPac firefox_decrypt Inveigh DeimosC2
+BlackMamba Havoc iodine Above PRET cypherhound icmpsh PCredz Watson SessionGopher
+SeBackupPrivilege DomainPasswordSpray mitm6 adPEAS windapsearch Responder-Windows
+SharpRelay pyrdp traitor JAWS ReconDog GodPotato CoercedPotato SweetPotato RottenPotatoNG
+CookieExtractor PwnKit logrotten ntlm_theft PetitPotam adPEAS targetedKerberoast
+HoneyCreds Coercer krbrelayx Powermad PowerGPOAbuse certi gMSADumper adidnsdump
+PowerSploit Covenant bloodhound ciphey requests-ntlm requests-credssp scapy kerbrute
+JuicyPotato LaZagne Snaffler RoguePotato SharpHound Default-Credentials fuzzdb
+PayloadsAllTheThings SecLists wordlists bruteforce-lists fuzzing OneListForAll
+Auto_Wordlists statistically-likely-usernames
 
 ### 🛠️ OSINT
 

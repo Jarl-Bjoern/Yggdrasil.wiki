@@ -1,8 +1,30 @@
 <a name="start_install"></a>
 ## ⚔ Download and start the tool
+The first step is to download the tool, but this is practically the `BETA` for the upcoming release. This means that errors may occur in rare cases, as not all newly implemented features have yet been fully tested.
+
+The easiest way to recognize it is by looking at the `banner` when you start the tool, as the highest version is noted there.
+
 ```bash
 sudo git clone https://github.com/Jarl-Bjoern/Yggdrasil/
 cd Yggdrasil
+sudo python3 yggdrasil.py
+```
+
+If you encounter problems with the above version, you must switch to the stable release using the following instructions.
+
+Visit the page [Releases](https://github.com/Jarl-Bjoern/Yggdrasil/releases) and download the latest version.
+
+```bash
+# Download
+wget https://github.com/Jarl-Bjoern/Yggdrasil/archive/refs/tags/V0.9b.zip
+
+# Unzip_And_Remove_The_Archive
+unzip V0.9b.zip ; rm -f V0.9b.zip
+
+# Switch_To_Folder
+cd Yggdrasil-0.9b
+
+# Start_Yggdrasil
 sudo python3 yggdrasil.py
 ```
 

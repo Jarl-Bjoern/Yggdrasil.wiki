@@ -15,7 +15,7 @@ cd Yggdrasil
 sudo python3 yggdrasil.py
 ```
 
-If you encounter problems with the above version, you must switch to the stable release using the following instructions.
+⚠️ If you encounter problems with the above version, you must switch to the stable release using the following instructions.
 
 Visit the page [Releases](https://github.com/Jarl-Bjoern/Yggdrasil/releases) and download the latest version.
 

@@ -4,7 +4,7 @@ The first step is to download the tool, in the way over `git clone` this is prac
 
 The easiest way to recognize it is by looking at the `banner` when you start the tool, as the highest version is noted there.
 
-<h2>Example of the current stable release</h2>
+### ⚔ Example of the current stable release
 
 ```r
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
@@ -17,7 +17,7 @@ The easiest way to recognize it is by looking at the `banner` when you start the
 
 ```
 
-<h2>Example of the current beta release</h2>
+### ⚔ Example of the current beta release
 
 ```r
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
@@ -32,6 +32,7 @@ The easiest way to recognize it is by looking at the `banner` when you start the
 ⚠️ <strong>The above version numbers may differ in newer releases and are for illustrative purposes only.</strong>
 
 ---
+### ⚔ Download Of The Tool
 
 ```bash
 # Download

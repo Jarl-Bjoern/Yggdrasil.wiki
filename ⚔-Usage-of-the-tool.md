@@ -1,8 +1,33 @@
 <a name="start_install"></a>
 ## ⚔ Download and start the tool
-The first step is to download the tool, but this is practically the `BETA` for the upcoming release. This means that errors may occur in rare cases, as not all newly implemented features have yet been fully tested.
+The first step is to download the tool, in the way over `git clone` this is practically the `BETA` for the upcoming release. This means that errors may occur in rare cases, as not all newly implemented features have yet been fully tested.
 
 The easiest way to recognize it is by looking at the `banner` when you start the tool, as the highest version is noted there.
+
+Example of the current stable release
+```r
+💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
+💀                                                       💀
+💀                      Yggdrasil                        💀
+💀                     Version 0.9b      <--             💀
+💀           Rainer Christian Bjoern Herold              💀
+💀                                                       💀
+💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
+
+```
+
+Example beta release
+```r
+💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
+💀                                                       💀
+💀                      Yggdrasil                        💀
+💀                     Version 0.9c      <--             💀
+💀           Rainer Christian Bjoern Herold              💀
+💀                                                       💀
+💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
+```
+
+---
 
 ```bash
 # Download

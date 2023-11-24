@@ -27,7 +27,7 @@ The easiest way to recognize it is by looking at the `banner` when you start the
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 ```
 
-⚠️ <strong>The above version numbers may differ in more recent releases and are for illustrative purposes only.</strong>
+⚠️ <strong>The above version numbers may differ in newer releases and are for illustrative purposes only.</strong>
 
 ---
 

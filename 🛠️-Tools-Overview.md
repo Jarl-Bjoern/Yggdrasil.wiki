@@ -21,9 +21,9 @@ veracrypt chrome visual studio code
 
 # 🛠️ Pentest
 
-## 🛠️ Cloud
+## 🔧 Cloud
 
-## 🛠️ Infrastructure
+## 🔧 Infrastructure
 ```r
 # Full
 bloodhound crackmapexec dhcpig dnscat2 evolution evil-winrm fcrackzip feroxbuster
@@ -62,18 +62,18 @@ Default-Credentials fuzzdb PayloadsAllTheThings SecLists wordlists bruteforce-li
 fuzzing OneListForAll Auto_Wordlists
 ```
 
-## 🛠️ IOT
+## 🔧 IOT
 
-## 🛠️ Mobile
+## 🔧 Mobile
 ```r
 adb jadx Mobile-Security-Framework-MobSF objection
 nmap-bootstrap-xsl swagger-ui cewler frida-tools
 Postman
 ```
 
-## 🛠️ Red Teaming
+## 🔧 Red Teaming
 
-### 🛠️ Active Directory
+### 🔨 Active Directory
 ```r
 bloodhound crackmapexec dnscat2 evil-winrm gpp-decrypt metasploit-framework mitmproxy
 sslscan starkiller testssl.sh nessus PacketWhisper sslyze proxychains-ng chisel
@@ -92,15 +92,13 @@ PayloadsAllTheThings SecLists wordlists bruteforce-lists fuzzing OneListForAll
 Auto_Wordlists statistically-likely-usernames
 ```
 
-### 🛠️ OSINT
+### 🔨 OSINT
 
-### 🛠️ Phishing
+### 🔨 Phishing
 
-### 🛠️ Physical Pentesting
+### 🔨 Physical Pentesting
 
-## Training
-
-## 🛠️ Web
+## 🔧 Web
 ```r
 feroxbuster gobuster jython mitmproxy phpggc sqlmap sslscan testssl.sh wapiti whatweb zaproxy
 nessus EyeWitness OWASP-Web-Checklist sslyze proxychains-ng swagger-ui nmap-bootstrap-xsl
@@ -113,3 +111,5 @@ wappalyzer hacktools foxyproxy hackontext penetration_testing_kit multi_account_
 jwt_debugger switchyomega user_agent_string_switcher Default-Credentials fuzzdb PayloadsAllTheThings
 SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
 ```
+
+# 🛠️ Training

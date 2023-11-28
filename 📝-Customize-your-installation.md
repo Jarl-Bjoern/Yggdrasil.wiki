@@ -40,7 +40,7 @@ URL Name Method
 3. In the `third place` now follows the `method`, what kind of format the file has and how the program should behave, for example to unpack an archive. A detailed list of the available methods follows in the next chapter.
 
 <a name="method_install"></a>
-## 📝 The following methods are available:
+## 📝 The Following Methods Are Available:
 ### Archive
 With the `Archive` argument you specify that you are downloading an archive, which is then loaded into the provided Python script and unpacked.
 ```bash
@@ -75,7 +75,7 @@ https://addons.mozilla.org/android/downloads/file/3616824/foxyproxy_standard-7.5
 ```
 
 <a name="custom_install_II"></a>
-## 📝 Build from scratch
+## 📝 Build From Scratch
 You can also build the file from scratch. To do this, navigate to the directory `Config/Linux/Custom` and edit the file `install.txt`
 ```bash
 # APT
@@ -168,12 +168,12 @@ In addition, it is also possible that you can place your own scripts or packages
 You must use the parameter `-cP` in combination with the absolute path, as in the example below
 
 <a name="directory_install"></a>
-## Example for all scripts
+## Example For All Scripts
 ```bash
 python3 /opt/Yggdrasil/yggdrasil.py -cP /mnt/MY_DIRECTORY
 ```
 
-## Example for one script
+## Example For One Script
 ```bash
 python3 /opt/Yggdrasil/yggdrasil.py -cP /opt/Yggdrasil/Custom/old-kali-wallpapers.sh
 ```

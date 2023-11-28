@@ -24,7 +24,7 @@ Navigate to the browser on the jumphost and enter the URL `https://<your-kali-ma
 <strong>Notice:</strong> In some cases it can happen that the machine is not simply accessible, try here a SSH tunneling and bind the port in your browser, should this also not work, then the variant is omitted.
 
 <a name="nmap_exclude"></a>
-## ⚙️ Exclude local IP-Addresses within nmap scans
+## ⚙️ Exclude Local IP-Addresses Within Nmap Scans
 In some cases, for example, you may receive an entire network as a target, in which case your Kali machine may also be located. As a result, it would be possible that you discover yourself with multiple vulnerabilities, to avoid this, this feature was built.
 
 Whenever nmap is called, all local addresses are automatically included as exclude parameters, so if you have a network (e.g. `192.168.30.0/24`) as target and your machine has the IP address `192.168.30.50`, this and also the local `IPv6 addresses` will be `ignored`.
@@ -86,7 +86,7 @@ In this example, the alias `yggdrasil-education` was used.
 In addition, I have developed another tool <a href="https://github.com/Jarl-Bjoern/Tyr">TYR</a>, which also loads URLs automatically into the default browser. This is integrated by default in Yggdrasil if you have selected the `Penetration Testing` category `Web` during the installation.
 
 <a name="manual_info_show"></a>
-## ⚙️ Manual Yggdrasil Info show
+## ⚙️ Manual Yggdrasil Info Show
 After installing Yggdrasil you will get a colored output of minor information, sometimes it may be needed again, to ensure this, this feature was built.
 
 With the alias `yggdrasil-info` the output can be given up as often as you like.
@@ -96,7 +96,7 @@ With the alias `yggdrasil-info` the output can be given up as often as you like.
 </p>
 
 <a name="manual_rust_update"></a>
-## ⚙️ Manual rust updater
+## ⚙️ Manual Rust Updater
 In some cases, you may not be able to install various cargo packages due to an outdated version of Rust.
 
 With the alias `yggdrasil-rust-update` you can try to update the current Rust version.
@@ -104,7 +104,7 @@ With the alias `yggdrasil-rust-update` you can try to update the current Rust ve
 **Notice: Only available at version 0.9b**
 
 <a name="ls_replace"></a>
-## ⚙️ Exa as replace for ls
+## ⚙️ Exa As Replace For Ls
 It has been noticed that a colored display of texts makes more sense to find one's way around more quickly, especially with large amounts of data. In the course of this, the tool `ls` was replaced with the tool `Exa`.
 
 **Notice: Note that the replacement is done only if you had selected the configuration of `aliases`, because for this the alias `ls` is overwritten.**
@@ -116,7 +116,7 @@ With the command `ls` exa is used.
 </p>
 
 <a name="#external_scripts"></a>
-## ⚙️ Provided external scripts
+## ⚙️ Provided External Scripts
 The developer has also already provided smaller scripts, which are located in folder `Custom`.
 
 | Bash Script           | Description |
@@ -127,5 +127,10 @@ The developer has also already provided smaller scripts, which are located in fo
 | wlan-driver       | This script is used to install missing WLAN drivers (Currently limited to `rtl88xxau` and `rtl8188eus`). |
 
 The scripts listed can be installed with the `-cP` parameter or manually (eg. `sudo bash /opt/yggdrasil/custom/wlan-driver.sh`).
+
+<a name="#provided_aliases"></a>
+## ⚙️ Provided Aliases
+UNDER CONSTRUCTION
+
 
 <br />

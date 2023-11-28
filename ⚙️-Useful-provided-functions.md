@@ -132,5 +132,18 @@ The scripts listed can be installed with the `-cP` parameter or manually (eg. `s
 ## ⚙️ Provided Aliases
 UNDER CONSTRUCTION
 
+| Alias | Description |
+| ----- | ----------- |
+| grep | UNDER CONSTRUCTION |
+| df | UNDER CONSTRUCTION |
+| du | UNDER CONSTRUCTION |
+| ffs | UNDER CONSTRUCTION |
+| rot13 | UNDER CONSTRUCTION |
+| cls | UNDER CONSTRUCTION |
+| ls | UNDER CONSTRUCTION |
+| nmap | UNDER CONSTRUCTION |
+| sslyze | UNDER CONSTRUCTION |
+| kali-repo-switch | UNDER CONSTRUCTION |
+| microcode-update | UNDER CONSTRUCTION |
 
 <br />

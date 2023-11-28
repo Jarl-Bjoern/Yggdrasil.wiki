@@ -1,10 +1,10 @@
 <a name="start_install"></a>
-## ⚔ Download and start the tool
+## ⚔ Download And Start The Tool
 The first step is to download the tool, in the way over `git clone` this is practically the `BETA` for the upcoming release. This means that errors may occur in rare cases, as not all newly implemented features have yet been fully tested.
 
 The easiest way to recognize it is by looking at the `banner` when you start the tool, as the highest version is noted there.
 
-### ⚔ Example of the current stable release
+### ⚔ Example Of The Current Stable Release
 
 ```r
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
@@ -17,7 +17,7 @@ The easiest way to recognize it is by looking at the `banner` when you start the
 
 ```
 
-### ⚔ Example of the current beta release
+### ⚔ Example Of The Current Beta Release
 
 ```r
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
@@ -32,7 +32,7 @@ The easiest way to recognize it is by looking at the `banner` when you start the
 ⚠️ <strong>The above version numbers may differ in newer releases and are for illustrative purposes only.</strong>
 
 ---
-### ⚔ Downloading yggdrasil
+### ⚔ Downloading Yggdrasil
 
 ```bash
 # Download
@@ -64,7 +64,7 @@ sudo python3 yggdrasil.py
 ```
 
 <a name="help_install"></a>
-## ⚔ Using the help section to see which parameters are available
+## ⚔ Using The Help Section To See Which Parameters Are Available
 ```python
 -------------------------------------------------------------------------------------
 |  Created by Rainer Christian Bjoern Herold                                        |
@@ -170,7 +170,7 @@ optional arguments:
 
 
 <a name="category_install"></a>
-## ⚔ Choose one of the six category types
+## ⚔ Choose One Of The Six Category Types
 
 After starting the program you should see the selection menu below, where you can now choose between several categories.
 
@@ -204,7 +204,7 @@ Your Choice: pentest
 ```
 
 <a name="pentesting_install"></a>
-## ⚔ Choose between the Pentesting categories
+## ⚔ Choose Between The Pentesting Categories
 
 In this chapter you have the possibility to choose between `one` or `multiple` pentesting areas.
 
@@ -265,7 +265,7 @@ Your Choice: 1,5
 ```
 
 <a name="type_install"></a>
-## ⚔ Choose one of the two installation types
+## ⚔ Choose One Of The Two Installation Types
 
 <strong>Notice:</strong> This selection area appears only if you have selected the `Infrastructure` category or `Forensic` before.
 
@@ -291,7 +291,7 @@ Your Choice: full
 ```
 
 <a name="hardening_install"></a>
-## ⚔ Choose between the hardening options
+## ⚔ Choose Between The Hardening Options
 
 In this chapter you can use the provided hardening measures, also here you have the possibility to choose either one or more settings.
 
@@ -321,7 +321,7 @@ Your Choice: 1
 ```
 
 <a name="ssh_install"></a>
-## ⚔ Configurate your SSH IP-Address
+## ⚔ Configurate Your SSH IP-Address
 
 If you selected `SSH hardening` in the previous step, then you will be prompted to select one of the available local IP addresses.
 
@@ -349,7 +349,7 @@ Your Choice: 192.168.56.2
 ```
 
 <a name="best_practice_settings"></a>
-## ⚔ Choose between the provided best practice settings
+## ⚔ Choose Between The Provided Best Practice Settings
 
 Here you can use the best practice settings, also here it is possible that several can be selected.
 
@@ -385,7 +385,7 @@ Your Choice: 1
 ```
 
 <a name="screenrc_settings"></a>
-## ⚔ Choose between one of the two screenrc configs
+## ⚔ Choose Between One Of The Two Screenrc Configs
 
 If you selected the `screenrc` configuration in the previous step, you will now have the choice between two custom configurations.
 
@@ -413,7 +413,7 @@ Your Choice: 1
 ```
 
 <a name="vim_settings"></a>
-## ⚔ Choose between one of the two vim configs
+## ⚔ Choose Between One Of The Two Vim Configs
 
 If you selected the `vim` configuration in the previous step, you will now have the choice between two custom configurations.
 
@@ -441,7 +441,7 @@ Your Choice: 1
 ```
 
 <a name="task_settings"></a>
-## ⚔ Choose between one of the two task settings
+## ⚔ Choose Between One Of The Two Task Settings
 
 If you have selected either the `Updater` or the `Shredder` function, you will be redirected to the page below where you have the choice of creating the automated tasks as either a `Cronjob` or `Systemd Unit`.
 

@@ -3,8 +3,10 @@ If you want to use the provided GUI automation, make sure that the `scrot` and `
 
 Since the newest kali release `Pillow` must be also installed via pip.
 ```
+# Installing_APT_Packages
 sudo apt install -y gnome-screenshot scrot
 
+# Installing_Python_Packages
 pip3 install Pillow
 ```
 

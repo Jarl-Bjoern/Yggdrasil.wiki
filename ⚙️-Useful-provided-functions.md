@@ -1,5 +1,4 @@
-<a name="useful_functions"></a>
-If you have chosen the provided `alias configuration`, you can use the aliases listed in the next chapter.
+The page serves as an overview to show which useful functions have been implemented in the tool.
 
 <a name="encrypted_vnc"></a>
 ## ⚙️ Encrypted VNC Server

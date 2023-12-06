@@ -5,6 +5,9 @@ The tool `Yggdrasil` offers a variety of tools in the corresponding category.
 UNDER CONSTRUCTION
 
 # 🛠️ Forensic
+```r
+
+```
 
 # 🛠️ General
 ```r
@@ -22,10 +25,16 @@ veracrypt chrome visual studio code
 ```
 
 # 🛠️ Hardening
+```r
+
+```
 
 # 🛠️ Pentest
 
 ## 🔧 Cloud
+```r
+
+```
 
 ## 🔧 Infrastructure
 ```r
@@ -67,6 +76,9 @@ fuzzing OneListForAll Auto_Wordlists
 ```
 
 ## 🔧 IOT
+```r
+
+```
 
 ## 🔧 Mobile
 ```r
@@ -97,10 +109,19 @@ Auto_Wordlists statistically-likely-usernames
 ```
 
 ### 🔨 OSINT
+```r
+
+```
 
 ### 🔨 Phishing
+```r
+
+```
 
 ### 🔨 Physical Pentesting
+```r
+
+```
 
 ## 🔧 Web
 ```r
@@ -117,3 +138,6 @@ SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
 ```
 
 # 🛠️ Training
+```r
+
+```

@@ -151,12 +151,19 @@ UNDER CONSTRUCTION
 Various custom configurations can be selected within the selection menu. The exact functions are described as follows.
 
 ### Screenrc
+HomeSen's Config
+<p align='center'>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_homesen_screenrc_conf.png" width=800 height=560>
+</p>
+
+Jarl-Bjoerns Config
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_bjoern_screenrc_conf.png" width=800 height=560>
 </p>
 
 
 ### Tmux
+Jarl-Bjoerns Config
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_tmux_conf.png" width=800 height=560>
 </p>

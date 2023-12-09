@@ -58,8 +58,6 @@ Furthermore, a manual updater for the package manager `Cargo` has also been crea
 
 <strong>Notice:</strong> Only the tools installed by Yggdrasil are affected by an update.
 
-Last but not least, in some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`.
-
 <a name="manual_url_opener"></a>
 ## ⚙️ Manual URL Opener
 In some cases, you may need certain URLs and lack the time to always set them up as home pages in the browser.
@@ -129,8 +127,8 @@ The developer has also already provided smaller scripts, which are located in fo
 The scripts listed can be installed with the `-cP` parameter or manually (eg. `sudo bash /opt/yggdrasil/custom/wlan-driver.sh`).
 
 <a name="#provided_aliases"></a>
-## ⚙️ Provided Aliases
-UNDER CONSTRUCTION
+## ⚙️ More Provided Aliases
+There are many more aliases available, which are implemented by Yggdrasil. A detailed list and description can be found in the table below.
 
 | Alias | Description |
 | ----- | ----------- |
@@ -139,12 +137,10 @@ UNDER CONSTRUCTION
 | du | UNDER CONSTRUCTION |
 | ffs | UNDER CONSTRUCTION |
 | rot13 | UNDER CONSTRUCTION |
-| cls | UNDER CONSTRUCTION |
-| ls | UNDER CONSTRUCTION |
-| nmap | UNDER CONSTRUCTION |
+| cls | This alias can also be used to clear the terminal as usual under Windows. |
 | sslyze | UNDER CONSTRUCTION |
-| kali-repo-switch | UNDER CONSTRUCTION |
-| microcode-update | UNDER CONSTRUCTION |
+| kali-repo-switch | This alias can be used to manually switch between the download repositories `kali-last-snapshot` and `kali-rolling`. |
+| microcode-update | Last but not least, in some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
 
 <a name="#provided_custom_confs"></a>
 ## ⚙️ Provided Custom Configs

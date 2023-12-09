@@ -26,6 +26,7 @@
   - [⚙️ Exa As Replace For Ls](#ls_replace)
   - [⚙️ Provided External Scripts](#external_scripts)
   - [⚙️ Provided Aliases](#provided_aliases)
+  - [⚙️ Provided Multiplexer Configs](#provided_multiplexer)
 - [📝 Customize Your Installation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation)
   - [📝 Method Example](#method_install)
   - [📝 Build From Scratch](#custom_install_II)

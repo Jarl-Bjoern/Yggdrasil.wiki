@@ -147,6 +147,8 @@ UNDER CONSTRUCTION
 
 <a name="#provided_custom_confs"></a>
 ## ⚙️ Provided Custom Configs
+Various custom configurations can be selected within the selection menu. The exact functions are described as follows.
 
+UNDER CONSTRUCTION
 
 <br />

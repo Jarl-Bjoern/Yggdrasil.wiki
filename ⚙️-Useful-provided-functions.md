@@ -152,13 +152,13 @@ Various custom configurations can be selected within the selection menu. The exa
 
 ### Screenrc
 <p align='center'>
-    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_bjoern_screenrc_conf.png" width=760 height=600>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_bjoern_screenrc_conf.png" width=800 height=560>
 </p>
 
 
 ### Tmux
 <p align='center'>
-    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_tmux_conf.png" width=760 height=600>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_tmux_conf.png" width=800 height=560>
 </p>
 
 

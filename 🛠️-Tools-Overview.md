@@ -5,6 +5,22 @@ The tool `Yggdrasil` offers a variety of tools in the corresponding category.
 UNDER CONSTRUCTION
 
 # 🛠️ Forensic
+## 🔧 Cloud
+```r
+
+```
+
+## 🔧 Crypto
+```r
+
+```
+
+## 🔧 Infrastructure
+```r
+
+```
+
+## 🔧 Mobile
 ```r
 
 ```
@@ -139,5 +155,6 @@ SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
 
 # 🛠️ Training
 ```r
-
+juice-shop metasploitable2 webgoat AWSDetonationLab cloudgoat dvca Serverless-Goat vulhub vulnerable-AD
+vulnerable-container
 ```

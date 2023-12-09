@@ -150,6 +150,16 @@ UNDER CONSTRUCTION
 ## ⚙️ Provided Custom Configs
 Various custom configurations can be selected within the selection menu. The exact functions are described as follows.
 
-UNDER CONSTRUCTION
+### Screenrc
+<p align='center'>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_bjoern_screenrc_conf.png" width=474 height=198>
+</p>
+
+
+### Tmux
+<p align='center'>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_tmux_conf.png" width=474 height=198>
+</p>
+
 
 <br />

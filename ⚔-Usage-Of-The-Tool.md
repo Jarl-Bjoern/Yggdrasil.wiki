@@ -475,4 +475,19 @@ In the next step, the script will go through all the configured steps and instal
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggrdasil_installation.gif" width=700 height=500>
 </p>
 
+<a name="update_install"></a>
+## ⚔ Update The Tool
+There are various ways to update the program.
+
+Reset the local git repo and renew it with a pull request.
+```r
+cd /opt/yggdrasil
+git reset --hard HEAD~1 ; git pull
+```
+
+Delete the tool and download again.
+```r
+rm -rf /opt/yggdrasil
+sudo git clone https://github.com/jarl-bjoern/yggdrasil
+```
 <br />

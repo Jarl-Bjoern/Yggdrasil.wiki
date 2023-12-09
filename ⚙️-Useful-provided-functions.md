@@ -153,7 +153,7 @@ The config provided by `@HomeSen` offers a reskin of the original interface.
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_homesen_screenrc_conf.png" width=800 height=560>
 </p>
 
-Jarl-Bjoerns Config
+Jarl-Bjoern's Config
 The config provided by `@Jarl-Bjoern` offers a reskin of the original interface and additionally five tabs are opened at the start of a new `Screen` session.
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_bjoern_screenrc_conf.png" width=800 height=560>
@@ -161,11 +161,17 @@ The config provided by `@Jarl-Bjoern` offers a reskin of the original interface 
 
 
 ### Tmux
-Jarl-Bjoerns Config
+Jarl-Bjoern's Config
 The config provided by `@Jarl-Bjoern` offers a reskin of the original interface.
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_tmux_conf.png" width=800 height=560>
 </p>
 
+### Vim
+HomeSen's Config
+UNDER CONSTRUCTION
+
+Nayaningaloo's Config
+UNDER CONSTRUCTION
 
 <br />

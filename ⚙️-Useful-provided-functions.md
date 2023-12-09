@@ -145,8 +145,8 @@ UNDER CONSTRUCTION
 | kali-repo-switch | UNDER CONSTRUCTION |
 | microcode-update | UNDER CONSTRUCTION |
 
-<a name="#provided_multiplexer"></a>
-## ⚙️ Provided Multiplexer Configs
-UNDER CONSTRUCTION
+<a name="#provided_custom_confs"></a>
+## ⚙️ Provided Custom Configs
+
 
 <br />

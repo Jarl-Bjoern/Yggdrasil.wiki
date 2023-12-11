@@ -8,10 +8,6 @@ In advance, security aspects were also taken into account, since VNC natively ac
 
 Use the alias `yggdrasil-vnc` to set up the instance. In the next step, a password is requested to ensure greater security. A randomly generated password is suitable for this purpose using a password manager.
 
-<p align='center'>
-    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_server.gif" width=700 height=500>
-</p>
-
 <strong>Notice:</strong> In some cases the firewall settings must reconfigured to open up the proxy port `8081`.
 
 Navigate to the browser on the jumphost and enter the URL `https://<your-kali-machine-ip-address>:8081`. After the page has been called up, the self-signed certificate must be accepted and the sub-item "vnc.html" must be navigated to. The password that was previously entered must then be transferred. Any settings can now be made from the jump host.

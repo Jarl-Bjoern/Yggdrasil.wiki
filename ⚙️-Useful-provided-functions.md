@@ -16,11 +16,14 @@ Use the alias `yggdrasil-vnc` to set up the instance. In the next step, a passwo
 
 Navigate to the browser on the jumphost and enter the URL `https://<your-kali-machine-ip-address>:8081`. After the page has been called up, the self-signed certificate must be accepted and the sub-item "vnc.html" must be navigated to. The password that was previously entered must then be transferred. Any settings can now be made from the jump host.
 
-<p align='center'>
-    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_client.gif" width=700 height=500>
-</p>
-
 <strong>Notice:</strong> In some cases it can happen that the machine is not simply accessible, try here a SSH tunneling and bind the port in your browser, should this also not work, then the variant is omitted.
+
+Example:
+<p align='center'>
+    <a href="https://www.youtube.com/watch?v=dcU8esh6ZYo">
+        <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_client.jpg" width=250>
+    </a>
+</p>
 
 <a name="nmap_exclude"></a>
 ## ⚙️ Exclude Local IP-Addresses Within Nmap Scans

@@ -16,7 +16,7 @@ Navigate to the browser on the jumphost and enter the URL `https://<your-kali-ma
 
 <p align='center'>
     <a href="https://www.youtube.com/watch?v=dcU8esh6ZYo">
-        <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_client.jpg" width=800 height=600>
+        <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_client.jpg" width=1024 height=4200>
     </a>
 </p>
 

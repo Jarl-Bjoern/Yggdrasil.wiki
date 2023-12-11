@@ -14,7 +14,7 @@ Navigate to the browser on the jumphost and enter the URL `https://<your-kali-ma
 
 <strong>Notice:</strong> In some cases it can happen that the machine is not simply accessible, try here a SSH tunneling and bind the port in your browser, should this also not work, then the variant is omitted.
 
-<p align='center'>
+<p align='left'>
     <a href="https://www.youtube.com/watch?v=dcU8esh6ZYo">
         <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_client.jpg" width=1024 height=420>
     </a>

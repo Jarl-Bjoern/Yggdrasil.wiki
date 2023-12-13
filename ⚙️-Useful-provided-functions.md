@@ -167,7 +167,14 @@ The config provided by `@Jarl-Bjoern` offers a reskin of the original interface.
 
 ### Vim
 HomeSen's Config
-UNDER CONSTRUCTION
+
+set laststatus=2 forces the status bar to always be displayed
+
+In addition, the status bar shows the following things:
+- the current file
+- which syntax was used
+- the current position of the cursor (column, line and relative to the file size)
+
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vim_config.png">
 </p>

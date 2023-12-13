@@ -168,7 +168,7 @@ The config provided by `@Jarl-Bjoern` offers a reskin of the original interface.
 ### Vim
 HomeSen's Config
 
-set laststatus=2 forces the status bar to always be displayed
+`set laststatus=2` forces the status bar to always be displayed.
 
 In addition, the status bar shows the following things:
 - the current file

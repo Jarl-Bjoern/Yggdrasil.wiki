@@ -168,6 +168,9 @@ The config provided by `@Jarl-Bjoern` offers a reskin of the original interface.
 ### Vim
 HomeSen's Config
 UNDER CONSTRUCTION
+<p align='center'>
+    <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vim_conf.png" width=800 height=560>
+</p>
 
 Nayaningaloo's Config
 UNDER CONSTRUCTION

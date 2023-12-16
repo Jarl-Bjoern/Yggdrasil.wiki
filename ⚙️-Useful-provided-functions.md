@@ -144,7 +144,7 @@ There are many more aliases available, which are implemented by Yggdrasil. A det
 ## ⚙️ Provided Custom Configs
 Various custom configurations can be selected within the selection menu. The exact functions are described as follows.
 
-### Screenrc
+### 🔗 Screenrc
 <h4>HomeSen's Config</h4>
 The config provided by `@HomeSen` offers a reskin of the original interface.
 <p align='center'>
@@ -158,14 +158,14 @@ The config provided by `@Jarl-Bjoern` offers a reskin of the original interface 
 </p>
 
 
-### Tmux
+### 🔗 Tmux
 <h4>Jarl-Bjoern's Config</h4>
 The config provided by `@Jarl-Bjoern` offers a reskin of the original interface.
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_tmux_conf.png" width=800 height=560>
 </p>
 
-### Vim
+### 🔗 Vim
 <h4>HomeSen's Config</h4>
 
 `set laststatus=2` forces the status bar to always be displayed.

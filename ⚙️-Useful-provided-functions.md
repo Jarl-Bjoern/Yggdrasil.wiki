@@ -145,13 +145,13 @@ There are many more aliases available, which are implemented by Yggdrasil. A det
 Various custom configurations can be selected within the selection menu. The exact functions are described as follows.
 
 ### Screenrc
-HomeSen's Config
+<h4>HomeSen's Config</h4>
 The config provided by `@HomeSen` offers a reskin of the original interface.
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_homesen_screenrc_conf.png" width=800 height=560>
 </p>
 
-Jarl-Bjoern's Config
+<h4>Jarl-Bjoern's Config</h4>
 The config provided by `@Jarl-Bjoern` offers a reskin of the original interface and additionally five tabs are opened at the start of a new `Screen` session.
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_bjoern_screenrc_conf.png" width=800 height=560>
@@ -159,14 +159,14 @@ The config provided by `@Jarl-Bjoern` offers a reskin of the original interface 
 
 
 ### Tmux
-Jarl-Bjoern's Config
+<h4>Jarl-Bjoern's Config</h4>
 The config provided by `@Jarl-Bjoern` offers a reskin of the original interface.
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_tmux_conf.png" width=800 height=560>
 </p>
 
 ### Vim
-HomeSen's Config
+<h4>HomeSen's Config</h4>
 
 `set laststatus=2` forces the status bar to always be displayed.
 
@@ -179,7 +179,7 @@ In addition, the status bar shows the following things:
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vim_config.png">
 </p>
 
-Nayaningaloo's Config
+<h4>Nayaningaloo's Config</h4>
 UNDER CONSTRUCTION
 
 <br />

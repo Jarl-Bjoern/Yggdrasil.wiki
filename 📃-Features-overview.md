@@ -35,20 +35,20 @@
         - manual git tools update
         - manual rust updater
         - nmap exclude for local ip addresses
-        - url opener divided by categories (education | forensic | infrastructure | osint | pentesting)
+        - url opener divided by categories (education | forensic | infrastructure | osint | pentesting | web)
       - Functions:
         - base64 function
         - colorized file reader function
-        - vnc server start function (including encrypted proxy server)
+        - vnc server start function (including `encrypted proxy server`)
     - Terminal multiplexer:
         - Screenrc
         - Tmux
     - VIM
-  - Repository change from rolling-release (bleeding-edge) to last-snapshot
+  - Repository change from `rolling-release` (bleeding-edge) to `last-snapshot`
   - Overview about some useful information after the install
 - GUI automation:
-  - accept software licenses
-  - install firefox extensions
+  - accept software licenses (only `veracrypt` atm)
+  - install `firefox` extensions
 - Hardening:
   - Apache
   - Firewall

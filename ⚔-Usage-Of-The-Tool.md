@@ -170,35 +170,36 @@ optional arguments:
 
 
 <a name="category_install"></a>
-## ⚔ Choose One Of The Six Category Types
+## ⚔ Choose One Of The Seven Category Types
 
 After starting the program you should see the selection menu below, where you can now choose between several categories.
 
 You can either use the `full name` of the category or the `number`.
 
-<strong>Notice:</strong> Note that here you can only choose between `one` of the six categories.
+<strong>Notice:</strong> Note that here you can only choose between `one` of the seven categories.
 
 ```bash
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
-💀                     Version 0.9                       💀
+💀                     Version 0.9c                      💀
 💀           Rainer Christian Bjoern Herold              💀
 💀                                                       💀
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 
 
            Please choose between one category
-----------------------------------------------------------
-|                                                        |
-| [1] complete    :  installation of all       toolkits  |
-| [2] custom      :  installation of custom    tools     |
-| [3] forensic    :  installation of forensic  tools     |
-| [4] pentest     :  installation of pentest   tools     |
-| [5] hardening   :  installation of hardening tools     |
-| [6] training    :  installation of training  tools     |
-|                                                        |
-----------------------------------------------------------
+-------------------------------------------------------------
+|                                                           |
+| [1] complete    :  installation of all          toolkits  |
+| [2] custom      :  installation of custom       tools     |
+| [3] forensic    :  installation of forensic     tools     |
+| [4] pentest     :  installation of pentest      tools     |
+| [5] hardening   :  installation of hardening    tools     |
+| [6] training    :  installation of training     tools     |
+| [7] development :  installation of development  tools     |
+|                                                           |
+-------------------------------------------------------------
 
 Your Choice: pentest
 ```

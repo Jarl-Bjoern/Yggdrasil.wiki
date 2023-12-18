@@ -238,7 +238,7 @@ Furthermore, you can take either the `full name` of the category or the `number`
 Your Choice: infrastructure
 ```
 
-<h4>❕Additional</h4>
+<h3>❗Additional</h3>
 
 You can take multiple categories in `number notation` as in the example below, use a `,` to separate them.
 

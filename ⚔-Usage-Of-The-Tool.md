@@ -62,6 +62,7 @@ cd Yggdrasil-0.9b
 # Start_Yggdrasil
 sudo python3 yggdrasil.py
 ```
+<br />
 
 <a name="help_install"></a>
 ## ⚔ Using The Help Section To See Which Parameters Are Available
@@ -167,16 +168,16 @@ optional arguments:
 
                         ---------------------------------------------------------------
 ```
-
+<br />
 
 <a name="category_install"></a>
-## ⚔ Choose One Of The Seven Category Types
+## ⚔ Choose One Of The Available Category Types
 
 After starting the program you should see the selection menu below, where you can now choose between several categories.
 
 You can either use the `full name` of the category or the `number`.
 
-<strong>Notice:</strong> Note that here you can only choose between `one` of the seven categories.
+<strong>Notice:</strong> Note that here you can only choose between `one` of the available categories.
 
 ```bash
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
@@ -203,6 +204,7 @@ You can either use the `full name` of the category or the `number`.
 
 Your Choice: pentest
 ```
+<br />
 
 <a name="pentesting_install"></a>
 ## ⚔ Choose Between The Pentesting Categories
@@ -240,6 +242,7 @@ You can take multiple categories in `number notation` as in the example below, u
 
 <strong>Notice:</strong> The same applies if you write out the name in full (e.g. `infrastructure,web`.
 
+
 ```bash
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
@@ -264,6 +267,7 @@ You can take multiple categories in `number notation` as in the example below, u
 
 Your Choice: 1,5
 ```
+<br />
 
 <a name="type_install"></a>
 ## ⚔ Choose One Of The Two Installation Types
@@ -290,6 +294,7 @@ Your Choice: 1,5
 
 Your Choice: full
 ```
+<br />
 
 <a name="hardening_install"></a>
 ## ⚔ Choose Between The Hardening Options
@@ -320,6 +325,7 @@ In this chapter you can use the provided hardening measures, also here you have 
 
 Your Choice: 1
 ```
+<br />
 
 <a name="ssh_install"></a>
 ## ⚔ Configurate Your SSH IP-Address
@@ -348,6 +354,7 @@ If you selected `SSH hardening` in the previous step, then you will be prompted 
 Your Choice: 192.168.56.2
 
 ```
+<br />
 
 <a name="best_practice_settings"></a>
 ## ⚔ Choose Between The Provided Best Practice Settings
@@ -384,6 +391,7 @@ Here you can use the best practice settings, also here it is possible that sever
 
 Your Choice: 1
 ```
+<br />
 
 <a name="screenrc_settings"></a>
 ## ⚔ Choose Between One Of The Two Screenrc Configs
@@ -412,6 +420,7 @@ Thanks here again to `@HomeSen`.
 Your Choice: 1
 
 ```
+<br />
 
 <a name="vim_settings"></a>
 ## ⚔ Choose Between One Of The Two Vim Configs
@@ -440,6 +449,7 @@ Thanks here again to the people `@HomeSen` and `@nayaningaloo`.
 Your Choice: 1
 
 ```
+<br />
 
 <a name="task_settings"></a>
 ## ⚔ Choose Between One Of The Two Task Settings
@@ -466,6 +476,7 @@ If you have selected either the `Updater` or the `Shredder` function, you will b
 Your Choice: 1
 
 ```
+<br />
 
 <a name="example_install_process"></a>
 ## ⚔ Installation Process

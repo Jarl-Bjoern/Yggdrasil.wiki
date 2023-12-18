@@ -39,6 +39,7 @@
   - [⚙️ Provided External Scripts](#external_scripts)
   - [⚙️ Provided Aliases](#provided_aliases)
   - [⚙️ Provided Custom Configs](#provided_custom_confs)
+- [☢️ Cheat Sheet](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%98%A2%EF%B8%8F-Cheat-Sheet)
 - [📝 Customize Your Installation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation)
   - [📝 Method Example](#method_install)
   - [📝 Build From Scratch](#custom_install_II)

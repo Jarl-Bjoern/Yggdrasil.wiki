@@ -238,8 +238,9 @@ Furthermore, you can take either the `full name` of the category or the `number`
 Your Choice: infrastructure
 ```
 
-<h4>Additional</h4>
-❕ You can take multiple categories in `number notation` as in the example below, use a `,` to separate them.
+<h4>❕Additional</h4>
+
+You can take multiple categories in `number notation` as in the example below, use a `,` to separate them.
 
 <strong>Notice:</strong> The same applies if you write out the name in full (e.g. `infrastructure,web`.
 

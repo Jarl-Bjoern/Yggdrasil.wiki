@@ -1,5 +1,5 @@
+<a name="own_setting">
 ## 📃 Ability to configure your own setting
-
 |   |
 | - |
 | - Changing the default installation path to your own |
@@ -7,6 +7,7 @@
 | - Include a custom path of your own scripts or dpkg packages |
 <br />
 
+<a name="automation_download">
 ## 📃 Automation download of tools from the following categories
 |   |
 | - |
@@ -20,6 +21,7 @@
 | - pip |
 <br />
 
+<a name="best_practice">
 ## 📃 Best Practice settings
 - Automated cleaning tasks:
   - cleaning task to remove old container images
@@ -57,6 +59,7 @@
   - Overview about some useful information after the install
 <br />
 
+<a name="gui_automation">
 ## 📃 GUI automation
 |   |
 | - |
@@ -64,6 +67,7 @@
 | - install `firefox` extensions |
 <br />
 
+<a name="hardening">
 ## 📃 Hardening
 |   |
 | - |

@@ -154,6 +154,8 @@ The config provided by `@HomeSen` offers a reskin of the original interface.
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_homesen_screenrc_conf.png" width=800 height=560>
 </p>
 
+----
+
 <h4>Jarl-Bjoern's Config</h4>
 
 The config provided by `@Jarl-Bjoern` offers a reskin of the original interface and additionally five tabs are opened at the start of a new `Screen` session.
@@ -183,6 +185,8 @@ In addition, the status bar shows the following things:
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vim_config.png">
 </p>
+
+---
 
 <h4>Nayaningaloo's Config</h4>
 UNDER CONSTRUCTION

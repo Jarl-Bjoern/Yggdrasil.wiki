@@ -4,6 +4,7 @@ The tool `Yggdrasil` offers a variety of tools in the corresponding category.
 
 UNDER CONSTRUCTION
 
+<a name="forensic"></a>
 # 🛠️ Forensic
 ## 🔧 Cloud
 ```r
@@ -25,6 +26,7 @@ UNDER CONSTRUCTION
 
 ```
 
+<a name="general"></a>
 # 🛠️ General
 ```r
 ansible apache2 bat charon-cmd curl docker.io exa fish g++ g++-multilib gcc gcc-multilib
@@ -40,11 +42,13 @@ opencv-python psutil pyautogui defaultcreds-cheat-sheet docker-compose rust
 veracrypt chrome visual studio code
 ```
 
+<a name="hardening"></a>
 # 🛠️ Hardening
 ```r
 
 ```
 
+<a name="pentest"></a>
 # 🛠️ Pentest
 
 ## 🔧 Cloud
@@ -103,9 +107,23 @@ nmap-bootstrap-xsl swagger-ui cewler frida-tools
 Postman
 ```
 
-## 🔧 Red Teaming
+## 🔧 Web
+```r
+feroxbuster gobuster jython mitmproxy phpggc sqlmap sslscan testssl.sh wapiti whatweb zaproxy
+nessus EyeWitness OWASP-Web-Checklist sslyze proxychains-ng swagger-ui nmap-bootstrap-xsl
+nmap-erpscan wfuzz ffuf chisel pysap PyRFC SAP_GW_RCE_exploit SAP_RECON mitm_relay
+drupwn droopescan CMSmap ac-drupal Typo3Scan T3Scan wpscan Wordpresscan wphunter
+WPSeku joomscan joomlavs moodlescan badmoodle mooscan plown LiferayScan Tyr
+jwt_tool ysoserial.net ApacheTomcatScanner cewler XSStrike XXEinjector joomla-bruteforce
+reverse_shell_splunk tplmap SSTImap beautifulsoup4 Postman ysoserial cookie_quick_manager
+wappalyzer hacktools foxyproxy hackontext penetration_testing_kit multi_account_containers
+jwt_debugger switchyomega user_agent_string_switcher Default-Credentials fuzzdb PayloadsAllTheThings
+SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
+```
+<a name="red_teaming"></a>
+# 🛠️ Red Teaming
 
-### 🔨 Active Directory
+## 🔧 Active Directory
 ```r
 bloodhound crackmapexec dnscat2 evil-winrm gpp-decrypt metasploit-framework mitmproxy
 sslscan starkiller testssl.sh nessus PacketWhisper sslyze proxychains-ng chisel
@@ -124,35 +142,22 @@ PayloadsAllTheThings SecLists wordlists bruteforce-lists fuzzing OneListForAll
 Auto_Wordlists statistically-likely-usernames
 ```
 
-### 🔨 OSINT
+### 🔧 OSINT
 ```r
 
 ```
 
-### 🔨 Phishing
+### 🔧 Phishing
 ```r
 
 ```
 
-### 🔨 Physical Pentesting
+### 🔧 Physical Pentesting
 ```r
 
 ```
 
-## 🔧 Web
-```r
-feroxbuster gobuster jython mitmproxy phpggc sqlmap sslscan testssl.sh wapiti whatweb zaproxy
-nessus EyeWitness OWASP-Web-Checklist sslyze proxychains-ng swagger-ui nmap-bootstrap-xsl
-nmap-erpscan wfuzz ffuf chisel pysap PyRFC SAP_GW_RCE_exploit SAP_RECON mitm_relay
-drupwn droopescan CMSmap ac-drupal Typo3Scan T3Scan wpscan Wordpresscan wphunter
-WPSeku joomscan joomlavs moodlescan badmoodle mooscan plown LiferayScan Tyr
-jwt_tool ysoserial.net ApacheTomcatScanner cewler XSStrike XXEinjector joomla-bruteforce
-reverse_shell_splunk tplmap SSTImap beautifulsoup4 Postman ysoserial cookie_quick_manager
-wappalyzer hacktools foxyproxy hackontext penetration_testing_kit multi_account_containers
-jwt_debugger switchyomega user_agent_string_switcher Default-Credentials fuzzdb PayloadsAllTheThings
-SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
-```
-
+<a name="training"></a>
 # 🛠️ Training
 ```r
 juice-shop metasploitable2 webgoat AWSDetonationLab cloudgoat dvca Serverless-Goat vulhub vulnerable-AD

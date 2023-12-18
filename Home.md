@@ -13,5 +13,6 @@ You can choose the topics from the provided `Table of Contents` on the right sid
 - [⚔ Usage Of The Tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Usage-of-the-tool)
 - [🔧 Using The Automated Variant](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%94%A7-Using-the-automated-variant)
 - [⚙️ Useful Provided Functions](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions)
+- [☢️ Cheat Sheet](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%98%A2%EF%B8%8F-Cheat-Sheet)
 - [📝 Customize Your Installation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation)
 

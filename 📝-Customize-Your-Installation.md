@@ -164,6 +164,8 @@ In addition, it is also possible that you can place your own scripts or packages
 | edge-install    | This will post-install the Edge web browser. |
 | old-kali-wallpapers   | With this script you can install all wallpapers from older Kali releases. |
 | wlan-driver       | This script is used to install missing WLAN drivers (Currently limited to `rtl88xxau` and `rtl8188eus`). |
+| covenant_install | UNDER CONSTRUCTION |
+| burp_install | UNDER CONSTRUCTION |
 
 You must use the parameter `-cP` in combination with the absolute path, as in the example below
 

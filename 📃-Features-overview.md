@@ -1,30 +1,39 @@
-- Ability to configure your own setting:
-  - Changing the default installation path to your own
-  - Custom config based on the provided template
-  - Include a custom path of your own scripts or dpkg packages
-- Automation download of tools from the following categories:
-  - APT
-  - Cargo
-  - Custom websites (via wget)
-  - Docker
-  - Gem
-  - Github (normal | specific branch | submodules)
-  - Go
-  - pip
-- Best Practice settings:
-  - Automated cleaning tasks:
-    - cleaning task to remove old container images
-    - shredding task to delete your penetration test results for privacy reasons after 90 days (default) or after a custom number of days
-  - Automated monitoring task to check for newly added programs (via GitHub) within the tool path in order to take them into account for updates
-  - Automated updater (crontab | systemd timer):
+## 📃 Ability to configure your own setting
+
+|   |
+| - |
+| - Changing the default installation path to your own |
+| - Custom config based on the provided template |
+| - Include a custom path of your own scripts or dpkg packages |
+<br />
+
+## 📃 Automation download of tools from the following categories
+|   |
+| - |
+| - APT |
+| - Cargo |
+| - Custom websites (via wget) |
+| - Docker |
+| - Gem |
+| - Github (normal | specific branch | submodules) |
+| - Go |
+| - pip |
+<br />
+
+## 📃 Best Practice settings
+- Automated cleaning tasks:
+  - cleaning task to remove old container images
+  - shredding task to delete your penetration test results for privacy reasons after 90 days (default) or after a custom number of days
+- Automated monitoring task to check for newly added programs (via GitHub) within the tool path in order to take them into account for updates
+- Automated updater (crontab / systemd timer):
     - Cargo tools
     - Docker images
     - GIT tools
     - Important pip packages
     - OS
     - Rust
-  - Changing the default hostname
-  - Custom configuration
+- Changing the default hostname
+- Custom configuration
     - BASHRC and ZSHRC:
       - Alias:
         - callable yggdrasil best practice information after the installation
@@ -46,14 +55,22 @@
     - VIM
   - Repository change from `rolling-release` (bleeding-edge) to `last-snapshot`
   - Overview about some useful information after the install
-- GUI automation:
-  - accept software licenses (only `veracrypt` atm)
-  - install `firefox` extensions
-- Hardening:
-  - Apache
-  - Firewall
-  - Kernel
-  - nginx
-  - SSH
+<br />
+
+## 📃 GUI automation
+|   |
+| - |
+| - accept software licenses (only `veracrypt` atm) |
+| - install `firefox` extensions |
+<br />
+
+## 📃 Hardening
+|   |
+| - |
+| - Apache |
+| - Firewall |
+| - Kernel |
+| - nginx |
+| - SSH |
 
 <br />

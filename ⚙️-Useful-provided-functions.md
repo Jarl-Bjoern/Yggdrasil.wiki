@@ -111,7 +111,7 @@ With the command `ls` exa is used.
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/exa_demonstration.jpg" width=474 height=198>
 </p>
 
-<a name="#external_scripts"></a>
+<a name="external_scripts"></a>
 ## ⚙️ Provided External Scripts
 The developer has also already provided smaller scripts, which are located in folder `Custom`.
 
@@ -126,7 +126,7 @@ The developer has also already provided smaller scripts, which are located in fo
 
 The scripts listed can be installed with the `-cP` parameter or manually (eg. `sudo bash /opt/yggdrasil/custom/wlan-driver.sh`).
 
-<a name="#provided_aliases"></a>
+<a name="provided_aliases"></a>
 ## ⚙️ More Provided Aliases
 There are many more aliases available, which are implemented by Yggdrasil. A detailed list and description can be found in the table below.
 
@@ -142,7 +142,7 @@ There are many more aliases available, which are implemented by Yggdrasil. A det
 | kali-repo-switch | This alias can be used to manually switch between the download repositories `kali-last-snapshot` and `kali-rolling`. |
 | microcode-update | Last but not least, in some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
 
-<a name="#provided_custom_confs"></a>
+<a name="provided_custom_confs"></a>
 ## ⚙️ Provided Custom Configs
 Various custom configurations can be selected within the selection menu. The exact functions are described as follows.
 

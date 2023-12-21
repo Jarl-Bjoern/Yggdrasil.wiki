@@ -490,6 +490,7 @@ In the next step, the script will go through all the configured steps and instal
 <p align=center>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggrdasil_installation.gif" width=700 height=500>
 </p>
+<br /><br /><br />
 
 <a name="update_install"></a>
 ## ⚔ Update The Tool

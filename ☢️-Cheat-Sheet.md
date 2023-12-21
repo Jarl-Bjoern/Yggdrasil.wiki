@@ -2,10 +2,10 @@ UNDER CONSTRUCTION
 
 | Command | Description |
 | ---- | --- |
-| python3 yggdrasil.py -aL | UNDER CONSTRUCTION |
-| python3 yggdrasil.py -sH | UNDER CONSTRUCTION |
-| python3 yggdrasil.py -sU | UNDER CONSTRUCTION |
-| python3 yggdrasil.py -sI | UNDER CONSTRUCTION |
-| python3 yggdrasil.py -sC | UNDER CONSTRUCTION |
-| python3 yggdrasil.py -tP | UNDER CONSTRUCTION |
-| python3 yggdrasil.py -hN | UNDER CONSTRUCTION |
+| `python3 yggdrasil.py -aL` | UNDER CONSTRUCTION |
+| `python3 yggdrasil.py -sH` | UNDER CONSTRUCTION |
+| `python3 yggdrasil.py -sU` | UNDER CONSTRUCTION |
+| `python3 yggdrasil.py -sI` | UNDER CONSTRUCTION |
+| `python3 yggdrasil.py -sC` | UNDER CONSTRUCTION |
+| `python3 yggdrasil.py -tP` | UNDER CONSTRUCTION |
+| `python3 yggdrasil.py -hN` | UNDER CONSTRUCTION |

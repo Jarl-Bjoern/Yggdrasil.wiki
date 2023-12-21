@@ -165,17 +165,17 @@ PayloadsAllTheThings SecLists wordlists bruteforce-lists fuzzing OneListForAll
 Auto_Wordlists statistically-likely-usernames
 ```
 
-### 🔧 OSINT
+## 🔧 OSINT
 ```r
 
 ```
 
-### 🔧 Phishing
+## 🔧 Phishing
 ```r
 
 ```
 
-### 🔧 Physical Pentesting
+## 🔧 Physical Pentesting
 ```r
 
 ```
@@ -186,4 +186,22 @@ Auto_Wordlists statistically-likely-usernames
 ```r
 juice-shop metasploitable2 webgoat AWSDetonationLab cloudgoat dvca Serverless-Goat vulhub vulnerable-AD
 vulnerable-container
+```
+<br /><br /><br />
+
+<a name="development"></a>
+# 🛠️ Development
+## 🔧 Source Code Analysis
+```r
+
+```
+
+## 🔧 Reverse Engineering
+```r
+
+```
+
+## 🔧 Exploit Development
+```r
+
 ```

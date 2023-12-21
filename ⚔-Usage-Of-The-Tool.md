@@ -4,7 +4,7 @@ The first step is to download the tool, in the way over `git clone` this is prac
 
 The easiest way to recognize it is by looking at the `banner` when you start the tool, as the highest version is noted there.
 
-### ⚔ Example Of The Current Stable Release
+### 🗡️ Example Of The Current Stable Release
 
 ```r
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
@@ -17,7 +17,7 @@ The easiest way to recognize it is by looking at the `banner` when you start the
 
 ```
 
-### ⚔ Example Of The Current Beta Release
+### 🗡️ Example Of The Current Beta Release
 
 ```r
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
@@ -32,7 +32,7 @@ The easiest way to recognize it is by looking at the `banner` when you start the
 ⚠️ <strong>The above version numbers may differ in newer releases and are for illustrative purposes only.</strong>
 
 ---
-### ⚔ Downloading Yggdrasil
+### 🗡️ Downloading Yggdrasil
 
 ```bash
 # Download

@@ -3,6 +3,7 @@ The tool `Yggdrasil` offers a variety of tools in the corresponding category.
 ⚠️ <strong>There may be slight deviations at intervals, for example when tools are replaced, and it serves primarily as a rough overview.</strong>
 
 UNDER CONSTRUCTION
+<br /><br /><br />
 
 <a name="forensic"></a>
 # 🛠️ Forensic
@@ -52,12 +53,14 @@ python3-tk ranger remmina rofi scrot synaptic texstudio thunderbird
 opencv-python psutil pyautogui defaultcreds-cheat-sheet docker-compose rust
 veracrypt chrome
 ```
+<br /><br /><br />
 
 <a name="hardening"></a>
 # 🛠️ Hardening
 ```r
 
 ```
+<br /><br /><br />
 
 <a name="pentest"></a>
 # 🛠️ Pentest
@@ -131,6 +134,8 @@ wappalyzer hacktools foxyproxy hackontext penetration_testing_kit multi_account_
 jwt_debugger switchyomega user_agent_string_switcher Default-Credentials fuzzdb PayloadsAllTheThings
 SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
 ```
+<br /><br /><br />
+
 <a name="red_teaming"></a>
 # 🛠️ Red Teaming
 
@@ -167,6 +172,7 @@ Auto_Wordlists statistically-likely-usernames
 ```r
 
 ```
+<br /><br /><br />
 
 <a name="training"></a>
 # 🛠️ Training

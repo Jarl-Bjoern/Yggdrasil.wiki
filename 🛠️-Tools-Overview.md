@@ -18,18 +18,28 @@ UNDER CONSTRUCTION
 
 ## 🔧 Infrastructure
 ```r
-
+autoconf automake bison build-essential bulk-extractor ewf-tools flex foremost ghidra hexedit jadx
+jd-gui kpartx libtool libyara-dev libyara9 libclang-dev libncurses-dev lvm2 make moreutils qemu-utils
+sleuthkit tree dfir-toolkit dionysos evtx evtxtools mft2bodyfile ntdsextract2 nt_hive2 regview stringsext
+usnjrnl xsv dislocker hayabusa regrippy ripgrep stringsext plaso evtxtract
 ```
 
 ## 🔧 Mobile
 ```r
-
+adb afflib-tools apfsprogs apfs-dkms aptitude autoconf binwalk build-essential btrfs-progs cmake
+checkinstall dc3dd dislocker exiv2 exiftool ewf-tools f2fs-tools fastboot feh flex foremost gparted
+grsync gstreamer1.0-plugins-bad hfsplus hfsprogs jfsutils libewf-dev libafflib-dev libssl-dev libplist-dev
+libavahi-compat-libdnssd-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libvmdk-dev libvhdi-dev
+libvhdi-utils libvshadow-utils libscca-utils libbde-utils libvmdk-utils libqcow-utils libfsntfs-utils
+libluksde-utils libsmraw-utils libfvde-utils libqt5help5 lvm2 mdadm partclone python3-dfvfs python3-pip
+qemu-system-x86-64 regripper net-tools ssh sshfs sqlite3 scalpel sleuthkit unyaffs vlc xxdiff xmount
+xfsprogs zfs-dkms pytsk3 analyzeMFT plaso yaffshiv 
 ```
 
 <a name="general"></a>
 # 🛠️ General
 ```r
-ansible apache2 bat charon-cmd curl docker.io exa fish g++ g++-multilib gcc gcc-multilib
+ansible apache2 bat charon-cmd curl docker.io docker-compose exa fish g++ g++-multilib gcc gcc-multilib
 gem git gnutls-bin golang hexedit htop iptables-persistent libcharon-extra-plugins
 libcharon-extauth-plugins libcurl4-openssl-dev libimage-exiftool-perl libldap2-dev
 libmnl-dev libnftnl-dev libsasl2-dev libssl-dev libstrongswan-extra-plugins
@@ -39,7 +49,7 @@ screen smbclient squid tmux tor torbrowser-launcher novnc x11vnc filezilla
 flameshot gnome-disk-utility keepassxc kitty i3 meld nitrogen putty python-tk
 python3-tk ranger remmina rofi scrot synaptic texstudio thunderbird
 opencv-python psutil pyautogui defaultcreds-cheat-sheet docker-compose rust
-veracrypt chrome visual studio code
+veracrypt chrome
 ```
 
 <a name="hardening"></a>

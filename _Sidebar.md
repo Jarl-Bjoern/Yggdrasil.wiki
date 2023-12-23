@@ -28,6 +28,7 @@
   - [⚔ Choose Between One Of The Two Task Settings](#task_settings)
   - [⚔ Installation Process](#example_install_process)
   - [⚔ Update The Tool](#update_install)
+  - [⚔ Monitoring The Systemd Units](#monitor_units)
 - [🔧 Using The Automated Variant](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%94%A7-Using-the-automated-variant)
 - [⚙️ Useful Provided Functions](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions)
   - [⚙️ Encrypted VNC Server](#encrypted_vnc)

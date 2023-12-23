@@ -19,7 +19,7 @@ Navigate to the browser on the jumphost and enter the URL `https://<your-kali-ma
         <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_client.jpg" width=1024 height=420>
     </a>
 </p>
-<br /><br /><br />
+<br /><br />
 
 <a name="nmap_exclude"></a>
 ## ⚙️ Exclude Local IP-Addresses Within Nmap Scans
@@ -36,7 +36,7 @@ Host is up (0.00054s latency).
 
 ...
 ```
-<br /><br /><br />
+<br /><br />
 
 <a name="manual_tool_updater"></a>
 ## ⚙️ Manual Tools Updater
@@ -57,7 +57,7 @@ Furthermore, a manual updater for the package manager `Cargo` has also been crea
 <strong>Important:</strong> Be careful not to remove the two files `update.info` and `update_cargo.info` from your installation directory, they contain the packages that will be updated.
 
 <strong>Notice:</strong> Only the tools installed by Yggdrasil are affected by an update.
-<br /><br /><br />
+<br /><br />
 
 <a name="manual_url_opener"></a>
 ## ⚙️ Manual URL Opener
@@ -83,7 +83,7 @@ In this example, the alias `yggdrasil-education` was used.
 <br />
 
 In addition, I have developed another tool <a href="https://github.com/Jarl-Bjoern/Tyr">TYR</a>, which also loads URLs automatically into the default browser. This is integrated by default in Yggdrasil if you have selected the `Penetration Testing` category `Web` during the installation.
-<br /><br /><br />
+<br /><br />
 
 <a name="manual_info_show"></a>
 ## ⚙️ Manual Yggdrasil Info Show
@@ -94,7 +94,7 @@ With the alias `yggdrasil-info` the output can be given up as often as you like.
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_info.gif" width=700 height=500>
 </p>
-<br /><br /><br />
+<br /><br />
 
 <a name="manual_rust_update"></a>
 ## ⚙️ Manual Rust Updater
@@ -103,7 +103,7 @@ In some cases, you may not be able to install various cargo packages due to an o
 With the alias `yggdrasil-rust-update` you can try to update the current Rust version.
 
 **Notice: Only available at version 0.9b**
-<br /><br /><br />
+<br /><br />
 
 <a name="ls_replace"></a>
 ## ⚙️ Exa As Replace For Ls
@@ -116,7 +116,7 @@ With the command `ls` exa is used.
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/exa_demonstration.jpg" width=474 height=198>
 </p>
-<br /><br /><br />
+<br /><br />
 
 <a name="external_scripts"></a>
 ## ⚙️ Provided External Scripts
@@ -132,7 +132,7 @@ The developer has also already provided smaller scripts, which are located in fo
 | burp_install | UNDER CONSTRUCTION |
 
 The scripts listed can be installed with the `-cP` parameter or manually (eg. `sudo bash /opt/yggdrasil/custom/wlan-driver.sh`).
-<br /><br /><br />
+<br /><br />
 
 <a name="provided_aliases"></a>
 ## ⚙️ More Provided Aliases
@@ -150,7 +150,8 @@ There are many more aliases available, which are implemented by Yggdrasil. A det
 | microcode-update | Last but not least, in some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
 | rot13 | UNDER CONSTRUCTION |
 | sslyze | This command activates all options when checking TLS with sslyze. |
-<br /><br /><br />
+
+<br /><br />
 
 <a name="provided_custom_confs"></a>
 ## ⚙️ Provided Custom Configs

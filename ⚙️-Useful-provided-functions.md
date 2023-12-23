@@ -116,7 +116,7 @@ With the command `ls` exa is used.
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/exa_demonstration.jpg" width=474 height=198>
 </p>
-<br /><br />
+<br />
 
 <a name="external_scripts"></a>
 ## ⚙️ Provided External Scripts

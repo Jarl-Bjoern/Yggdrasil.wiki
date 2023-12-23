@@ -15,7 +15,7 @@
   - [🛠️ Training](#training)
   - [🛠️ Development](#development)
 - [⛓️ Preparations](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9B%93%EF%B8%8F--Preparations)
-- [⚔ Usage Of The Tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Usage-of-the-tool)
+- [⚔ Tool Usage](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Usage-of-the-tool)
   - [⚔ Download And Start The Tool](#start_install)
   - [⚔ Using The Help Section To See Which Parameters Are Available](#help_install)
   - [⚔ Choose One Of The Six Category Types](#category_install)

@@ -53,11 +53,11 @@ The argument `DPKG` is used to download a package, which will be imported/instal
 # Wget
 https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb chrome DPKG
 ```
-### Executeable
-With `Executeable`, you specify that you are downloading an executable file that is for example downloadable via Github like kerbrute.
+### Executable
+With `Executable`, you specify that you are downloading an executable file that is for example downloadable via Github like kerbrute.
 ```bash
 # Wget
-https://github.com/ropnop/kerbrute/releases/download/v1.0.3/kerbrute_linux_amd64 kerbrute Executeable
+https://github.com/ropnop/kerbrute/releases/download/v1.0.3/kerbrute_linux_amd64 kerbrute Executable
 ```
 ### Installer
 The `Installer` argument specifies that you download an installation package like .msi, which is subsequently launched, as is done with the Soap UI ready, for example, if you use the template for web penetration testing.

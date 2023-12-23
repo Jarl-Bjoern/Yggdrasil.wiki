@@ -132,16 +132,17 @@ There are many more aliases available, which are implemented by Yggdrasil. A det
 
 | Alias | Description |
 | ----- | ----------- |
-| grep | The matches are highlighted in red. |
+| cls | This alias can also be used to clear the terminal as usual under Windows. |
 | df | The command displays the output as human readable. |
 | du | The command displays the output as human readable. |
 | ffs | The last command is repeated with sudo. |
-| rot13 | UNDER CONSTRUCTION |
-| la | The output is displayed as a listing form. |
-| cls | This alias can also be used to clear the terminal as usual under Windows. |
-| sslyze | This command activates all options when checking TLS with sslyze. |
+| grep | The matches are highlighted in red. |
 | kali-repo-switch | This alias can be used to manually switch between the download repositories `kali-last-snapshot` and `kali-rolling`. |
+| ls_old | This alias was designed to use the old `ls` command instead of the new one with `exa`. |
 | microcode-update | Last but not least, in some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
+| rot13 | UNDER CONSTRUCTION |
+| sslyze | This command activates all options when checking TLS with sslyze. |
+
 
 <a name="provided_custom_confs"></a>
 ## ⚙️ Provided Custom Configs

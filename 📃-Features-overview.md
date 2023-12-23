@@ -1,24 +1,20 @@
 <a name="own_setting"></a>
 ## 📃 Ability to configure your own setting
-|   |
-| - |
-| - Changing the default installation path to your own |
-| - Custom config based on the provided template |
-| - Include a custom path of your own scripts or dpkg packages |
+- Changing the default installation path to your own
+- Custom config based on the provided template
+- Include a custom path of your own scripts or dpkg packages
 <br />
 
 <a name="automation_download"></a>
 ## 📃 Automation download of tools from the following categories
-|   |
-| - |
-| - APT |
-| - Cargo |
-| - Custom websites (via wget) |
-| - Docker |
-| - Gem |
-| - Github (normal | specific branch | submodules) |
-| - Go |
-| - pip |
+- APT
+- Cargo
+- Custom websites (via wget)
+- Docker
+- Gem
+- Github (normal | specific branch | submodules)
+- Go
+- pip
 <br />
 
 <a name="best_practice"></a>
@@ -61,20 +57,16 @@
 
 <a name="gui_automation"></a>
 ## 📃 GUI automation
-|   |
-| - |
-| - accept software licenses (only `veracrypt` atm) |
-| - install `firefox` extensions |
+- accept software licenses (only `veracrypt` atm)
+- install `firefox` extensions
 <br />
 
 <a name="hardening"></a>
 ## 📃 Hardening
-|   |
-| - |
-| - Apache |
-| - Firewall |
-| - Kernel |
-| - nginx |
-| - SSH |
+- Apache
+- Firewall
+- Kernel
+- nginx
+- SSH
 
 <br />

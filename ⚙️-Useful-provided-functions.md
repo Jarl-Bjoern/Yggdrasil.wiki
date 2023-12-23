@@ -19,7 +19,7 @@ Navigate to the browser on the jumphost and enter the URL `https://<your-kali-ma
         <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_vnc_client.jpg" width=1024 height=420>
     </a>
 </p>
-<br /><br />
+<br />
 
 <a name="nmap_exclude"></a>
 ## ⚙️ Exclude Local IP-Addresses Within Nmap Scans
@@ -94,7 +94,7 @@ With the alias `yggdrasil-info` the output can be given up as often as you like.
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_info.gif" width=700 height=500>
 </p>
-<br /><br />
+<br />
 
 <a name="manual_rust_update"></a>
 ## ⚙️ Manual Rust Updater

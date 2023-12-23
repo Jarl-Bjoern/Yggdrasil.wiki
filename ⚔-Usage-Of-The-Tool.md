@@ -511,7 +511,7 @@ sudo git clone https://github.com/jarl-bjoern/yggdrasil
 
 <a name="monitor_units"></a>
 ## ⚔ Monitoring The Systemd Units
-UNDER CONSTRUCTION
+In some cases it can be useful to check whether the units are working. The overview below and a sample excerpt of the command can be used for this purpose.
 
 | Unit | Description |
 | --- | --- |

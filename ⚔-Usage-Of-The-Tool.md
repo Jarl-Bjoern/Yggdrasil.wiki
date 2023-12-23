@@ -507,4 +507,12 @@ Delete the tool and download again.
 rm -rf /opt/yggdrasil
 sudo git clone https://github.com/jarl-bjoern/yggdrasil
 ```
-<br />
+<br /><br /><br />
+
+<a name="monitor_units"></a>
+## ⚔ Monitoring The Systemd Units
+UNDER CONSTRUCTION
+
+| Unit | Description |
+| --- | --- |
+| ... | ... |

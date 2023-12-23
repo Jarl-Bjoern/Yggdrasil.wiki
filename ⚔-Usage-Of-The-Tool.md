@@ -515,4 +515,14 @@ UNDER CONSTRUCTION
 
 | Unit | Description |
 | --- | --- |
-| ... | ... |
+| Yggdrasil_Cargo_Updater | ... |
+| Yggdrasil_Container_Cleaner | ... |
+| Yggdrasil_Container_Updates | ... |
+| Yggdrasil_GIT_Monitor_Cleaner | ... |
+| Yggdrasil_GIT_Monitor | ... |
+| Yggdrasil_GIT_Updater | ... |
+| Yggdrasil_PIP_Updater | ... |
+| Yggdrasil_Rust_Updater | ... |
+| Yggdrasil_System_Updates | ... |
+
+<br />

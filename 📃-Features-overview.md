@@ -1,12 +1,12 @@
 <a name="own_setting"></a>
-## 📃 Ability to configure your own setting
+## 📃 Ability To Configure Your Own Setting
 - Changing the default installation path to your own
 - Custom config based on the provided template
 - Include a custom path of your own scripts or dpkg packages
 <br />
 
 <a name="automation_download"></a>
-## 📃 Automation download of tools from the following categories
+## 📃 Automation Download Of Tools From The Following Categories
 - APT
 - Cargo
 - Custom websites (via wget)
@@ -18,7 +18,7 @@
 <br />
 
 <a name="best_practice"></a>
-## 📃 Best Practice settings
+## 📃 Best Practice Settings
 - Automated cleaning tasks:
   - cleaning task to remove old container images
   - shredding task to delete your penetration test results for privacy reasons after 90 days (default) or after a custom number of days
@@ -56,7 +56,7 @@
 <br />
 
 <a name="gui_automation"></a>
-## 📃 GUI automation
+## 📃 GUI Automation
 - accept software licenses (only `veracrypt` atm)
 - install `firefox` extensions
 <br />

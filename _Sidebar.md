@@ -3,11 +3,11 @@
 <br />
 
 - [📃 Features Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview)
-  - [📃 Ability To Configure Your Own Setting](#own_setting)
-  - [📃 Automation Download Of Tools From The Following Categories](#automation_download)
-  - [📃 Best Practice Settings](#best_practice)
-  - [📃 GUI Automation](#gui_automation)
-  - [📃 Hardening](#hardening)
+  - [📃 Ability To Configure Your Own Setting](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#own_setting)
+  - [📃 Automation Download Of Tools From The Following Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#automation_download)
+  - [📃 Best Practice Settings](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#best_practice)
+  - [📃 GUI Automation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#gui_automation)
+  - [📃 Hardening](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#hardening)
 <br />
 
 - [🛠️ Tools Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview)

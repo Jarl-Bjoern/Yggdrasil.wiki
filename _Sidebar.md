@@ -11,7 +11,7 @@
 <br />
 
 - [🛠️ Tools Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview)
-  - [🛠️ Forensic](#forensic)
+  - [🛠️ Forensic](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview#forensic)
   - [🛠️ General](#general)
   - [🛠️ Hardening](#hardening)
   - [🛠️ Pentest](#pentest)

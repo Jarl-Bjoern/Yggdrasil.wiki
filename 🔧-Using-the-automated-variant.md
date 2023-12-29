@@ -1,27 +1,23 @@
 <a name="overview"></a>
 UNDER CONSTRUCTION
-## Main Category
-- complete
-- custom
-- forensic
-- pentest
-- hardening
-- training
-- red_teaming
-- development
-<br />
-
-## Second Category
-
-<br />
-
-##  Hardening
-
-<br />
-
-## Custom Configuration
-
-<br />
+| Category | Name |
+| --- | --- |
+| `Main Category` | - complete |
+| | - custom |
+| | - forensic |
+| | - pentest |
+| | - hardening |
+| | - training |
+| | - red_teaming |
+| | - development |
+| | |
+| `Second Category ` | |
+| | |
+| `Hardening` | |
+| | |
+| `Custom Configuration` | |
+| | |
+<br /><br />
 
 <a name="automated_install"></a>
 If you are already familiar with the program, then you can also run it completely automatically using the `cat <<EOF` command.

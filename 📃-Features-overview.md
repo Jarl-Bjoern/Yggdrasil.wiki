@@ -66,7 +66,9 @@
 - Apache
 - Firewall
 - Kernel
+- Network
 - nginx
+- Operating System
 - SSH
 
 <br />

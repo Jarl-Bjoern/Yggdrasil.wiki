@@ -57,8 +57,8 @@
 
 <a name="gui_automation"></a>
 ## 📃 GUI Automation
-- accept software licenses (only `veracrypt` atm)
-- install `firefox` extensions
+- Accept software licenses (only `veracrypt` atm)
+- Install `firefox` extensions
 <br />
 
 <a name="hardening"></a>

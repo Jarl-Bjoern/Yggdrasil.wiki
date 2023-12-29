@@ -1,16 +1,13 @@
 # 📖 Table of Contents
 - [🏠 Home](https://github.com/Jarl-Bjoern/Yggdrasil/wiki)
 ---
-<br />
-
 - [📃 Features Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview)
   - [📃 Ability To Configure Your Own Setting](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#own_setting)
   - [📃 Automation Download Of Tools From The Following Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#automation_download)
   - [📃 Best Practice Settings](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#best_practice)
   - [📃 GUI Automation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#gui_automation)
   - [📃 Hardening](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#hardening)
-<br />
-
+---
 - [🛠️ Tools Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview)
   - [🛠️ Forensic](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview#forensic)
   - [🛠️ General](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview#general)
@@ -19,11 +16,9 @@
   - [🛠️ Red Teaming](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview#red_teaming)
   - [🛠️ Training](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview#training)
   - [🛠️ Development](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview#development)
-<br />
-
+---
 - [⛓️ Preparations](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9B%93%EF%B8%8F--Preparations)
-<br />
-
+---
 - [⚔ Tool Usage](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage)
   - [⚔ Download And Start The Tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#start_install)
   - [⚔ Using The Help Section To See Which Parameters Are Available](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#help_install)
@@ -38,13 +33,11 @@
   - [⚔ Installation Process](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#example_install_process)
   - [⚔ Update The Tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#update_install)
   - [⚔ Monitoring The Systemd Units](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#monitor_units)
-<br />
-
+---
 - [🔧 Using The Automated Variant](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%94%A7-Using-the-automated-variant)
   - [🔧 Overview About The Options](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%94%A7-Using-the-automated-variant#overview)
   - [🔧 Example](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%94%A7-Using-the-automated-variant#automated_install)
-<br />
-
+---
 - [⚙️ Useful Provided Functions](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions)
   - [⚙️ Encrypted VNC Server](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#encrypted_vnc)
   - [⚙️ Exclude Local IP-Addresses Within Nmap Scans](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#nmap_exclude)
@@ -56,11 +49,9 @@
   - [⚙️ Provided External Scripts](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#external_scripts)
   - [⚙️ Provided Aliases](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#provided_aliases)
   - [⚙️ Provided Custom Configs](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#provided_custom_confs)
-<br />
-
+---
 - [☢️ Cheat Sheet](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%98%A2%EF%B8%8F-Cheat-Sheet)
-<br />
-
+---
 - [📝 Customize Your Installation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation)
   - [📝 Method Example](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation#method_install)
   - [📝 Build From Scratch](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation#custom_install_II)

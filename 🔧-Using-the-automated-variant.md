@@ -11,7 +11,7 @@ UNDER CONSTRUCTION
 | | - red_teaming | `7` |
 | | - development | `8` |
 | | | |
-| `Second Category ` | | |
+| `Second Category ` | UNDER CONSTRUCTION | |
 | | | |
 | `Hardening` | - complete configuration | `1` |
 | | -  firewall configuration | `2` |

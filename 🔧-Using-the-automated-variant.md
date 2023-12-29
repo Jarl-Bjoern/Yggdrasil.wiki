@@ -1,22 +1,34 @@
 <a name="overview"></a>
 UNDER CONSTRUCTION
-| Category | Name |
-| --- | --- |
-| `Main Category` | - complete |
-| | - custom |
-| | - forensic |
-| | - pentest |
-| | - hardening |
-| | - training |
-| | - red_teaming |
-| | - development |
-| | |
-| `Second Category ` | |
-| | |
-| `Hardening` | |
-| | |
-| `Custom Configuration` | |
-| | |
+| Category | Name | Nr. |
+| --- | --- | --- |
+| `Main Category` | - complete | `1` |
+| | - custom | `2` |
+| | - forensic | `3` |
+| | - pentest | `4` |
+| | - hardening | `5` |
+| | - training | `6` |
+| | - red_teaming | `7` |
+| | - development | `8` |
+| | | |
+| `Second Category ` | | |
+| | | |
+| `Hardening` | - complete configuration | `1` |
+| | -  firewall configuration | `2` |
+| | -  sysctl hardening | `3` |
+| | -  SSH hardening | `4` |
+| | -  Apache hardening | `5` |
+| | -  nginx hardening | `6` |
+| | | |
+| `Custom Configuration` | -  complete configuration | `1` |
+| | -  automated updates | `2` |
+| | -  custom configs | `3` |
+| | -  custom screenrc config | `4` |
+| | -  custom vim config | `5` |
+| | -  kali repository change | `6` |
+| | -  workspace file shredding script | `7` |
+| | -  custom tmux config| `8` |
+
 <br /><br />
 
 <a name="automated_install"></a>

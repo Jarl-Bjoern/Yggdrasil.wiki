@@ -69,7 +69,7 @@ sudo python3 yggdrasil.py
 ```python
 -------------------------------------------------------------------------------------
 |  Created by Rainer Christian Bjoern Herold                                        |
-|  Copyright 2022-2023. All rights reserved.                                        |
+|  Copyright 2022-2024. All rights reserved.                                        |
 |                                                                                   |
 |  Please do not use the program for illegal activities.                            |
 |                                                                                   |
@@ -198,7 +198,8 @@ You can either use the `full name` of the category or the `number`.
 | [4] pentest     :  installation of pentest      tools     |
 | [5] hardening   :  installation of hardening    tools     |
 | [6] training    :  installation of training     tools     |
-| [7] development :  installation of development  tools     |
+| [7] red_teaming :  installation of red teaming  tools     |
+| [8] development :  installation of development  tools     |
 |                                                           |
 -------------------------------------------------------------
 
@@ -217,7 +218,7 @@ Furthermore, you can take either the `full name` of the category or the `number`
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
-💀                     Version 0.9                       💀
+💀                     Version 0.9c                      💀
 💀           Rainer Christian Bjoern Herold              💀
 💀                                                       💀
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
@@ -229,9 +230,8 @@ Furthermore, you can take either the `full name` of the category or the `number`
 | [1] infrastructure  :   tools for infra  pentesting    |
 | [2] iot             :   tools for iot    pentesting    |
 | [3] mobile          :   tools for mobile pentesting    |
-| [4] red_teaming     :   tools for red    teaming       |
-| [5] web             :   tools for web    pentesting    |
-| [6] cloud           :   tools for cloud  pentesting    |
+| [4] web             :   tools for web    pentesting    |
+| [5] cloud           :   tools for cloud  pentesting    |
 |                                                        |
 ----------------------------------------------------------
 
@@ -263,13 +263,12 @@ You can take multiple categories in `number notation` as in the example below, u
 | [1] infrastructure  :   tools for infra  pentesting    |
 | [2] iot             :   tools for iot    pentesting    |
 | [3] mobile          :   tools for mobile pentesting    |
-| [4] red_teaming     :   tools for red    teaming       |
-| [5] web             :   tools for web    pentesting    |
-| [6] cloud           :   tools for cloud  pentesting    |
+| [4] web             :   tools for web    pentesting    |
+| [5] cloud           :   tools for cloud  pentesting    |
 |                                                        |
 ----------------------------------------------------------
 
-Your Choice: 1,5
+Your Choice: 1,4
 ```
 <br /><br /><br />
 
@@ -421,7 +420,7 @@ Thanks here again to `@HomeSen`.
 |                                                               |
 -----------------------------------------------------------------
 
-Your Choice: 1
+Your Choice: 2
 
 ```
 <br /><br /><br />
@@ -477,7 +476,7 @@ If you have selected either the `Updater` or the `Shredder` function, you will b
 |                                                         |
 -----------------------------------------------------------
 
-Your Choice: 1
+Your Choice: 2
 
 ```
 <br /><br /><br />

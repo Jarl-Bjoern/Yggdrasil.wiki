@@ -1,6 +1,6 @@
 <a name="overview"></a>
 UNDER CONSTRUCTION
-1. Main Category:
+## Main Category
 - complete
 - custom
 - forensic
@@ -9,9 +9,19 @@ UNDER CONSTRUCTION
 - training
 - red_teaming
 - development
-2. Second Category
-3. 
-4. 
+<br />
+
+## Second Category
+
+<br />
+
+##  Hardening
+
+<br />
+
+## Custom Configuration
+
+<br />
 
 <a name="automated_install"></a>
 If you are already familiar with the program, then you can also run it completely automatically using the `cat <<EOF` command.

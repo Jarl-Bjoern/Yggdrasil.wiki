@@ -30,6 +30,8 @@
   - [⚔ Update The Tool](#update_install)
   - [⚔ Monitoring The Systemd Units](#monitor_units)
 - [🔧 Using The Automated Variant](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%94%A7-Using-the-automated-variant)
+  - [🔧 Overview About The Options](#overview)
+  - [🔧 Example](#automated_install)
 - [⚙️ Useful Provided Functions](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions)
   - [⚙️ Encrypted VNC Server](#encrypted_vnc)
   - [⚙️ Exclude Local IP-Addresses Within Nmap Scans](#nmap_exclude)

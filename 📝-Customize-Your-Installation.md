@@ -38,9 +38,10 @@ URL Name Method
 1. Insert a `URL` in the `first position` and make sure that the links can be called with a direct download and are not provided with a timer.
 2. Note the `name` of the program to the `second place`, this is necessary that the file is named with a simpler name during the download and thus it is also easier to filter.
 3. In the `third place` now follows the `method`, what kind of format the file has and how the program should behave, for example to unpack an archive. A detailed list of the available methods follows in the next chapter.
+<br /><br />
 
 <a name="method_install"></a>
-## 📝 The Following Methods Are Available:
+## 📝 Methods Overview
 ### Archive
 With the `Archive` argument you specify that you are downloading an archive, which is then loaded into the provided Python script and unpacked.
 ```bash
@@ -73,6 +74,7 @@ With the `Extension` argument you specify that a browser addon should be install
 # Wget
 https://addons.mozilla.org/android/downloads/file/3616824/foxyproxy_standard-7.5.1.xpi foxyproxy Extension
 ```
+<br /><br />
 
 <a name="custom_install_II"></a>
 ## 📝 Build From Scratch
@@ -149,6 +151,7 @@ After that, start the tool and select the `Custom` category to use your self-cre
 
 Your Choice: custom
 ```
+<br /><br />
 
 <a name="customized_scripts"></a>
 ## 📝 Include Customized Scripts

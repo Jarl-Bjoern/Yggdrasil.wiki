@@ -152,6 +152,7 @@ https://github.com/PowerShellMafia/PowerSploit dev
 https://github.com/cobbr/Covenant
 
 # Go
+https://github.com/gophish/gophish
 
 # Python
 beautifulsoup4

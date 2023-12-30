@@ -75,7 +75,7 @@ With the `Extension` argument you specify that a browser addon should be install
 # Wget
 https://addons.mozilla.org/android/downloads/file/3616824/foxyproxy_standard-7.5.1.xpi foxyproxy Extension
 ```
-<br /><br /><br />
+<br /><br />
 
 <a name="custom_install_II"></a>
 ## 📝 Build From Scratch
@@ -125,6 +125,50 @@ https://github.com/cobbr/Covenant
 ...
 ```
 
+
+<a name="custom_install_III"></a>
+## 📝 Example Config
+
+```bash
+# APT
+enum4linux-ng
+
+# Cargo
+dfir-toolkit
+
+# Docker
+tenableofficial/nessus
+
+# Gem
+winrm
+
+# Git
+https://github.com/gophish/gophish
+
+# Git_Branch
+https://github.com/PowerShellMafia/PowerSploit dev
+
+# Git_Submodules
+https://github.com/cobbr/Covenant
+
+# Go
+
+# Python
+beautifulsoup4
+
+# Wget
+https://dl.pstmn.io/download/latest/linux64 Postman Archive
+https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb chrome DPKG
+https://github.com/ropnop/kerbrute/releases/download/v1.0.3/kerbrute_linux_amd64 kerbrute Executable
+https://addons.mozilla.org/android/downloads/file/3616824/foxyproxy_standard-7.5.1.xpi foxyproxy Extension
+
+# Wordlists
+https://github.com/danielmiessler/SecLists
+
+# Hashcat_Rules
+https://github.com/stealthsploit/OneRuleToRuleThemStill
+```
+
 ---
 
 After that, start the tool and select the `Custom` category to use your self-created list.
@@ -152,7 +196,7 @@ After that, start the tool and select the `Custom` category to use your self-cre
 
 Your Choice: custom
 ```
-<br /><br /><br />
+<br /><br />
 
 <a name="customized_scripts"></a>
 ## 📝 Include Customized Scripts

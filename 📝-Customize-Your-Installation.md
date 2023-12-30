@@ -40,6 +40,7 @@ URL Name Method
 3. In the `third place` now follows the `method`, what kind of format the file has and how the program should behave, for example to unpack an archive. A detailed list of the available methods follows in the next chapter.
 <br /><br /><br />
 
+
 <a name="method_install"></a>
 ## 📝 Methods Overview
 ### Archive

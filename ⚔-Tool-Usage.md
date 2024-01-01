@@ -145,6 +145,10 @@ optional arguments:
                           - nginx
 
                         ---------------------------------------------------------------
+  -sbI [SKIP_BASIC_INSTALLATION], --skip-basic-installation [SKIP_BASIC_INSTALLATION]
+                        This parameter skips the basic tools installation part.
+
+                        ---------------------------------------------------------------
   -sI [SKIP_INSTALLATION], --skip-installation [SKIP_INSTALLATION]
                         This parameter skips the installation part.
 

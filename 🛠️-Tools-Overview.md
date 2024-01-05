@@ -4,10 +4,8 @@ The tool `Yggdrasil` offers a variety of tools in the corresponding category.
 
 | Category | Toolkit | Size |
 | - | - | - |
-| Forensic | Cloud | - |
-| Forensic | Crypto | - |
-| Forensic | Infrastructure | - |
-| Forensic | Mobile | - |
+| Forensic | Cloud<br />Crypto<br />Infrastructure<br />Mobile<br /> | - |
+
 
 UNDER CONSTRUCTION
 <br /><br /><br />

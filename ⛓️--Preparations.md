@@ -1,5 +1,5 @@
 <a name="recommendations"></a>
-# ⛓️ Preconfiguration
+# ⛓️ Presettings
 
 The following settings are advisable in order to make optimum use of the VM with the tools.
 

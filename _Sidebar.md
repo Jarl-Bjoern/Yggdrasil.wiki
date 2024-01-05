@@ -19,6 +19,8 @@
   - [🛠️ Development](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview#development)
 ---
 - [⛓️ Preparations](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9B%93%EF%B8%8F--Preparations)
+  - [⛓️ Presettings](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9B%93%EF%B8%8F--Preparations#presettings)
+  - [⛓️ Preinstalling Packages](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9B%93%EF%B8%8F--Preparations#preparation_install)
 ---
 - [⚔ Tool Usage](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage)
   - [⚔ Download And Start The Tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#start_install)

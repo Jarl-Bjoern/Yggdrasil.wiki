@@ -21,27 +21,17 @@ UNDER CONSTRUCTION
 
 ## 🔧 Crypto
 ```r
-
+bulk-extractor scrapy
 ```
 
 ## 🔧 Infrastructure
 ```r
-autoconf automake bison build-essential bulk-extractor ewf-tools flex foremost ghidra hexedit jadx
-jd-gui kpartx libtool libyara-dev libyara9 libclang-dev libncurses-dev lvm2 make moreutils qemu-utils
-sleuthkit tree dfir-toolkit dionysos evtx evtxtools mft2bodyfile ntdsextract2 nt_hive2 regview stringsext
-usnjrnl xsv dislocker hayabusa regrippy ripgrep stringsext plaso evtxtract
+autoconf automake bison build-essential bulk-extractor ewf-tools flex foremost ghidra hexedit jadx jd-gui kpartx libtool libyara-dev libyara9 libclang-dev libncurses-dev lvm2 make moreutils qemu-utils sleuthkit tree dfir-toolkit dionysos evtx evtxtools mft2bodyfile ntdsextract2 nt_hive2 regview stringsext usnjrnl xsv dislocker hayabusa regrippy ripgrep stringsext plaso PSRecon PowerForensics Loki velociraptor evtxtract HiJackThis SysinternalsSuite
 ```
 
 ## 🔧 Mobile
 ```r
-adb afflib-tools apfsprogs apfs-dkms aptitude autoconf binwalk build-essential btrfs-progs cmake
-checkinstall dc3dd dislocker exiv2 exiftool ewf-tools f2fs-tools fastboot feh flex foremost gparted
-grsync gstreamer1.0-plugins-bad hfsplus hfsprogs jfsutils libewf-dev libafflib-dev libssl-dev libplist-dev
-libavahi-compat-libdnssd-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libvmdk-dev libvhdi-dev
-libvhdi-utils libvshadow-utils libscca-utils libbde-utils libvmdk-utils libqcow-utils libfsntfs-utils
-libluksde-utils libsmraw-utils libfvde-utils libqt5help5 lvm2 mdadm partclone python3-dfvfs python3-pip
-qemu-system-x86-64 regripper net-tools ssh sshfs sqlite3 scalpel sleuthkit unyaffs vlc xxdiff xmount
-xfsprogs zfs-dkms pytsk3 analyzeMFT plaso yaffshiv 
+adb afflib-tools apfsprogs apfs-dkms aptitude autoconf binwalk build-essential btrfs-progs cmake checkinstall dc3dd dislocker exiv2 exiftool ewf-tools f2fs-tools fastboot feh flex foremost gparted grsync gstreamer1.0-plugins-bad hfsplus hfsprogs jfsutils libewf-dev libafflib-dev libssl-dev libplist-dev libavahi-compat-libdnssd-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libvmdk-dev libvhdi-dev libvhdi-utils libvshadow-utils libscca-utils libbde-utils libvmdk-utils libqcow-utils libfsntfs-utils libluksde-utils libsmraw-utils libfvde-utils libqt5help5 lvm2 mdadm partclone python3-dfvfs python3-pip qemu-system-x86-64 regripper net-tools ssh sshfs sqlite3 scalpel sleuthkit unyaffs vlc xxdiff xmount xfsprogs zfs-dkms pytsk3 analyzeMFT plaso yaffshiv
 ```
 <br /><br /><br />
 
@@ -64,6 +54,13 @@ veracrypt chrome
 
 <a name="hardening"></a>
 # 🛠️ Hardening
+
+## 🔧 Cloud
+```r
+
+```
+
+## 🔧 Infrastructure
 ```r
 
 ```
@@ -118,7 +115,13 @@ fuzzing OneListForAll Auto_Wordlists
 
 ## 🔧 IOT
 ```r
-
+can-utils evolution feroxbuster freeipmi ghidra gobuster hostapd-wpe jadx jd-gui jython libsdl2-dev
+libsdl2-image-dev mitmproxy redis-tools snmp stlink-tools testssl.sh tenableofficial/nessus
+EyeWitness sslyze bettercap Responder proxychains-ng nmap-bootstrap-xsl cantact CANalyzat0r
+CANiBUS CANToolz CANBadger busmaster can-utils caringcaribou chipwhisperer c0f ICSim socketcand
+stlink wfuzz mitm_relay xerosploit BTcrack gattacker bluediving btlejuice smod-1 AVRDUDESS Kayak
+sparrow-wifi vi-firmware cewler openxc python-can scapy semgrep most4linux Postman Default-Credentials
+fuzzdb PayloadsAllTheThings SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
 ```
 
 ## 🔧 Mobile
@@ -148,36 +151,36 @@ SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
 
 ## 🔧 Active Directory
 ```r
-bloodhound crackmapexec dnscat2 evil-winrm gpp-decrypt metasploit-framework mitmproxy
-sslscan starkiller testssl.sh nessus PacketWhisper sslyze proxychains-ng chisel
-Sublist3r ptunnel-ng inceptor cewler impacket Responder pywerview cewler SafetyKatz
-Rubeus MailSniper eviltree LaZagne ligolo-ng Web-Shells nishang username-anarchy
-mimipenguin Invoke-TheHash KeyTabExtract subbrute SocksOverRDP PrintSpoofer PowerUpSQL
-Ghostpack-CompiledBinaries PKINITtools cupp noPac firefox_decrypt Inveigh DeimosC2
-BlackMamba Havoc iodine Above PRET cypherhound icmpsh PCredz Watson SessionGopher
-SeBackupPrivilege DomainPasswordSpray mitm6 adPEAS windapsearch Responder-Windows
-SharpRelay pyrdp traitor JAWS ReconDog GodPotato CoercedPotato SweetPotato RottenPotatoNG
-CookieExtractor PwnKit logrotten ntlm_theft PetitPotam adPEAS targetedKerberoast
-HoneyCreds Coercer krbrelayx Powermad PowerGPOAbuse certi gMSADumper adidnsdump
-PowerSploit Covenant bloodhound ciphey requests-ntlm requests-credssp scapy kerbrute
-JuicyPotato LaZagne Snaffler RoguePotato SharpHound Default-Credentials fuzzdb
-PayloadsAllTheThings SecLists wordlists bruteforce-lists fuzzing OneListForAll
-Auto_Wordlists statistically-likely-usernames
+bloodhound crackmapexec dnscat2 evil-winrm gpp-decrypt havoc metasploit-framework mitmproxy sslscan
+starkiller testssl.sh ciphey nessus Kernelhub KubeHound PacketWhisper sslyze proxychains-ng chisel
+Sublist3r ptunnel-ng inceptor cewler impacket Responder pywerview cewler SafetyKatz Rubeus MailSniper
+eviltree LaZagne ligolo-ng Web-Shells nishang username-anarchy mimipenguin Invoke-TheHash KeyTabExtract
+subbrute SocksOverRDP PrintSpoofer PowerUpSQL Ghostpack-CompiledBinaries PKINITtools cupp noPac
+firefox_decrypt Inveigh iodine Above PRET cypherhound icmpsh PCredz Watson SessionGopher SeBackupPrivilege
+DomainPasswordSpray mitm6 adPEAS windapsearch Responder-Windows SharpRelay pyrdp traitor JAWS ReconDog
+GodPotato CoercedPotato SweetPotato RottenPotatoNG CookieExtractor PwnKit logrotten ntlm_theft PetitPotam
+adPEAS targetedKerberoast HoneyCreds Coercer krbrelayx Powermad PowerGPOAbuse certi gMSADumper adidnsdump
+SpoolSploit DeimosC2 BlackMamba Mythic merlin sliver Certipy nopowershell wesng pspy
+Invoke-ReflectivePEInjection.ps1 PsMapExec Amnesiac RedELK Empire StandIn PowerSploit Covenant bloodhound
+requests-ntlm requests-credssp scapy kerbrute_linux_amd64 JuicyPotato.exe LaZagne.exe Snaffler.exe
+Inveigh RoguePotato SharpHound SysinternalsSuite.zip Default-Credentials fuzzdb PayloadsAllTheThings
+SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists statistically-likely-usernames
+Optimised-hashcat-Rule hashcat-rule OneRuleToRuleThemStill
 ```
 
 ## 🔧 OSINT
 ```r
-
+recon-ng blackbird email2phonenumber Goblyn Goohak HostHunter linkedin2username phoneinfoga sherlock shhgit Sublist3r SocialMediaHackingToolkit Default-Credentials fuzzdb PayloadsAllTheThings SecLists wordlists bruteforce-lists fuzzing OneListForAll
 ```
 
 ## 🔧 Phishing
 ```r
-
+postfix CyberPhish evilginx2 evil-ssdp Modlishka PyPhisher social-engineer-toolkit wifiphisher gophish Default-Credentials fuzzdb PayloadsAllTheThings SecLists wordlists bruteforce-lists fuzzing OneListForAll
 ```
 
 ## 🔧 Physical Pentesting
 ```r
-
+hcxtools hostapd-wpe fluxion social-engineer-toolkit sparrow-wifi Default-Credentials fuzzdb PayloadsAllTheThings SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
 ```
 <br /><br /><br />
 
@@ -193,15 +196,15 @@ vulnerable-container
 # 🛠️ Development
 ## 🔧 Source Code Analysis
 ```r
-
+flake8 paprika qark deadnix lockfile-lint rpmlint promformat promval protolint metadata-json-lint credential-digger dawnscanner gitleaks detect-secrets mythril clusterlint chart-testing klint violations-lib checkmake markdownlint markdownlint clair cfn-lint gixy cfn_nag angr binbloom alquitran pure ale SwiftFormat bashate linter scapegoat dbcritic pgspot sleek sqlcheck cargo-udeps cargo-bloat bundler-audit cane churn regal cyclocomp lintr autoflake zarn
 ```
 
 ## 🔧 Reverse Engineering
 ```r
-
+ghidra jadx jd-gui MARA_Framework dnSpy ImHex
 ```
 
 ## 🔧 Exploit Development
 ```r
-
+g++ g++-multilib gcc gcc-multilib gdb maven mono-complete pwndbg DotNetToJScript SuperSharpShooter SysWhispers3 OffensiveVBA EvilClippy code
 ```

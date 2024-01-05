@@ -5,8 +5,11 @@ The tool `Yggdrasil` offers a variety of tools in the corresponding category.
 | Category | Toolkit | Size |
 | - | - | - |
 | Forensic | Cloud<br />Crypto<br />Infrastructure<br />Mobile<br /> | -<br />-<br />-<br />-<br /> |
-| Pentest | Infrastructure<br />IOT<br />mobile<br />web<br />cloud<br /> | -<br />-<br />-<br />-<br />-<br /> |
-
+| Pentest | Infrastructure<br />IOT<br />Mobile<br />Web<br />Cloud<br /> | -<br />-<br />-<br />-<br />-<br /> |
+| Hardening | Cloud<br />Infrastructure | -<br />- |
+| Training |  | - |
+| Red Teaming | Active Directory<br />OSINT<br />Phishing<br />Physical | -<br />-<br />-<br />-<br /> |
+| Development | Source Code Analysis<br />Reverse Engineering<br />Exploit Development | -<br />-<br />-<br /> |
 
 UNDER CONSTRUCTION
 <br /><br /><br />

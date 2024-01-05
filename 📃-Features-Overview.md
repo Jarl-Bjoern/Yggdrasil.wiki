@@ -1,4 +1,5 @@
 Some of the features listed on this page are described in more detail under the following link [Useful Provided Functions](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions).
+<br />
 
 <a name="own_setting"></a>
 ## 📃 Ability To Configure Your Own Setting

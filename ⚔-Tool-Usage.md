@@ -531,7 +531,7 @@ In some cases it can be useful to check whether the units are working. The overv
 ----
 
 ```r
-systemctl status Yggdrasil_GIT_Monitor_Cleaner.service
+sudo systemctl status Yggdrasil_GIT_Monitor_Cleaner.service
 
 ○ Yggdrasil_GIT_Monitor_Cleaner.service - The script was designed to be able to install updates automatically via systemd services.
      Loaded: loaded (/lib/systemd/system/Yggdrasil_GIT_Monitor_Cleaner.service; static)

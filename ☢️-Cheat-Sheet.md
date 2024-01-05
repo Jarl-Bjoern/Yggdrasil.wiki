@@ -11,3 +11,4 @@ UNDER CONSTRUCTION
 | `python3 yggdrasil.py -tP <TOOL_PATH_NAME>` | UNDER CONSTRUCTION |
 | `python3 yggdrasil.py -hN <HOSTNAME>` | UNDER CONSTRUCTION |
 | `python3 yggdrasil.py -sH -sC -sU` | UNDER CONSTRUCTION |
+| `python3 yggdrasil.py -cP <CUSTOM_SCRIPTS_PATH> or <CUSTOM_SCRIPT>` | UNDER CONSTRUCTION |

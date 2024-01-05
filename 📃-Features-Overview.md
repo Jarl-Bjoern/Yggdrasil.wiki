@@ -1,3 +1,5 @@
+Some of the features listed on this page are described in more detail under the following link [Uselful provided functions](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions).
+
 <a name="own_setting"></a>
 ## 📃 Ability To Configure Your Own Setting
 - Changing the default installation path to your own

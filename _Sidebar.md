@@ -7,6 +7,7 @@
   - [📃 Best Practice Settings](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#best_practice)
   - [📃 GUI Automation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#gui_automation)
   - [📃 Hardening](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#hardening)
+  - [📃 Custom Scripts](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#custom)
 ---
 - [🛠️ Tools Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview)
   - [🛠️ Forensic](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Overview#forensic)

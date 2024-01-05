@@ -73,5 +73,17 @@ Some of the features listed on this page are described in more detail under the 
 - nginx
 - Operating System
 - SSH
+<br />
+
+<a name="custom"></a>
+## 📃 Custom Scripts
+| Bash Script           | Description |
+| --------------------- | ----------- |
+| display-driver   | The script is used to install a special display driver which allows to use more than one external monitor e.g. via a docking station. |
+| edge-install    | This will post-install the Edge web browser. |
+| old-kali-wallpapers   | With this script you can install all wallpapers from older Kali releases. |
+| wlan-driver       | This script is used to install missing WLAN drivers (Currently limited to `rtl88xxau` and `rtl8188eus`). |
+| covenant_install | UNDER CONSTRUCTION |
+| burp_install | UNDER CONSTRUCTION |
 
 <br />

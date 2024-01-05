@@ -80,7 +80,8 @@ veracrypt chrome
 
 ## 🔧 Cloud
 ```r
-
+kubescape cewler mkit aws_pwn aws_ir awspx Default-Credentials fuzzdb PayloadsAllTheThings
+SecLists wordlists bruteforce-lists fuzzing OneListForAll Auto_Wordlists
 ```
 
 ## 🔧 Infrastructure

@@ -66,12 +66,19 @@ veracrypt chrome
 
 ## 🔧 Cloud
 ```r
-
+prowler azucar cloudmapper ScoutSuite ice cloudsploit network-access-analyzer-multi-account-analysis
+cloudtracker aws-security-benchmark aws_public_ips PMapper aws-inventory resource-counter SkyArk
+trailblazer-aws lunar cloud-reports pacbot cs-suite aws-key-disabler antiope terraform-aws-secure-baseline
+cartography trailscraper komiser perimeterator policy_sentry Zeus aws-inventory awspx clinv aws-gate
+aws-credential-compromise-detection aws-security-toolbox iam-lint aws-security-viz AirIAM cloudsplaining
+iam-policy-generator SkyWrapper aws-recon iam-policies-cli Aaia iam-floyd rpCheckup S3-Exif-Cleaner steampipe
+access-undenied-aws metabadger aws-firewall-factory IAMSpy aws-security-architectures metahub matano AWSGoat
 ```
 
 ## 🔧 Infrastructure
 ```r
-
+nessus adPEAS lynis gixy KubeHound nginxpwner PEASS-ng Windows-Exploit-Suggester Ghostpack-CompiledBinaries
+SessionGopher JAWS PowerShell-Suite Snaffler
 ```
 <br /><br /><br />
 

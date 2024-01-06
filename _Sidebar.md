@@ -1,4 +1,4 @@
-# 📖 Table of Contents
+# 📖 Table Of Contents
 - [🏠 Home](https://github.com/Jarl-Bjoern/Yggdrasil/wiki)
 ---
 - [📃 Features Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview)

@@ -177,23 +177,25 @@ After that, start the tool and select the `Custom` category to use your self-cre
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
-💀                     Version 0.9                       💀
+💀                     Version 0.9c                      💀
 💀           Rainer Christian Bjoern Herold              💀
 💀                                                       💀
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 
 
            Please choose between one category
-----------------------------------------------------------
-|                                                        |
-| [1] complete    :  installation of both      toolkits  |
-| [2] custom      :  installation of custom    tools     |
-| [3] forensic    :  installation of forensic  tools     |
-| [4] pentest     :  installation of pentest   tools     |
-| [5] hardening   :  installation of hardening tools     |
-| [6] training    :  installation of training  tools     |
-|                                                        |
-----------------------------------------------------------
+-------------------------------------------------------------
+|                                                           |
+| [1] complete    :  installation of all          toolkits  |
+| [2] custom      :  installation of custom       tools     |
+| [3] forensic    :  installation of forensic     tools     |
+| [4] pentest     :  installation of pentest      tools     |
+| [5] hardening   :  installation of hardening    tools     |
+| [6] training    :  installation of training     tools     |
+| [7] red_teaming :  installation of red teaming  tools     |
+| [8] development :  installation of development  tools     |
+|                                                           |
+-------------------------------------------------------------
 
 Your Choice: custom
 ```

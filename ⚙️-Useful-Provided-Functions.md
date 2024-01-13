@@ -97,9 +97,9 @@ After installing the tool, a colored output with useful information is displayed
 
 <a name="manual_rust_update"></a>
 ## ⚙️ Manual Rust Updater
-In some cases, you may not be able to install various cargo packages due to an outdated version of Rust.
+In some cases, it is not possible to install various cargo packages due to an outdated version of Rust.
 
-With the alias `yggdrasil-rust-update` you can try to update the current Rust version.
+The alias `yggdrasil-rust-update` attempts to update the current Rust version to the latest version.
 
 **Notice: Only available at version 0.9b**
 <br /><br />

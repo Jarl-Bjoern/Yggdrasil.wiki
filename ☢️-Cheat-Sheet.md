@@ -13,3 +13,9 @@ UNDER CONSTRUCTION
 | `python3 yggdrasil.py -hN <HOSTNAME>` | The parameter is used to define a host name |
 | `python3 yggdrasil.py -sH -sC -sU` | The command is a chain of several steps, for example, no URLs are opened after installation and the hardening and custom config are skipped |
 | `python3 yggdrasil.py -cP <CUSTOM_SCRIPTS_PATH> or <CUSTOM_SCRIPT>` | This parameter can either be used to read in a path with installation scripts or to load a special script that is executed after the installation. |
+
+---
+
+| Alias | Description |
+| --- | --- |
+| Lorem | Ipsum |

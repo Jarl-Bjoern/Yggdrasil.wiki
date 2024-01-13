@@ -28,7 +28,7 @@ This page provides an overview of all available parameters and aliases.
 | `microcode-update` | In some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
 | `yggdrasil-info` | After installing the tool, a colored output with useful information is displayed, which can be called up again using the alias. |
 | `yggdrasil-rust-update` | The alias attempts to update the current Rust version to the latest version. |
-| `yggdrasil-vnc` | This alias is used to set up an encrypted VNC proxy server with password authentication ([Tutorial](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#encrypted_vnc)).  |
+| `yggdrasil-vnc` | This alias is used to set up an [encrypted VNC proxy server with password authentication](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#encrypted_vnc).  |
 
 ---
 

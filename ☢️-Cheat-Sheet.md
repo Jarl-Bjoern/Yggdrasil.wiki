@@ -18,11 +18,12 @@ This page provides an overview of all available parameters and aliases.
 
 | Alias | Description |
 | --- | --- |
+| `cls` | This alias can also be used to clear the terminal as usual under Windows. |
 | `git-tools-update` | UNDER CONSTRUCTION |
 | `cargo-tools-update` | UNDER CONSTRUCTION |
-| `kali-repo-switch` | UNDER CONSTRUCTION |
-| `ls_old` | UNDER CONSTRUCTION |
-| `microcode-update` | UNDER CONSTRUCTION |
+| `kali-repo-switch` | This alias can be used to manually switch between the download repositories `kali-last-snapshot` and `kali-rolling`. |
+| `ls_old` | This alias was designed to use the old `ls` command instead of the new one with `exa`. |
+| `microcode-update` | In some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
 | `yggdrasil-info` | UNDER CONSTRUCTION |
 | `yggdrasil-rust-update` | UNDER CONSTRUCTION |
 | `yggdrasil-vnc` | UNDER CONSTRUCTION |

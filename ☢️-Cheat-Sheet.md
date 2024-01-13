@@ -21,14 +21,14 @@ This page provides an overview of all available parameters and aliases.
 | Alias | Description |
 | --- | --- |
 | `cls` | This alias can also be used to clear the terminal as usual under Windows. |
-| `git-tools-update` | UNDER CONSTRUCTION |
-| `cargo-tools-update` | UNDER CONSTRUCTION |
+| `git-tools-update` | This alias can be used to update all tools that have been downloaded via GitHub and are located within the installation path. |
+| `cargo-tools-update` | Manual updater for the package manager `Cargo` has also been created, which can be called by using `cargo-tools-update`. |
 | `kali-repo-switch` | This alias can be used to manually switch between the download repositories `kali-last-snapshot` and `kali-rolling`. |
 | `ls_old` | This alias was designed to use the old `ls` command instead of the new one with `exa`. |
 | `microcode-update` | In some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
-| `yggdrasil-info` | UNDER CONSTRUCTION |
-| `yggdrasil-rust-update` | UNDER CONSTRUCTION |
-| `yggdrasil-vnc` | UNDER CONSTRUCTION |
+| `yggdrasil-info` | After installing the tool, a colored output with useful information is displayed, which can be called up again using the alias. |
+| `yggdrasil-rust-update` | The alias attempts to update the current Rust version to the latest version. |
+| `yggdrasil-vnc` | The alias is used to setup a vnc proxy server with password [Tutorial](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#encrypted_vnc) |
 
 ---
 

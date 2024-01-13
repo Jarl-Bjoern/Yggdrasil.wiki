@@ -16,7 +16,7 @@ This page provides an overview of all available parameters and aliases.
 
 ---
 
-⚠️ The aliases listed below can only be used if the "Aliases" custom configuration was previously selected during the installation process.
+⚠️ The aliases listed below can only be used if the "Aliases" ([custom configuration](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#best_practice_settings)) was previously selected during the installation process.
 
 | Alias | Description |
 | --- | --- |

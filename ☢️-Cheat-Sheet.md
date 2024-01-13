@@ -1,4 +1,4 @@
-UNDER CONSTRUCTION
+This page provides an overview of all available parameters and aliases.
 
 | Command | Description |
 | ---- | --- |
@@ -18,4 +18,23 @@ UNDER CONSTRUCTION
 
 | Alias | Description |
 | --- | --- |
-| Lorem | Ipsum |
+| `git-tools-update` | UNDER CONSTRUCTION |
+| `cargo-tools-update` | UNDER CONSTRUCTION |
+| `kali-repo-switch` | UNDER CONSTRUCTION |
+| `ls_old` | UNDER CONSTRUCTION |
+| `microcode-update` | UNDER CONSTRUCTION |
+| `yggdrasil-info` | UNDER CONSTRUCTION |
+| `yggdrasil-rust-update` | UNDER CONSTRUCTION |
+| `yggdrasil-vnc` | UNDER CONSTRUCTION |
+
+---
+
+| Alias | Description |
+| --- | --- |
+| `yggdrasil-education` | UNDER CONSTRUCTION |
+| `yggdrasil-forensic` | UNDER CONSTRUCTION |
+| `yggdrasil-hardening` | UNDER CONSTRUCTION |
+| `yggdrasil-osint` | UNDER CONSTRUCTION |
+| `yggdrasil-pentesting` | UNDER CONSTRUCTION |
+| `yggdrasil-web` | UNDER CONSTRUCTION |
+| `yggdrasil-custom` | UNDER CONSTRUCTION |

@@ -48,7 +48,7 @@ To speed up the process and manually pull updates from the repos, the alias `git
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/git_tools_update.gif" width=700 height=500>
 </p>
 
-Furthermore, a manual updater for the package manager `Cargo` has also been created, which can be called using `cargo-tools-update`.
+Furthermore, a manual updater for the package manager `Cargo` has also been created, which can be called by using `cargo-tools-update`.
 
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/cargo_update_tools.gif" width=700 height=500>
@@ -88,9 +88,7 @@ In addition, I have developed another tool <a href="https://github.com/Jarl-Bjoe
 
 <a name="manual_info_show"></a>
 ## ⚙️ Manual Yggdrasil Info Show
-After installing Yggdrasil you will get a colored output of minor information, sometimes it may be needed again, to ensure this, this feature was built.
-
-With the alias `yggdrasil-info` the output can be given up as often as you like.
+After installing the tool, a colored output with useful information is displayed, which can be called up again using the alias `yggdrasil-info`.
 
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/yggdrasil_info.gif" width=700 height=500>
@@ -148,7 +146,7 @@ There are many more aliases available, which are implemented by Yggdrasil. A det
 | grep | The matches are highlighted in red. |
 | kali-repo-switch | This alias can be used to manually switch between the download repositories `kali-last-snapshot` and `kali-rolling`. |
 | ls_old | This alias was designed to use the old `ls` command instead of the new one with `exa`. |
-| microcode-update | Last but not least, in some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
+| microcode-update | In some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
 | rot13 | UNDER CONSTRUCTION |
 | sslyze | This command activates all options when checking TLS with sslyze. |
 

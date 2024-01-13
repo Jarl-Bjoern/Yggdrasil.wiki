@@ -16,6 +16,8 @@ This page provides an overview of all available parameters and aliases.
 
 ---
 
+⚠️ The aliases listed below can only be used if the "Aliases" custom configuration was previously selected during the installation process.
+
 | Alias | Description |
 | --- | --- |
 | `cls` | This alias can also be used to clear the terminal as usual under Windows. |

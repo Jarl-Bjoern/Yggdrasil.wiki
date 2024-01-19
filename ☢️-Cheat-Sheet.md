@@ -14,7 +14,9 @@ This page provides an overview of all available parameters and aliases.
 | `python3 yggdrasil.py -sH -sC -sU` | The command is a chain of several steps, for example, no URLs are opened after installation and the hardening and custom config are skipped |
 | `python3 yggdrasil.py -cP <CUSTOM_SCRIPTS_PATH> or <CUSTOM_SCRIPT>` | This parameter can either be used to read in a path with installation scripts or to load a special script that is executed after the installation. |
 <br />
+
 ---
+
 <br />
 ⚠️ The aliases listed below can only be used if the **Aliases** [custom configuration](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#best_practice_settings) was previously selected during the installation process.
 
@@ -30,7 +32,9 @@ This page provides an overview of all available parameters and aliases.
 | `yggdrasil-rust-update` | The alias attempts to update the current Rust version to the latest version. |
 | `yggdrasil-vnc` | This alias is used to set up an [encrypted VNC proxy server with password authentication](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#encrypted_vnc).  |
 <br />
+
 ---
+
 <br />
 | Alias | Description |
 | --- | --- |

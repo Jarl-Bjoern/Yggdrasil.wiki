@@ -143,7 +143,7 @@ tenableofficial/nessus
 winrm
 
 # Git
-https://github.com/gophish/gophish
+https://github.com/fortra/impacket
 
 # Git_Branch
 https://github.com/PowerShellMafia/PowerSploit dev
@@ -153,6 +153,9 @@ https://github.com/cobbr/Covenant
 
 # Go
 https://github.com/gophish/gophish
+
+# NPM
+jwt-cracker
 
 # Python
 beautifulsoup4

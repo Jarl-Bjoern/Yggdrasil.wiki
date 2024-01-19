@@ -17,6 +17,7 @@ Some of the features listed on this page are described in more detail under the 
 - Gem
 - Github (normal | specific branch | submodules)
 - Go
+- npm
 - pip
 <br />
 

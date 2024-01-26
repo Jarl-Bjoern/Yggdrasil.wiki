@@ -36,7 +36,6 @@ UNDER CONSTRUCTION
 | | SSH hardening | `4` |
 | | Apache hardening | `5` |
 | | nginx hardening | `6` |
-| | | |
 
 ## Custom
 <br />

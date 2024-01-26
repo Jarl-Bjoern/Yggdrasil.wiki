@@ -17,7 +17,6 @@ UNDER CONSTRUCTION
 | | development | `8` |
 
 ## Second Category
-<br /> 
 
 ### Forensic
 | Category | Name | Nr. |
@@ -27,8 +26,6 @@ UNDER CONSTRUCTION
 | | crypto | `3` |
 | | infrastructure | `4` |
 | | mobile | `5` |
-| | | |
-
 
 ### Pentest
 | Category | Name | Nr. |
@@ -38,7 +35,6 @@ UNDER CONSTRUCTION
 | | mobile | `3` |
 | | web | `4` |
 | | cloud | `5` |
-| | | |
 
 ### Hardening
 | Category | Name | Nr. |
@@ -46,7 +42,6 @@ UNDER CONSTRUCTION
 | `Hardening` | complete | `1` |
 | | cloud | `2` |
 | | infrastructure | `3` |
-| | | |
 
 ### Red Teaming
 | Category | Name | Nr. |
@@ -56,7 +51,6 @@ UNDER CONSTRUCTION
 | | osint | `3` |
 | | phishing | `4` |
 | | physical | `5` |
-| | | |
 
 ### Development
 | Category | Name | Nr. |
@@ -65,7 +59,6 @@ UNDER CONSTRUCTION
 | | source_code_analysis | `2` |
 | | reverse_engineering | `3` |
 | | exploit_development | `4` |
-| | | |
 
 ## Local Hardening Options
 <br />

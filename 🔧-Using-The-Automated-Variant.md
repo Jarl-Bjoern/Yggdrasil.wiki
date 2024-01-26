@@ -22,7 +22,7 @@ UNDER CONSTRUCTION
 | | -  nginx hardening | `6` |
 | | | |
 
-<h4>Custom</h4>
+## Custom
 <br />
 
 | Category | Name | Nr. |

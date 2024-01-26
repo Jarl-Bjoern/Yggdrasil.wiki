@@ -518,17 +518,18 @@ sudo git clone https://github.com/jarl-bjoern/yggdrasil
 ## ⚔ Monitoring The Systemd Units
 In some cases it can be useful to check whether the units are working. The overview below and a sample excerpt of the command can be used for this purpose.
 
+
 | Unit | Description |
 | --- | --- |
-| Yggdrasil_Cargo_Updater | ... |
-| Yggdrasil_Container_Cleaner | ... |
-| Yggdrasil_Container_Updates | ... |
-| Yggdrasil_GIT_Monitor_Cleaner | ... |
-| Yggdrasil_GIT_Monitor | ... |
-| Yggdrasil_GIT_Updater | ... |
-| Yggdrasil_PIP_Updater | ... |
-| Yggdrasil_Rust_Updater | ... |
-| Yggdrasil_System_Updates | ... |
+| Yggdrasil_Cargo_Updater | The script was designed to trigger the systemd unit to install cargo tool updates. |
+| Yggdrasil_Container_Cleaner | The script was designed to trigger the systemd unit to remove old container images. |
+| Yggdrasil_Container_Updates | The script was designed to trigger the systemd unit to install docker image updates. |
+| Yggdrasil_GIT_Monitor_Cleaner | The script was designed to trigger the systemd unit to remove tools from the update process of the git tools updater which was removed before. |
+| Yggdrasil_GIT_Monitor | The script was designed to trigger the systemd unit to monitor the tool path to add new tools to the upgrade process. |
+| Yggdrasil_GIT_Updater | The script was designed to trigger the systemd unit to install git tool updates. |
+| Yggdrasil_PIP_Updater | The script was designed to trigger the systemd unit to install pip package updates. |
+| Yggdrasil_Rust_Updater | The script was designed to trigger the systemd unit to upgrade rust. |
+| Yggdrasil_System_Updates | The script was designed to trigger the systemd unit to install system updates. |
 
 ----
 

@@ -28,6 +28,8 @@ UNDER CONSTRUCTION
 ## Hardening Options
 <br />
 
+| Category | Name | Nr. |
+| --- | --- | --- |
 | `Hardening` | complete configuration | `1` |
 | | firewall configuration | `2` |
 | | sysctl hardening | `3` |

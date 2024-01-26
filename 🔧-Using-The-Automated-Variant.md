@@ -2,7 +2,7 @@
 # 🔧 Overview About The Options
 UNDER CONSTRUCTION
 
-## Main Category
+## 🛠️ Main Category
 <br />
 
 | Category | Name | Nr. |
@@ -16,7 +16,7 @@ UNDER CONSTRUCTION
 | | red_teaming | `7` |
 | | development | `8` |
 
-## Second Category
+## 🛠️ Second Category
 
 ### Forensic
 | Category | Name | Nr. |
@@ -60,7 +60,7 @@ UNDER CONSTRUCTION
 | | reverse_engineering | `3` |
 | | exploit_development | `4` |
 
-## Local Hardening Options
+## 🛠️ Local Hardening Options
 <br />
 
 | Category | Name | Nr. |
@@ -72,7 +72,7 @@ UNDER CONSTRUCTION
 | | Apache hardening | `5` |
 | | nginx hardening | `6` |
 
-## Custom
+## 🛠️ Custom
 <br />
 
 | Category | Name | Nr. |

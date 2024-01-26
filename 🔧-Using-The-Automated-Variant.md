@@ -19,13 +19,55 @@ UNDER CONSTRUCTION
 ## Second Category
 <br /> 
 
+### Forensic
 | Category | Name | Nr. |
 | --- | --- | --- |
-| `Second Category ` | UNDER CONSTRUCTION | |
+| `Forensic` | complete | `1` |
+| | cloud | `2` |
+| | crypto | `3` |
+| | infrastructure | `4` |
+| | mobile | `5` |
 | | | |
 
 
-## Hardening Options
+### Pentest
+| Category | Name | Nr. |
+| --- | --- | --- |
+| `Pentest` | infrastructure | `1` |
+| | iot | `2` |
+| | mobile | `3` |
+| | web | `4` |
+| | cloud | `5` |
+| | | |
+
+### Hardening
+| Category | Name | Nr. |
+| --- | --- | --- |
+| `Hardening` | complete | `1` |
+| | cloud | `2` |
+| | infrastructure | `3` |
+| | | |
+
+### Red Teaming
+| Category | Name | Nr. |
+| --- | --- | --- |
+| `Red Teaming` | complete | `1` |
+| | active_directory | `2` |
+| | osint | `3` |
+| | phishing | `4` |
+| | physical | `5` |
+| | | |
+
+### Development
+| Category | Name | Nr. |
+| --- | --- | --- |
+| `Development` | complete | `1` |
+| | source_code_analysis | `2` |
+| | reverse_engineering | `3` |
+| | exploit_development | `4` |
+| | | |
+
+## Local Hardening Options
 <br />
 
 | Category | Name | Nr. |

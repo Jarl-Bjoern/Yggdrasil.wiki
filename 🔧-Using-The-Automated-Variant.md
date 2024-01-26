@@ -72,7 +72,7 @@ UNDER CONSTRUCTION
 | | Apache hardening | `5` |
 | | nginx hardening | `6` |
 
-## 🛠️ Custom
+## 🛠️ Custom Options
 <br />
 
 | Category | Name | Nr. |

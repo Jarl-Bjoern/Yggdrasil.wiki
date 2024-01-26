@@ -21,6 +21,12 @@ UNDER CONSTRUCTION
 | | -  Apache hardening | `5` |
 | | -  nginx hardening | `6` |
 | | | |
+
+<h4>Custom</h4>
+<br />
+
+| Category | Name | Nr. |
+| --- | --- | --- |
 | `Custom Configuration` | -  complete configuration | `1` |
 | | -  automated updates | `2` |
 | | -  custom configs | `3` |

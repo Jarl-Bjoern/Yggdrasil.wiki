@@ -97,6 +97,8 @@ You can also build the file from scratch. To do this, navigate to the directory 
 
 # Go
 
+# NPM
+
 # Python
 
 # Wget

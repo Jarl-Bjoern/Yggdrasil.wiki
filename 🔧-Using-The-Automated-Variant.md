@@ -26,7 +26,7 @@ UNDER CONSTRUCTION
 
 
 ## Hardening Options
-<br / >
+<br />
 
 | `Hardening` | complete configuration | `1` |
 | | firewall configuration | `2` |

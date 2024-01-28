@@ -24,7 +24,7 @@
 ---
 - [⚔ Tool Usage](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage)
   - [⚔ Download And Start The Tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#start_install)
-  - [⚔ Using The Help Section To See Which Parameters Are Available](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#help_install)
+  - [⚔ Help Section](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#help_install)
   - [⚔ Choose One Of The Six Category Types](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#category_install)
   - [⚔ Choose Between One Of The Pentesting Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#pentesting_install)
   - [⚔ Choose Between Multiple Pentesting Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#pentesting_multiple_install)

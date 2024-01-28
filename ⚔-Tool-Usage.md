@@ -67,7 +67,7 @@ sudo python3 yggdrasil.py
 <br /><br /><br />
 
 <a name="help_install"></a>
-## ⚔ Using The Help Section To See Which Parameters Are Available
+## ⚔ Help Section
 ```python
 -------------------------------------------------------------------------------------
 |  Created by Rainer Christian Bjoern Herold                                        |

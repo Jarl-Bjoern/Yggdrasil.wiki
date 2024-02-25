@@ -78,7 +78,7 @@ Some of the features listed on this page are described in more detail under the 
 
 <a name="custom"></a>
 ## 📃 Custom Scripts
-| Bash Script           | Description |
+| Script           | Description |
 | --------------------- | ----------- |
 | display-driver   | The script is used to install a special display driver which allows to use more than one external monitor e.g. via a docking station. |
 | edge-install    | This will post-install the Edge web browser. |

@@ -121,7 +121,7 @@ With the command `ls` exa is used.
 ## ⚙️ Provided External Scripts
 The developer has also already provided smaller scripts, which are located in folder `Custom`.
 
-| Bash Script           | Description |
+| Script           | Description |
 | --------------------- | ----------- |
 | display-driver   | The script is used to install a special display driver which allows to use more than one external monitor e.g. via a docking station. |
 | edge-install    | This will post-install the Edge web browser. |

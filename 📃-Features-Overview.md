@@ -2,14 +2,14 @@ Some of the features listed on this page are described in more detail under the 
 <br /><br />
 
 <a name="own_setting"></a>
-## 📃 Ability To Configure Your Own Setting
+## 📃 Ability to Configure Your Own Setting
 - Changing the default installation path to your own
 - Custom config based on the provided template
 - Include a custom path of your own scripts or dpkg packages
 <br />
 
 <a name="automation_download"></a>
-## 📃 Automation Download Of Tools From The Following Categories
+## 📃 Automation Download of Tools From the Following Categories
 - APT
 - Cargo
 - Custom websites (via wget)

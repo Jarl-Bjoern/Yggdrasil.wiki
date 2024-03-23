@@ -26,7 +26,7 @@
   - [⚔ Download and Start the Tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#start_install)
   - [⚔ Help Section](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#help_install)
   - [⚔ Choose One of the Available Category Types](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#category_install)
-  - [⚔ Choose Between One of the Pentesting Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#pentesting_install)
+  - [⚔ Choose Between the Pentesting Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#pentesting_install)
   - [⚔ Choose Between Multiple Pentesting Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#pentesting_multiple_install)
   - [⚔ Choose One of the Two Installation Types](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#type_install)
   - [⚔ Choose Between Multiple Hardening Options](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#hardening_install)

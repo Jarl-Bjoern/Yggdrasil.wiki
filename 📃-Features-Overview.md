@@ -73,6 +73,7 @@ Some of the features listed on this page are described in more detail under the 
 - Network
 - nginx
 - Operating System
+- SMB Share
 - SSH
 <br />
 

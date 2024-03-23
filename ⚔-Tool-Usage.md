@@ -145,6 +145,7 @@ optional arguments:
                           - SSH
                           - Apache
                           - nginx
+                          - smb
 
                         ---------------------------------------------------------------
   -sbI [SKIP_BASIC_INSTALLATION], --skip-basic-installation [SKIP_BASIC_INSTALLATION]
@@ -177,7 +178,7 @@ optional arguments:
 <br /><br /><br />
 
 <a name="category_install"></a>
-## ⚔ Choose One Of The Available Category Types
+## ⚔ Choose One of the Available Category Types
 
 After starting the program you should see the selection menu below, where you can now choose between several categories.
 
@@ -214,7 +215,7 @@ Your Choice: pentest
 <br /><br /><br />
 
 <a name="pentesting_install"></a>
-## ⚔ Choose Between The Pentesting Categories
+## ⚔ Choose Between the Pentesting Categories
 
 In this chapter you have the possibility to choose between `one` or `multiple` pentesting areas.
 
@@ -279,7 +280,7 @@ Your Choice: 1,4
 <br /><br /><br />
 
 <a name="type_install"></a>
-## ⚔ Choose One Of The Two Installation Types
+## ⚔ Choose One of the Two Installation Types
 
 <strong>Notice:</strong> This selection area appears only if you have selected the `Infrastructure` category or `Forensic` before.
 
@@ -306,7 +307,7 @@ Your Choice: full
 <br /><br /><br />
 
 <a name="hardening_install"></a>
-## ⚔ Choose Between The Hardening Options
+## ⚔ Choose Between the Hardening Options
 
 In this chapter you can use the provided hardening measures, also here you have the possibility to choose either one or more settings.
 
@@ -337,7 +338,7 @@ Your Choice: 1
 <br /><br /><br />
 
 <a name="ssh_install"></a>
-## ⚔ Configurate Your SSH IP-Address
+## ⚔ Configuration of the SSH IP address
 
 If you selected `SSH hardening` in the previous step, then you will be prompted to select one of the available local IP addresses.
 
@@ -366,7 +367,7 @@ Your Choice: 192.168.56.2
 <br /><br /><br />
 
 <a name="best_practice_settings"></a>
-## ⚔ Choose Between The Provided Best Practice Settings
+## ⚔ Choose Between the Provided Best Practice Settings
 
 Here you can use the best practice settings, also here it is possible that several can be selected.
 
@@ -403,7 +404,7 @@ Your Choice: 1
 <br /><br /><br />
 
 <a name="screenrc_settings"></a>
-## ⚔ Choose Between One Of The Two Screenrc Configs
+## ⚔ Choose Between One of the Two Screenrc Configs
 
 If you selected the `screenrc` configuration in the previous step, you will now have the choice between two custom configurations.
 
@@ -432,7 +433,7 @@ Your Choice: 2
 <br /><br /><br />
 
 <a name="vim_settings"></a>
-## ⚔ Choose Between One Of The Two Vim Configs
+## ⚔ Choose Between One of the Two Vim Configs
 
 If you selected the `vim` configuration in the previous step, you will now have the choice between two custom configurations.
 
@@ -461,7 +462,7 @@ Your Choice: 1
 <br /><br /><br />
 
 <a name="task_settings"></a>
-## ⚔ Choose Between One Of The Two Task Settings
+## ⚔ Choose Between One of the Two Task Settings
 
 If you have selected either the `Updater` or the `Shredder` function, you will be redirected to the page below where you have the choice of creating the automated tasks as either a `Cronjob` or `Systemd Unit`.
 
@@ -498,7 +499,7 @@ In the next step, the script will go through all the configured steps and instal
 <br /><br /><br />
 
 <a name="update_install"></a>
-## ⚔ Update The Tool
+## ⚔ Update the Tool
 There are various ways to update the program.
 
 Reset the local git repo and renew it with a pull request.
@@ -515,7 +516,7 @@ sudo git clone https://github.com/jarl-bjoern/yggdrasil
 <br /><br /><br />
 
 <a name="monitor_units"></a>
-## ⚔ Monitoring The Systemd Units
+## ⚔ Monitoring the Systemd Units
 In some cases it can be useful to check whether the units are working. The overview below and a sample excerpt of the command can be used for this purpose.
 
 

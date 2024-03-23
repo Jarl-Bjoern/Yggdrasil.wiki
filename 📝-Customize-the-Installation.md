@@ -229,12 +229,12 @@ In addition, it is also possible that you can place your own scripts or packages
 You must use the parameter `-cP` in combination with the absolute path, as in the example below
 
 <a name="directory_install"></a>
-## Example For All Scripts
+## Example for All Scripts
 ```bash
 python3 /opt/Yggdrasil/yggdrasil.py -cP /mnt/MY_DIRECTORY
 ```
 
-## Example For One Script
+## Example for One Script
 ```bash
 python3 /opt/Yggdrasil/yggdrasil.py -cP /opt/Yggdrasil/Custom/old-kali-wallpapers.sh
 ```

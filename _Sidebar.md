@@ -27,11 +27,11 @@
   - [⚔ Help Section](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#help_install)
   - [⚔ Choose One of the Available Category Types](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#category_install)
   - [⚔ Choose Between the Pentesting Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#pentesting_install)
-  - [⚔ Choose Between Multiple Pentesting Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#pentesting_multiple_install)
   - [⚔ Choose One of the Two Installation Types](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#type_install)
-  - [⚔ Choose Between Multiple Hardening Options](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#hardening_install)
+  - [⚔ Choose Between the Hardening Options](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#hardening_install)
   - [⚔ Configuration of the SSH IP address](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#ssh_install)
   - [⚔ Choose Between the Provided Best Practice Settings](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#best_practice_settings)
+  - [⚔ Choose Between One of the Two Vim Configs](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#vim_settings)
   - [⚔ Choose Between One of the Two Task Settings](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#task_settings)
   - [⚔ Installation Process](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#example_install_process)
   - [⚔ Update the Tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#update_install)
@@ -55,7 +55,7 @@
 ---
 - [☢️ Cheat Sheet](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%98%A2%EF%B8%8F-Cheat-Sheet)
 ---
-- [📝 Customize Your Installation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation)
+- [📝 Customizing the Installation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation)
   - [📝 Methods Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation#method_install)
   - [📝 Build From Scratch](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation#custom_install_II)
   - [📝 Include Customized Scripts](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation#customized_scripts)

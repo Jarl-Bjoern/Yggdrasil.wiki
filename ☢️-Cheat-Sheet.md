@@ -36,10 +36,10 @@ This page provides an overview of all available parameters and aliases.
 
 | Alias | Description |
 | --- | --- |
+| `yggdrasil-custom` | This alias is used to load your own configured web pages. |
 | `yggdrasil-education`   | This alias is used to load pages into your default browser, which can be used for training purposes. |
 | `yggdrasil-forensic`    | This alias is used to load web pages into your browser that are relevant for forensic purposes. |
 | `yggdrasil-hardening`   | This alias is used to load web pages that are relevant for hardening purposes. |
 | `yggdrasil-osint`       | This alias opens URLs that are relevant for OSINT. |
 | `yggdrasil-pentesting`  | This alias is used to load web pages into your browser that are relevant for pentest purposes. |
 | `yggdrasil-web` | This alias is used to load web pages that are relevant for web pentests. |
-| `yggdrasil-custom` | This alias is used to load your own configured web pages. |

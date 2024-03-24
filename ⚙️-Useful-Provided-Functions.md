@@ -148,7 +148,7 @@ There are many more aliases available, which are implemented by Yggdrasil. A det
 | kali-repo-switch | This alias can be used to manually switch between the download repositories `kali-last-snapshot` and `kali-rolling`. |
 | ls_old | This alias was designed to use the old `ls` command instead of the new one with `exa`. |
 | microcode-update | In some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
-| rot13 | The alias is used to encrypt a provided text in the Caesar 13 rotation. Example: `echo "hello world | rot13"` |
+| rot13 | The alias is used to encrypt a provided text in the Caesar 13 rotation. Example: `echo 'hello world | rot13'` |
 | sslyze | This command activates all options when checking TLS with sslyze. |
 
 <br /><br />

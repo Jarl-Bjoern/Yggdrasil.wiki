@@ -26,7 +26,7 @@ This page provides an overview of all available parameters and aliases.
 | `kali-repo-switch` | This alias can be used to manually switch between the download repositories `kali-last-snapshot` and `kali-rolling`. |
 | `ls_old` | This alias was designed to use the old `ls` command instead of the [new one](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#ls_replace) with `exa`. |
 | `microcode-update` | In some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
-| `rot13` | UNDER CONSTRUCTION |
+| `rot13` | The alias is used to encrypt a provided text in the Caesar 13 rotation. |
 | `yggdrasil-info` | After installing the tool, a [colored output](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%99%EF%B8%8F-Useful-provided-functions#manual_info_show) with useful information is displayed, which can be called up again using the alias. |
 | `yggdrasil-rust-update` | The alias attempts to update the current Rust version to the latest version. |
 | `yggdrasil-services` | UNDER CONSTRUCTION |

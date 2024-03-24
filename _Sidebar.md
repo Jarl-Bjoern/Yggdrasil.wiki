@@ -55,7 +55,7 @@
 ---
 - [☢️ Cheat Sheet](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%98%A2%EF%B8%8F-Cheat-Sheet)
 ---
-- [📝 Customizing the Installation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation)
-  - [📝 Methods Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation#method_install)
-  - [📝 Build From Scratch](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation#custom_install_II)
-  - [📝 Include Customized Scripts](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%9D-Customize-your-installation#customized_scripts)
+- [📝 Customize the Installation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/📝-Customize-the-Installation)
+  - [📝 Methods Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/📝-Customize-the-Installation#method_install)
+  - [📝 Build From Scratch](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/📝-Customize-the-Installation#custom_install_II)
+  - [📝 Include Customized Scripts](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/📝-Customize-the-Installation#customized_scripts)

@@ -105,12 +105,12 @@ The alias `yggdrasil-rust-update` attempts to update the current Rust version to
 <br /><br />
 
 <a name="ls_replace"></a>
-## ⚙️ Exa as Replace for Ls
-It has been noticed that a colored display of texts makes more sense to find one's way around more quickly, especially with large amounts of data. In the course of this, the tool `ls` was replaced with the tool `Exa`.
+## ⚙️ Eza as Replace for Ls
+It has been noticed that a colored display of texts makes more sense to find one's way around more quickly, especially with large amounts of data. In the course of this, the tool `ls` was replaced with the tool `Eza`.
 
 **Notice: Note that the replacement is done only if you had selected the configuration of `aliases`, because for this the alias `ls` is overwritten.**
 
-With the command `ls` exa is used.
+With the command `ls` eza is used.
 
 <p align='center'>
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/exa_demonstration.jpg" width=474 height=198>
@@ -146,7 +146,7 @@ There are many more aliases available, which are implemented by Yggdrasil. A det
 | ffs | The last command is repeated with sudo. |
 | grep | The matches are highlighted in red. |
 | kali-repo-switch | This alias can be used to manually switch between the download repositories `kali-last-snapshot` and `kali-rolling`. |
-| ls_old | This alias was designed to use the old `ls` command instead of the new one with `exa`. |
+| ls_old | This alias was designed to use the old `ls` command instead of the new one with `eza`. |
 | microcode-update | In some cases an annoying message may appear from the `microcode`, which can be tried to be fixed using the provided alias `microcode-update`. |
 | rot13 | The alias is used to encrypt a provided text in the `Caesar 13 rotation`. |
 | sslyze | This command activates all options when checking TLS with sslyze. |

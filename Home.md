@@ -4,7 +4,9 @@
 
 For the basic structure of the tool, first a general list of standardized tools is processed and then the respective selected category will be added. However, this does not apply to a pure custom installation.
 
-<strong>Please do `not` use the program `for illegal intentions`.</strong><br />
+> [!IMPORTANT]
+> <strong>Please do `not` use the program `for illegal intentions`.</strong><br />
+<br />
 
 # 📖 Table Of Contents
 - [📃 Features Overview](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview)

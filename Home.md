@@ -3,7 +3,7 @@
 <h2>Official instruction manual of Yggdrasil</h2>
 
 For the basic structure of the tool, first a general list of standardized tools is processed and then the respective selected category will be added. However, this does not apply to a pure custom installation.
-<br />
+<br /><br />
 
 > [!IMPORTANT]
 > <strong>Please do `not` use the program `for illegal intentions`.</strong><br />

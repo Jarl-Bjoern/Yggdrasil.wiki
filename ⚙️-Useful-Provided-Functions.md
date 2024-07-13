@@ -127,9 +127,8 @@ The developer has also already provided smaller scripts, which are located in fo
 | edge-install    | This will post-install the Edge web browser. |
 | old-kali-wallpapers   | With this script it is possible to install all wallpapers from older Kali releases. |
 | wlan-driver       | This script is used to install missing WLAN drivers (Currently limited to `rtl88xxau` and `rtl8188eus`). |
-| covenant_install | UNDER CONSTRUCTION |
+| sliver_install | This script is used to install Sliver with all armory tools. |
 | burp_install | UNDER CONSTRUCTION |
-| sliver_install | UNDER CONSTRUCTION |
 
 The scripts listed can be installed with the `-cP` parameter or manually (eg. `sudo bash /opt/yggdrasil/custom/wlan-driver.sh`).
 <br /><br />

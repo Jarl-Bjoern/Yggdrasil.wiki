@@ -61,6 +61,7 @@ Furthermore, a manual updater for the package manager `Cargo` has also been crea
 
 > [!WARNING]
 > Only the tools installed by Yggdrasil are affected by an update.
+
 <br /><br />
 
 <a name="manual_url_opener"></a>
@@ -107,6 +108,7 @@ The alias `yggdrasil-rust-update` attempts to update the current Rust version to
 
 > [!WARNING]
 > Only available at version **0.9b**
+
 <br /><br />
 
 <a name="ls_replace"></a>

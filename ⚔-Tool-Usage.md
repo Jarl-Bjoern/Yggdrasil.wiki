@@ -181,7 +181,7 @@ optional arguments:
 <br /><br /><br />
 
 <a name="category_install"></a>
-## ⚔ Choose One of the Available Category Types
+## ⚔ Category Types
 
 After the initial start of the program, a selection from several categories should be displayed.
 
@@ -219,7 +219,7 @@ Your Choice: pentest
 <br /><br /><br />
 
 <a name="pentesting_install"></a>
-## ⚔ Choose Between the Pentesting Categories
+## ⚔ Pentesting Categories
 
 In this chapter it is possible to choose between `one` or `multiple` pentesting areas.
 
@@ -255,7 +255,7 @@ Your Choice: infrastructure
 
 Multiple categories can be selected as in the example below using the `number notation`, whereby they are separated by a `,`.
 
-> [!INFORMATION]
+> [!NOTE]
 > The same effect occurs if the full name is separated by a comma (e.g., `infrastructure,web`).
 
 
@@ -285,10 +285,10 @@ Your Choice: 1,4
 <br /><br /><br />
 
 <a name="type_install"></a>
-## ⚔ Choose One of the Two Installation Types
+## ⚔ Installation Types
 
 > [!IMPORTANT]
-> This selection area appears only if you have selected the `Infrastructure` category or `Forensic` before.
+> This selection area appears only if `Infrastructure` or `Forensic` was selected before.
 
 ```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
@@ -313,13 +313,14 @@ Your Choice: full
 <br /><br /><br />
 
 <a name="hardening_install"></a>
-## ⚔ Choose Between the Hardening Options
+## ⚔ Hardening Options
 
 In this chapter you can use the provided hardening measures, also here you have the possibility to choose either one or more settings.
 
-<strong>Notice:</strong> If you want to skip this part in the future, use the parameter `-sH` when starting Yggdrasil.
+> [!TIP]
+> The part can be skipped the next time by using the parameter `-sH` when starting Yggdrasil.
 
-```bash
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
@@ -348,7 +349,7 @@ Your Choice: 1
 
 If you selected `SSH hardening` in the previous step, then you will be prompted to select one of the available local IP addresses.
 
-```bash
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
@@ -373,13 +374,14 @@ Your Choice: 192.168.56.2
 <br /><br /><br />
 
 <a name="best_practice_settings"></a>
-## ⚔ Choose Between the Provided Best Practice Settings
+## ⚔ Best Practice Settings
 
 Here you can use the best practice settings, also here it is possible that several can be selected.
 
-<strong>Notice:</strong> If you want to skip this part in the future, use the parameter `-sC` when starting Yggdrasil.
+> [!TIP]
+> The part can be skipped the next time by using the parameter `-sC` when starting Yggdrasil.
 
-```bash
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
@@ -410,13 +412,13 @@ Your Choice: 1
 <br /><br /><br />
 
 <a name="screenrc_settings"></a>
-## ⚔ Choose Between One of the Two Screenrc Configs
+## ⚔ Screenrc Configs
 
 If you selected the `screenrc` configuration in the previous step, you will now have the choice between two custom configurations.
 
 Thanks here again to `@HomeSen`.
 
-```bash
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                            💀
 💀                         Yggdrasil                          💀
@@ -445,7 +447,7 @@ If you selected the `vim` configuration in the previous step, you will now have 
 
 Thanks here again to the people `@HomeSen` and `@nayaningaloo`.
 
-```bash
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                            💀
 💀                         Yggdrasil                          💀
@@ -468,11 +470,11 @@ Your Choice: 1
 <br /><br /><br />
 
 <a name="task_settings"></a>
-## ⚔ Choose Between One of the Two Task Settings
+## ⚔ Task Settings
 
 If you have selected either the `Updater` or the `Shredder` function, you will be redirected to the page below where you have the choice of creating the automated tasks as either a `Cronjob` or `Systemd Unit`.
 
-```bash
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
@@ -509,13 +511,13 @@ In the next step, the script will go through all the configured steps and instal
 There are various ways to update the program.
 
 Reset the local git repo and renew it with a pull request.
-```r
+```console
 cd /opt/yggdrasil
 git reset --hard HEAD~1 ; git pull
 ```
 
 Delete the tool and download again.
-```r
+```console
 rm -rf /opt/yggdrasil
 sudo git clone https://github.com/jarl-bjoern/yggdrasil
 ```
@@ -540,7 +542,7 @@ In some cases it can be useful to check whether the units are working. The overv
 
 ----
 
-```r
+```console
 sudo systemctl status Yggdrasil_GIT_Monitor_Cleaner.service
 
 ○ Yggdrasil_GIT_Monitor_Cleaner.service - The script was designed to be able to install updates automatically via systemd services.

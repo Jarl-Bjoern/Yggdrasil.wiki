@@ -1,6 +1,7 @@
 The tool `Yggdrasil` offers a variety of tools in the corresponding category.
 
-⚠️ <strong>There may be slight deviations at intervals, for example when tools are replaced, and it serves primarily as a rough overview.</strong>
+> [!WARNING]
+> There may be slight deviations at intervals, for example when tools are replaced, and it serves primarily as a rough overview.
 
 | Category | Toolkit | Size |
 | - | - | - |

@@ -183,13 +183,14 @@ optional arguments:
 <a name="category_install"></a>
 ## ⚔ Choose One of the Available Category Types
 
-After starting the program you should see the selection menu below, where you can now choose between several categories.
+After the initial start of the program, a selection from several categories should be displayed.
 
-You can either use the `full name` of the category or the `number`.
+The selection can be made either with the `full name` of the category or the corresponding `number`.
 
-<strong>Notice:</strong> Note that here you can only choose between `one` of the available categories.
+> [!IMPORTANT]
+> It is currently only possible to choose between `one` main category!
 
-```bash
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
@@ -220,11 +221,11 @@ Your Choice: pentest
 <a name="pentesting_install"></a>
 ## ⚔ Choose Between the Pentesting Categories
 
-In this chapter you have the possibility to choose between `one` or `multiple` pentesting areas.
+In this chapter it is possible to choose between `one` or `multiple` pentesting areas.
 
-Furthermore, you can take either the `full name` of the category or the `number`.
+The selection can be made either with the `full name` of the category or the corresponding `number`.
 
-```bash
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
@@ -252,12 +253,13 @@ Your Choice: infrastructure
 
 <h3>❗Additional</h3>
 
-You can take multiple categories in `number notation` as in the example below, use a `,` to separate them.
+Multiple categories can be selected as in the example below using the `number notation`, whereby they are separated by a `,`.
 
-<strong>Notice:</strong> The same applies if you write out the name in full (e.g. `infrastructure,web`.
+> [!INFORMATION]
+> The same effect occurs if the full name is separated by a comma (e.g., `infrastructure,web`).
 
 
-```bash
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀
@@ -285,9 +287,10 @@ Your Choice: 1,4
 <a name="type_install"></a>
 ## ⚔ Choose One of the Two Installation Types
 
-<strong>Notice:</strong> This selection area appears only if you have selected the `Infrastructure` category or `Forensic` before.
+> [!IMPORTANT]
+> This selection area appears only if you have selected the `Infrastructure` category or `Forensic` before.
 
-```bash
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀

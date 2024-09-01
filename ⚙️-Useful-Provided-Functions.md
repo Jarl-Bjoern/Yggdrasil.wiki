@@ -59,7 +59,7 @@ Furthermore, a manual updater for the package manager `Cargo` has also been crea
 > [!CAUTION]
 > Be careful not to remove the two files `update.info` and `update_cargo.info` from your installation directory, they contain the packages that will be updated.
 
-> ![WARNING]
+> [!WARNING]
 > Only the tools installed by Yggdrasil are affected by an update.
 <br /><br />
 

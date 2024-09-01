@@ -17,7 +17,7 @@ The following settings are advisable in order to make optimum use of the VM with
 If the provided GUI automation is used, it must be ensured that the `scrot` and `gnome-screenshot` tools are installed.
 
 Since the newest kali release `Pillow` must be also installed via pip.
-```terminal
+```console
 # Installing_APT_Packages
 sudo apt install -y gnome-screenshot scrot
 

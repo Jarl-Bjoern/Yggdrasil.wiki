@@ -71,7 +71,7 @@ sudo python3 yggdrasil.py
 
 <a name="help_install"></a>
 ## ⚔ Help Section
-```python
+```console
 -------------------------------------------------------------------------------------
 |  Created by Rainer Christian Bjoern Herold                                        |
 |  Copyright 2022-2024. All rights reserved.                                        |

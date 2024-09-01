@@ -1,5 +1,5 @@
 <a name="start_install"></a>
-## ⚔ Download And Start The Tool
+## ⚔ Basic Usage
 The first step is to download the tool, in the way over `git clone` this is practically the `BETA` for the upcoming release. This means that errors may occur in rare cases, as not all newly implemented features have yet been fully tested.
 
 The easiest way to recognize it is by looking at the `banner` when you start the tool, as the highest version is noted there.
@@ -441,7 +441,7 @@ Your Choice: 2
 <br /><br /><br />
 
 <a name="vim_settings"></a>
-## ⚔ Choose Between One of the Two Vim Configs
+## ⚔ Vim Configs
 
 If you selected the `vim` configuration in the previous step, you will now have the choice between two custom configurations.
 

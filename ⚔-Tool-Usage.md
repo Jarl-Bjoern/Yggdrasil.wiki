@@ -35,7 +35,7 @@ The easiest way to recognize it is by looking at the `banner` when you start the
 ---
 ### 🗡️ Downloading Yggdrasil
 
-```bash
+```console
 # Download
 sudo git clone https://github.com/Jarl-Bjoern/Yggdrasil/
 
@@ -54,7 +54,7 @@ sudo python3 yggdrasil.py
 > [!WARNING]
 > The following command chain is only an `example`, this does not mean that the version shown here is necessarily the latest version.
 
-```bash
+```console
 # Download
 wget https://github.com/Jarl-Bjoern/Yggdrasil/archive/refs/tags/V0.9b.zip
 

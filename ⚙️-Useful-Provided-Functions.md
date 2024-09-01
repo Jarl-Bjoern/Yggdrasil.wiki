@@ -8,11 +8,13 @@ In advance, security aspects were also taken into account, since VNC natively ac
 
 Use the alias `yggdrasil-vnc` to set up the instance. In the next step, a password is requested to ensure greater security. A randomly generated password is suitable for this purpose using a password manager.
 
-<strong>Notice:</strong> In some cases the firewall settings must reconfigured to open up the proxy port `8081`.
+> [!CAUTION]
+> In some cases the firewall settings must reconfigured to open up the proxy port `8081`.
 
 Navigate to the browser on the jumphost and enter the URL `https://<your-kali-machine-ip-address>:8081`. After the page has been called up, the self-signed certificate must be accepted and the sub-item "vnc.html" must be navigated to. The password that was previously entered must then be transferred. Any settings can now be made from the jump host.
 
-<strong>Notice:</strong> In some cases it can happen that the machine is not simply accessible, try here a SSH tunneling and bind the port in your browser, should this also not work, then the variant is omitted.
+> [!TIP]
+> In some cases it can happen that the machine is not simply accessible, try here a SSH tunneling and bind the port in your browser, should this also not work, then the variant is omitted.
 
 <p align='left'>
     <a href="https://www.youtube.com/watch?v=dcU8esh6ZYo">
@@ -27,7 +29,7 @@ In some cases, for example, you may receive an entire network as a target, in wh
 
 Whenever nmap is called, all local addresses are automatically included as exclude parameters, so if you have a network (e.g. `192.168.30.0/24`) as target and your machine has the IP address `192.168.30.50`, this and also the local `IPv6 addresses` will be `ignored`.
 
-```r
+```console
 # Nmap 7.93 scan initiated Thu Feb 16 06:28:47 2023 as:
 nmap --exclude 127.0.0.1,::1,192.168.30.50,fe80::20c:29ff:fe69:66b3,172.17.0.1 192.168.30.1
 
@@ -54,9 +56,11 @@ Furthermore, a manual updater for the package manager `Cargo` has also been crea
     <img src="https://github.com/Jarl-Bjoern/Jarl-Bjoern/blob/main/Screencasts/cargo_update_tools.gif" width=700 height=500>
 </p>
 
-<strong>Important:</strong> Be careful not to remove the two files `update.info` and `update_cargo.info` from your installation directory, they contain the packages that will be updated.
+> [!CAUTION]
+> Be careful not to remove the two files `update.info` and `update_cargo.info` from your installation directory, they contain the packages that will be updated.
 
-<strong>Notice:</strong> Only the tools installed by Yggdrasil are affected by an update.
+> ![WARNING]
+> Only the tools installed by Yggdrasil are affected by an update.
 <br /><br />
 
 <a name="manual_url_opener"></a>
@@ -101,14 +105,16 @@ In some cases, it is not possible to install various cargo packages due to an ou
 
 The alias `yggdrasil-rust-update` attempts to update the current Rust version to the latest version.
 
-**Notice: Only available at version 0.9b**
+> [!WARNING]
+> Only available at version **0.9b**
 <br /><br />
 
 <a name="ls_replace"></a>
 ## ⚙️ Eza as Replace for Ls
 It has been noticed that a colored display of texts makes more sense to find one's way around more quickly, especially with large amounts of data. In the course of this, the tool `ls` was replaced with the tool `Eza`.
 
-**Notice: Note that the replacement is done only if you had selected the configuration of `aliases`, because for this the alias `ls` is overwritten.**
+> [!NOTE]
+> Note that the replacement is done only if you had selected the configuration of `aliases`, because for this the alias `ls` is overwritten.
 
 With the command `ls` eza is used.
 

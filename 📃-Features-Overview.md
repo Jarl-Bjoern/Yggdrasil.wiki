@@ -2,10 +2,10 @@ Some of the features listed on this page are described in more detail under the 
 <br /><br />
 
 <a name="own_setting"></a>
-## 📃 Ability to Configure Your Own Setting
-- Changing the default installation path to your own
+## 📃 Ability to Configure Custom Settings
+- Changing the default installation path to a custom installation path
 - Custom config based on the provided template
-- Include a custom path of your own scripts or dpkg packages
+- Include a custom path of customized scripts or dpkg packages
 <br />
 
 <a name="automation_download"></a>

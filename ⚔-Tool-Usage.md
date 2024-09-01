@@ -51,7 +51,7 @@ sudo python3 yggdrasil.py
 >
 > Visit the page [Releases](https://github.com/Jarl-Bjoern/Yggdrasil/releases) and download the latest version.
 
-> [!WARNING]
+> [!CAUTION]
 > The following command chain is only an `example`, this does not mean that the version shown here is necessarily the latest version.
 
 ```console

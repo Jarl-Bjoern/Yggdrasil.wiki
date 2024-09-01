@@ -25,6 +25,7 @@ sudo apt install -y gnome-screenshot scrot
 pip3 install Pillow
 ```
 
-<strong>Notice:</strong> In some cases, the Kali machine must be restarted once after the preparations have been completed.
+> [!WARNING]
+> In some cases, the Kali machine must be restarted once after the preparations have been completed.
 
 <br />

@@ -1,6 +1,6 @@
-<h1>Welcome to the Yggdrasil wiki!</h1>
+# Welcome to the Yggdrasil wiki!
 
-<h2>Official instruction manual of Yggdrasil</h2>
+## Official Instruction Manual of Yggdrasil
 
 For the basic structure of the tool, first a general list of standardized tools is processed and then the respective selected category will be added. However, this does not apply to a pure custom installation.
 <br /><br />

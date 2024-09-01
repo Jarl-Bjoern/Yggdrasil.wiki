@@ -6,7 +6,7 @@ The easiest way to recognize it is by looking at the `banner` when you start the
 
 ### 🗡️ Example - Stable Release
 
-```r
+```console
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 💀                                                       💀
 💀                      Yggdrasil                        💀

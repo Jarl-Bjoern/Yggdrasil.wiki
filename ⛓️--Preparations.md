@@ -14,7 +14,7 @@ The following settings are advisable in order to make optimum use of the VM with
 <a name="preparation_install"></a>
 # ⛓️ Preinstalling Packages
 
-If you want to use the provided GUI automation, make sure that the `scrot` and `gnome-screenshot` tools are installed.
+If the provided GUI automation is used, it must be ensured that the `scrot` and `gnome-screenshot` tools are installed.
 
 Since the newest kali release `Pillow` must be also installed via pip.
 ```
@@ -25,6 +25,6 @@ sudo apt install -y gnome-screenshot scrot
 pip3 install Pillow
 ```
 
-<strong>Notice:</strong> In some cases, you may need to restart the Kali machine once after the preparations.
+<strong>Notice:</strong> In some cases, the Kali machine must be restarted once after the preparations have been completed.
 
 <br />

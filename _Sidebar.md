@@ -23,7 +23,7 @@
   - [⛓️ Preinstalling Packages](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9B%93%EF%B8%8F--Preparations#preparation_install)
 ---
 - [⚔ Tool Usage](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage)
-  - [⚔ Download and Start the Tool](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#start_install)
+  - [⚔ Basic Usage](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#start_install)
   - [⚔ Help Section](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#help_install)
   - [⚔ Category Types](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#category_install)
   - [⚔ Pentesting Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%E2%9A%94-Tool-Usage#pentesting_install)

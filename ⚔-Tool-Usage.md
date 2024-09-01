@@ -29,7 +29,8 @@ The easiest way to recognize it is by looking at the `banner` when you start the
 💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀💀
 ```
 
-⚠️ <strong>The above version numbers may differ in newer releases and are for illustrative purposes only.</strong>
+> [!WARNING] 
+> The above version numbers may differ in newer releases and are for illustrative purposes only.
 
 ---
 ### 🗡️ Downloading Yggdrasil
@@ -45,11 +46,13 @@ cd Yggdrasil
 sudo python3 yggdrasil.py
 ```
 
-⚠️ If you encounter problems with the above version, you must switch to the stable release using the following instructions.
+> [!WARNING]
+> If there are problems with the above version, the version must be switched to the stable release by using the following instructions.
+>
+> Visit the page [Releases](https://github.com/Jarl-Bjoern/Yggdrasil/releases) and download the latest version.
 
-Visit the page [Releases](https://github.com/Jarl-Bjoern/Yggdrasil/releases) and download the latest version.
-
-⚠️ The following command chain is only an `example`, this does not mean that the version shown here is necessarily the latest version.
+> [!WARNING]
+> The following command chain is only an `example`, this does not mean that the version shown here is necessarily the latest version.
 
 ```bash
 # Download

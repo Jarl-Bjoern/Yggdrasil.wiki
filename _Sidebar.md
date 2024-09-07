@@ -2,7 +2,7 @@
 - [🏠 Home](https://github.com/Jarl-Bjoern/Yggdrasil/wiki)
 ---
 - [📃 Features](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview)
-  - [📃 Ability to Configure Your Own Setting](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#own_setting)
+  - [📃 Ability to Configure Custom Settings](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#own_setting)
   - [📃 Automation Download of Tools From the Following Categories](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#automation_download)
   - [📃 Best Practice Settings](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#best_practice)
   - [📃 GUI Automation](https://github.com/Jarl-Bjoern/Yggdrasil/wiki/%F0%9F%93%83-Features-overview#gui_automation)
